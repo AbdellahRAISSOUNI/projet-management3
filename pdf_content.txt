@@ -1,0 +1,2197 @@
+Number of pages: 64
+
+
+--- Page 1 ---
+PROJET
+Atelier d’impression 3D
+Module : Management III
+3ème année cycle d’ingénieur
+Réalisé par :
+TAUIL HAFSA (GI3)
+AHARRAN NOURA (BDIA3)
+BEN AYAD DOUAAE (BDIA3)
+AKHRIF SALMA (BDIA3)
+AMEKRAN OUADIA (BDIA3)Encadré par :
+Pr. Ait Lhassan Imad
+Année Universitaire : 2025/2026
+
+--- Page 2 ---
+Table des matières
+1 Introduction 7
+2 Présentation du projet 8
+2.1 Nom de l’entreprise . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+2.2 Logo de l’entreprise . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+2.3 Slogan de l’entreprise . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+2.4 Secteur d’activité . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+2.5 Équipe entrepreneuriale . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+3 Contexte 11
+3.1 L’impression 3D : l’usine de demain, accessible à tous . . . . . . . . . . . . . . . . . . 11
+3.2 L’intelligence artificielle : le cerveau qui aide à créer . . . . . . . . . . . . . . . . . . . 11
+3.3 Penser local et écologique : le « Made in Maroc » et le recyclage . . . . . . . . . . . . 11
+3.4 Le Maroc : un terrain fertile pour l’innovation . . . . . . . . . . . . . . . . . . . . . . . 12
+4 Plan commercial 13
+4.1 Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
+4.2 Étude de marché . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
+4.2.1 Description des services . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
+4.2.2 Avantages par rapport à la concurrence . . . . . . . . . . . . . . . . . . . . . . 14
+4.2.3 Évaluation du marché total . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
+4.2.4 Méthodologie de l’étude . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
+4.2.5 Objectifs du questionnaire . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+4.2.6 Analyse des réponses au questionnaire . . . . . . . . . . . . . . . . . . . . . . . 15
+4.2.7 Part de marché visée . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
+4.2.8 Les concurrents . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
+4.2.9 Limite géographique du marché . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
+4.2.10 L’emplacement de l’entreprise . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
+4.2.11 Analyse SWOT(strengths, weaknesses, opportunities, Threats) . . . . . . . . . 21
+4.3 Plan Marketing . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 22
+4.3.1 Produit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 22
+4.3.2 Prix . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 22
+4.3.3 Place . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 23
+4.3.4 Promotion (stratégie de communication) . . . . . . . . . . . . . . . . . . . . . . 23
+4.3.5 People (personnes) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 23
+4.3.6 Process (parcours client) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 24
+2
+
+--- Page 3 ---
+4.3.7 Physical Evidence (preuves physiques) . . . . . . . . . . . . . . . . . . . . . . . 24
+4.3.8 Nos livrables . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 29
+4.3.9 Notre présence digitale . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 29
+4.3.10 Notre image de marque cohérente . . . . . . . . . . . . . . . . . . . . . . . . . . 31
+4.4 Conclusion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 32
+5 Plan technique 33
+5.1 Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 33
+5.2 Matériel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 33
+5.2.1 Performances des équipements . . . . . . . . . . . . . . . . . . . . . . . . . . . 33
+5.2.2 Équipements à acquérir . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 34
+5.2.3 Matériaux pour impression 3D . . . . . . . . . . . . . . . . . . . . . . . . . . . 34
+5.2.4 Sélection des fournisseurs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 35
+5.3 Local . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 36
+5.3.1 Aménagement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 37
+5.4 Personnel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 38
+5.4.1 Personnel expérimenté (Experts) . . . . . . . . . . . . . . . . . . . . . . . . . . 38
+5.4.2 Personnel débutant / Junior . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 39
+5.4.3 Structure de l’équipe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 39
+5.5 Conclusion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 39
+6 Plan financier 40
+6.1 Introducion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 40
+6.2 Le plan de financement initial . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 40
+6.3 Le compte de résultat prévisionnel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 42
+6.3.1 Calculs des Résultats par Année (MAD) . . . . . . . . . . . . . . . . . . . . . . 42
+6.3.2 Analyse des Résultats – DesignLab_3D . . . . . . . . . . . . . . . . . . . . . . 42
+6.4 Le plan de trésorerie prévisionnel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 43
+6.4.1 Hypothèses de base pour l’année 2026 . . . . . . . . . . . . . . . . . . . . . . . 43
+6.4.2 Tableau du plan de trésorerie prévisionnel 2026 . . . . . . . . . . . . . . . . . . 44
+6.4.3 Analyse du plan de trésorerie . . . . . . . . . . . . . . . . . . . . . . . . . . . . 44
+6.5 Bilan prévisionnel au 31 décembre 2026 . . . . . . . . . . . . . . . . . . . . . . . . . . 44
+6.5.1 Informations financières pour le bilan . . . . . . . . . . . . . . . . . . . . . . . 44
+6.5.2 Tableau du bilan prévisionnel au 31/12/2026 . . . . . . . . . . . . . . . . . . . 45
+6.5.3 Commentaire sur le bilan prévisionnel . . . . . . . . . . . . . . . . . . . . . . . 46
+6.6 Le seuil de rentabilité . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 46
+6.6.1 Données nécessaires (année 2026) . . . . . . . . . . . . . . . . . . . . . . . . . . 46
+6.6.2 Calculs du seuil de rentabilité . . . . . . . . . . . . . . . . . . . . . . . . . . . . 47
+6.6.3 Tableau récapitulatif du seuil de rentabilité . . . . . . . . . . . . . . . . . . . . 47
+6.6.4 Analyse et commentaire . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 47
+6.7 Besoins en Fonds de Roulement (BFR) . . . . . . . . . . . . . . . . . . . . . . . . . . . 48
+6.7.1 Formule de calcul du BFR . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 48
+6.7.2 Calcul du BFR au 31/12/2026 . . . . . . . . . . . . . . . . . . . . . . . . . . . 48
+6.7.3 Interprétation du BFR . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 49
+6.8 Ratios Financiers Prévisionnels . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 49
+3
+
+--- Page 4 ---
+6.8.1 Ratios de rentabilité . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 49
+6.8.2 Ratios de structure financière . . . . . . . . . . . . . . . . . . . . . . . . . . . . 50
+6.8.3 Ratios de liquidité . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 50
+6.8.4 Ratios de gestion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 51
+6.9 Conclusion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 51
+7 Plan Opérationnelle 52
+7.1 Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 52
+7.2 Planification du projet (Méthode PERT) . . . . . . . . . . . . . . . . . . . . . . . . . . 52
+7.2.1 Tableau PERT du projet . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 53
+7.2.2 Formule PERT utilisée . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 53
+7.3 Diagramme PERT et chemin critique . . . . . . . . . . . . . . . . . . . . . . . . . . . . 54
+7.3.1 Diagramme PERT . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 54
+7.3.2 Chemin critique . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 54
+7.4 Diagramme de Gantt . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 55
+7.5 Les risques du projet . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 55
+7.6 Conclusion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 56
+8 Conclusion 57
+8.1 Explication détaillée des sections du plan de financement initial . . . . . . . . . . . . . 58
+8.1.1 Apport des 5 fondateurs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 58
+8.1.2 Le programme Intelaka . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 58
+8.1.3 Programme Digital Startups – Ministère de la Transition Numérique (MTNDE) 58
+8.1.4 Besoin en Fonds de Roulement (BFR) . . . . . . . . . . . . . . . . . . . . . . . 59
+8.2 Liste des Tâches . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 59
+8.3 Curriculum Vitae de Hafsa TAOUIL . . . . . . . . . . . . . . . . . . . . . . . . . . . . 60
+8.4 Curriculum Vitae de Noura AHARRAN . . . . . . . . . . . . . . . . . . . . . . . . . . 61
+8.5 Curriculum Vitae de Douaae BEN AYAD . . . . . . . . . . . . . . . . . . . . . . . . . 62
+8.6 Curriculum Vitae de Salma AKHRIF . . . . . . . . . . . . . . . . . . . . . . . . . . . . 63
+8.7 Curriculum Vitae de Ouadia AMEKRAN . . . . . . . . . . . . . . . . . . . . . . . . . 64
+4
+
+--- Page 5 ---
+Table des figures
+2.1 Logo de l’entreprise Design Lab 3D . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+2.2 Organigramme du projet . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+4.1 Connaissance de la fabrication numérique . . . . . . . . . . . . . . . . . . . . . . . . . 15
+4.2 Sources d’information sur la fabrication numérique . . . . . . . . . . . . . . . . . . . . 16
+4.3 Utilisation des services d’impression 3D . . . . . . . . . . . . . . . . . . . . . . . . . . 16
+4.4 Perception du laboratoire DesignLab_3D . . . . . . . . . . . . . . . . . . . . . . . . . 16
+4.5 Difficultés rencontrées pour réaliser les projets . . . . . . . . . . . . . . . . . . . . . . . 17
+4.6 Principaux obstacles rencontrés . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
+4.7 Services préférés des participants . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
+4.8 Objectifs prioritaires des participants . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+4.9 Fréquence d’utilisation envisagée . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+4.10 Budget pour une impression 3D . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+4.11 Budget pour une formation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
+4.12 Facteurs d’attractivité du laboratoire . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
+4.13 Intérêt pour tester Design Lab 3D au lancement . . . . . . . . . . . . . . . . . . . . . 19
+4.14 Souhait d’être informé de l’ouverture . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
+4.15 Interface et écrans de la plateforme . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 25
+4.16 Tableau de bord client avec aperçu des projets . . . . . . . . . . . . . . . . . . . . . . 26
+4.17 Page de détails d’un projet avec visualiseur 3D . . . . . . . . . . . . . . . . . . . . . . 27
+4.18 Interface de chat avec le designer . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 28
+4.19 Tableau de bord administrateur - Vue d’ensemble . . . . . . . . . . . . . . . . . . . . . 29
+4.20 Galerie de créations sur notre site web . . . . . . . . . . . . . . . . . . . . . . . . . . . 30
+4.21 Page de contact avec formulaire et informations . . . . . . . . . . . . . . . . . . . . . . 31
+4.22 Carte de visite (front) DesignLab·3D . . . . . . . . . . . . . . . . . . . . . . . . . . . 32
+4.23 Carte de visite (back) DesignLab·3D . . . . . . . . . . . . . . . . . . . . . . . . . . . 32
+7.1 Représentation du réseau PERT . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 54
+7.2 Représentation du diagramme de Gantt . . . . . . . . . . . . . . . . . . . . . . . . . . 55
+5
+
+--- Page 6 ---
+Liste des tableaux
+4.1 Analyse des principaux concurrents . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
+5.1 Équipements et matériel durable – DesignLab·3D . . . . . . . . . . . . . . . . . . . . 34
+5.2 Filaments pour impression 3D (FDM) . . . . . . . . . . . . . . . . . . . . . . . . . . . 34
+5.3 Résines pour impression 3D (SLA) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 35
+5.4 Matériaux d’emballage écologiques . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 35
+5.5 Fournisseurs marocains – DesignLab·3D . . . . . . . . . . . . . . . . . . . . . . . . . 36
+5.6 Fournisseurs internationaux – DesignLab·3D . . . . . . . . . . . . . . . . . . . . . . . 36
+5.7 Personnel expérimenté – DesignLab·3D . . . . . . . . . . . . . . . . . . . . . . . . . . 38
+5.8 Personnel junior – DesignLab·3D . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 39
+6.1 Plan de Financement Initial – Projet DesignLab·3D . . . . . . . . . . . . . . . . . . . 41
+6.2 Compte de Résultat Prévisionnel – Projet DesignLab·3D . . . . . . . . . . . . . . . . 42
+6.3 Résultats Prévisionnels – DesignLab·3D . . . . . . . . . . . . . . . . . . . . . . . . . . 42
+6.4 Plan de trésorerie prévisionnel – Année 2026 . . . . . . . . . . . . . . . . . . . . . . . 44
+6.5 Bilan prévisionnel au 31 décembre 2026 . . . . . . . . . . . . . . . . . . . . . . . . . . 45
+6.6 Calcul du seuil de rentabilité – Année 2026 . . . . . . . . . . . . . . . . . . . . . . . . 47
+7.1 Planification du projet selon la méthode PERT . . . . . . . . . . . . . . . . . . . . . . 53
+7.2 Tâches critiques et non critiques identifiées dans le chemin PERT du projet . . . . . . 54
+8.1 Tableau des apports personnels des membres fondateurs . . . . . . . . . . . . . . . . . 58
+8.2 Détail du financement Intelaka et Start-TPE . . . . . . . . . . . . . . . . . . . . . . . 58
+8.3 Programme Digital Startups – Ministère de la Transition Numérique (MTNDE) . . . . 58
+8.4 Besoin en Fonds de Roulement (BFR) – DesignLab·3D . . . . . . . . . . . . . . . . . 59
+8.5 Répartition des tâches entre les membres du groupe . . . . . . . . . . . . . . . . . . . 59
+6
+
+--- Page 7 ---
+Chapitre 1
+Introduction
+À l’ère de la transformation numérique et de l’innovation technologique, l’impression 3D et l’in-
+telligence artificielle s’imposent comme des leviers essentiels de créativité et de développement éco-
+nomique. Au Maroc, pays en pleine mutation industrielle et digitale, le besoin en infrastructures
+capables de transformer les idées en prototypes concrets se fait de plus en plus pressant. Face à ce
+constat, étudiants, entrepreneurs, artisans et créateurs se heurtent souvent à des obstacles majeurs :
+manque d’équipements, absence d’accompagnement technique, coûts élevés et difficultés d’accès aux
+technologies de fabrication numérique. C’est dans ce contexte que s’inscrit le projet DesignLab 3D, un
+laboratoire collaboratif et innovant qui ambitionne de démocratiser l’accès à la fabrication numérique
+en combinant impression 3D, modélisation assistée par intelligence artificielle et accompagnement
+personnalisé. Porté par une équipe de cinq étudiants ingénieurs de l’ENSA Tétouan – Ouadia AME-
+KRAN, Noura AHARRAN, Salma AKHRIF, Douaae BEN AYAD et Hafsa TAOUIL – ce projet
+entrepreneurial vise à répondre aux attentes d’un marché en pleine croissance, tout en s’inscrivant
+dans une démarche écoresponsable et locale. Le présent rapport constitue le business plan complet du
+projet DesignLab 3D, réalisé dans le cadre du module Management III en troisième année du cycle
+d’ingénieur. Il présente l’ensemble des dimensions stratégiques, commerciales, techniques, financières
+et opérationnelles nécessaires au lancement et à la pérennisation de ce laboratoire. À travers une
+étude de marché approfondie, une stratégie marketing ciblée, un plan technique solide, des prévisions
+financières rigoureuses et une planification opérationnelle détaillée, ce document démontre la viabi-
+lité et le potentiel de DesignLab 3D à devenir un acteur clé de l’écosystème d’innovation marocain.
+Notre ambition est claire : donner vie aux idées en offrant un espace où la technologie, la créativité
+et l’accompagnement se rencontrent pour transformer les concepts en réalisations concrètes, tout en
+contribuant au développement des compétences locales et à la promotion du "Made in Maroc".
+7
+
+--- Page 8 ---
+Chapitre 2
+Présentation du projet
+À l’ère du numérique et de l’innovation technologique, le design et l’intelligence artificielle occupent
+uneplacecentraledanslatransformationdesidéesenréalisationsconcrètes.Ilsconstituentaujourd’hui
+des leviers essentiels pour la créativité, la recherche et le développement de solutions intelligentes et
+durables. C’est dans cette optique que s’inscrit notre projetDesign Lab 3D, un espace collaboratif
+alliant technologie, innovation et design.
+2.1 Nom de l’entreprise
+Pour le choix du nom de l’entrepriseDesign Lab 3D, le premier motDesignreprésente le fonde-
+ment de notre laboratoire, qui se base sur tout ce qui concerne le design et la créativité. Le deuxième
+motLabest une abréviation du mot laboratoire, qui représente un espace d’expérimentation et d’in-
+novation. Enfin, le troisième mot3Da été choisi parce que nous nous concentrons sur l’impression des
+objets 3D.
+2.2 Logo de l’entreprise
+Le logo qui représente notre laboratoire est sous la forme d’un demi-cube bleu, symbole de l’im-
+pression 3D, avec un crayon bleu placé au-dessus du nom de notre projet. Ce crayon représente la
+créativité et l’innovation des nouvelles idées, car le crayon est un symbole universel de la création.
+Nous avons écrit le nom de notre laboratoire avec un style d’écriture gras et clair, en utilisant les
+couleurs bleu et noir, symboles de réussite, connaissance, professionnalisme et stabilité. Enfin, nous
+avons inscrit notre slogan « Donnez vie à vos idées » en taille plus petite.
+Figure 2.1– Logo de l’entreprise Design Lab 3D
+8
+
+--- Page 9 ---
+2.3 Slogan de l’entreprise
+Notre slogan est :« Donnez vie à vos idées. »Il traduit notre mission principale : accompagner
+les étudiants, entrepreneurs et créateurs dans la transformation de leurs idées en prototypes concrets
+grâce à la modélisation 3D, à l’impression numérique et à l’intelligence artificielle.
+2.4 Secteur d’activité
+DesignLabévoluedanslesecteurdelafabricationnumérique,del’impression3Detdel’intelligence
+artificielle appliquée au design et à la modélisation. Nous proposons un espace collaboratif où les
+utilisateurs peuvent concevoir, modéliser et fabriquer des objets intelligents et innovants.
+2.5 Équipe entrepreneuriale
+—Chef de projet :AMEKRAN Ouadia
+Missions :Suivre le projetDesign Lab 3Ddepuis la phase de conception jusqu’à la phase de
+mise en œuvre (analyse des besoins clients, spécifications fonctionnelles, lotissements, livrables,
+critères de réception, etc.). Piloter le projet en constituant, organisant, coordonnant et animant
+l’équipe selon le cahier des charges (demande du client, budget, délais). Livrer le projet au niveau
+de qualité attendu par le client.
+—Responsable Technique et Intelligence Artificielle :BEN AYAD Douae
+Missions :Développer les modules d’intelligence artificielle, concevoir et maintenir les systèmes
+numériques, collaborer à la mise en place de la plateforme IA et assurer la veille technologique.
+—Responsable Financier :AHARRAN Noura
+Missions :Élaborer le plan financier, gérer la trésorerie, rechercher des financements et conseiller
+la direction sur les décisions d’investissement.
+—Responsable Conception et Impression 3D :TAUIL Hafsa
+Missions :Concevoir et produire les prototypes, assurer la maintenance et le calibrage des
+équipements, accompagner les utilisateurs dans la conception de leurs modèles et promouvoir les
+solutions durables.
+—Responsable Marketing :AKHRIF Salma
+Missions :Élaborer la stratégie de communication du Design Lab 3D, gérer la présence digitale
+(site web, réseaux sociaux, campagnes publicitaires), organiser des événements et valoriser les
+réalisations du laboratoire.
+9
+
+--- Page 10 ---
+Figure 2.2– Organigramme du projet
+10
+
+--- Page 11 ---
+Chapitre 3
+Contexte
+Design Lab 3D voit le jour à un moment clé où plusieurs grandes tendances du monde actuel
+rendent notre projet pertinent et nécessaire.
+3.1 L’impression 3D : l’usine de demain, accessible à tous
+L’impression 3D n’est plus une nouveauté, c’est une révolution. Elle permet de créer presque
+n’importe quel objet, rapidement et sur mesure. Finis les longs délais et les coûts énormes des usines
+traditionnelles. Aujourd’hui, on peut passer d’une idée à un objet physique en un temps record.
+Que l’on soit une petite entreprise, un inventeur ou un artiste, l’impression 3D offre une liberté de
+création incroyable. Elle répond à un besoin croissant : celui de pouvoir fabriquer des prototypes ou
+des pièces uniques sans avoir une grosse usine. C’est ça, la fabrication du futur, et elle est à portée de
+main.
+3.2 L’intelligence artificielle : le cerveau qui aide à créer
+L’intelligence artificielle (IA) est partout, et elle change aussi la façon dont on conçoit les choses.
+Dans le design et la fabrication, l’IA est un assistant puissant qui offre plusieurs avantages :
+—Elle dessine mieux :Une idée vague peut être transformée en un modèle 3D précis. L’IA
+suggère les meilleures formes et les meilleurs matériaux pour que l’objet soit solide, léger ou
+économique.
+—Elle simplifie la création :Même sans expertise en logiciel de design, l’IA guide l’utilisateur
+et rend la création 3D accessible à tous.
+En bref, l’IA nous aide à aller plus vite et à faire mieux, en nous offrant des solutions innovantes.
+3.3 Penser local et écologique : le « Made in Maroc » et le recyclage
+Aujourd’hui, il est essentiel de protéger notre planète et de soutenir notre économie locale.
+—Matériaux responsables :Nous privilégions les matériaux recyclés ou issus de sources locales.
+C’est bon pour l’environnement et pour l’économie du Maroc.
+—Fabrication locale :Produire au Maroc, c’est valoriser nos talents et nos ressources. Le «
+Made in Maroc » est une fierté et un engagement. Design Lab 3D est fier de contribuer à cette
+dynamique.
+11
+
+--- Page 12 ---
+3.4 Le Maroc : un terrain fertile pour l’innovation
+Le Maroc est un pays dynamique, où l’envie d’entreprendre et d’innover est très forte.
+—Un besoin en innovation :Étudiants, entrepreneurs, designers... beaucoup ont des idées mais
+manquent d’outils pour les concrétiser. Nous offrons la solution pour prototyper rapidement et
+concrètement.
+—Développer les compétences :Nous voulons aussi aider à former et à inspirer la prochaine
+génération de créateurs marocains, en leur faisant découvrir les possibilités de l’impression 3D
+et de l’IA.
+Design Lab 3D est donc bien plus qu’un simple atelier. C’est une plateforme d’innovation et de
+co-création qui répond aux besoins actuels du marché marocain, en alliant technologie, écologie et
+créativité.
+12
+
+--- Page 13 ---
+Chapitre 4
+Plan commercial
+4.1 Introduction
+Aujourd’hui, la technologie et la fabrication numérique deviennent de plus en plus importantes
+dans l’économie. Pour que notre projet Design Lab 3D réussisse, nous devons bien comprendre le
+marché et avoir un plan clair.
+Dans ce chapitre, nous présentons notre plan commercial. Il contient deux grandes parties.
+La première partie parle de l’étude du marché. Nous expliquons nos services, pourquoi ils sont
+intéressants comparés aux autres entreprises, et comment se porte le marché de l’impression 3D au
+Maroc. Nous avons aussi fait une enquête pour connaître ce que nos clients veulent vraiment et les
+problèmesqu’ilsrencontrent.Nousregardonsaussiquisontnosconcurrentsetoùnousallonstravailler.
+La deuxième partie présente notre plan marketing. Nous expliquons comment nous voulons nous
+placer sur le marché, nos prix, comment les clients peuvent nous trouver, comment nous allons com-
+muniquer avec eux, et comment nous organisons notre travail pour offrir un bon service.
+Le but de ce chapitre est de montrer que Design Lab 3D peut marcher et de donner un plan clair
+pour atteindre nos objectifs sur le marché.
+4.2 Étude de marché
+L’étude de marché est un processus qui permet de tester une idée et de réduire les incertitudes et
+les risques. C’est un moyen de connaître les chances de succès d’une entreprise avant de se lancer.
+4.2.1 Description des services
+LeDesign Lab 3Dpropose un ensemble de services innovants comme technologie, créativité
+et accompagnement personnalisé, pour les étudiants, entrepreneurs, artisans et entreprises souhai-
+tant prototyper ou améliorer leurs produits à l’aide des technologies numériques et de l’intelligence
+artificielle.
+—Modélisation et conception par l’IA :le laboratoire contient des outils de modélisation
+3D intelligents capables de générer ou d’améliorer des modèles à partir d’idées, d’images ou de
+descriptions textuelles.
+—Impression 3D et fabrication numérique :Design Lab 3D offre un service d’impression 3D
+qui permet de créer rapidement des prototypes ou pièces personnalisées.
+13
+
+--- Page 14 ---
+—Accompagnement de projet :Design Lab 3D accompagne chaque client dans le développe-
+ment de son idée. Lorsqu’un client présente un concept, les experts en design et en technologie
+l’aident à le développer, le modéliser et le concrétiser. Le laboratoire propose aussi une formation
+personnalisée pour apprendre à utiliser les outils de modélisation 3D et d’intelligence artificielle
+disponibles sur la plateforme.
+—Plateforme numérique :Notre projet Design Lab 3D fonctionne avec deux niveau qui se
+complètent :
+—Découverte des services et contact :a ce niveau, la plateforme est faite pour les
+nouveaux clients ou les débutants. Elle présente nos services, nos travaux, et contient un
+formulaire de contact ainsi qu’un espace pour le contrat afin de commencer la collaboration.
+—Services IA et accompagnement :niveau des clients ayant des contrats avec l’atelier.
+Le client a un accès plus avancé. Elle utilise notre modélisation par intelligence artificielle
+qui aide le client à développer et améliorer son idée. L’IA donne aussi des conseils sur les
+matériaux et travaille avec nos experts pour transformer l’idée en un projet réel et réussi.
+— La plateforme offre aussi une vue de l’avancement de processus.
+4.2.2 Avantages par rapport à la concurrence
+—Accessibilité et rapidité :Les utilisateurs peuvent obtenir leur service facilement et rapide-
+ment via l’application, sans avoir besoin de se déplacer ni d’attendre longtemps, contrairement
+aux services traditionnels.
+Permet aux utilisateurs d’éviter de perdre du temps dans de longues démarches administratives.
+—Plateforme facile à utiliser :Une plateforme en ligne facile à utiliser permet aux utilisateurs
+d’accéder facilement aux services tels que la réservation, le suivi, le paiement et la gestion des
+projets via l’application web.
+—Création et qualité des prototypes :Permettre aux utilisateurs de créer rapidement des
+prototypes tout en maintenant leur qualité. Ils peuvent également bénéficier des conseils d’ex-
+perts et de l’intelligence artificielle intégrée pour améliorer leurs prototypes avant la fabrication,
+afin de garantir la qualité.
+—Transparence et planification :Permet aux utilisateurs de connaître le coût à l’avance pour
+planifier , sans aucun frais caché.
+4.2.3 Évaluation du marché total
+Le marché de l’impression 3D au Maroc est sur le point de connaître une amélioration régulière
+de son taux de croissance entre 2025 et 2029. Celui-ci passera de 2,61 % en 2025 à 5,05 % en 2029
+de manière progressive. Et tout ça montre que cette technologie commence à se propager de plus
+en plus sur le marché. De plus en plus d’entreprises dans les domaines de la santé, de l’automobile,
+de l’éducation et de l’aviation s’intéressent à l’impression 3D pour sa rapidité de production et la
+diminution des coûts.
+4.2.4 Méthodologie de l’étude
+L’étude a été réalisée à l’aide d’un formulaire Google Forms diffusé en ligne auprès d’un public
+varié : étudiants, entrepreneurs, enseignants et professionnels. Le formulaire a été actif à partir du28
+14
+
+--- Page 15 ---
+octobre 2025afin de permettre à un maximum de participants de répondre et a inclus deux types
+d’analyses
+—Quantitative :à travers un questionnaire à choix multiples qui permet de mesurer les besoins,
+les comportements et les attentes des participants.
+—Qualitative :en utilisant des questions ouvertes qui donnent aux participants l’opportunité
+d’exprimer leurs points de vue et propositions sur le projet Design Lab 3D.
+Description de l’étude :
+—Nombre de répondants :61 participants
+—Profil des répondants :
+— Âge : 82% entre 18 et 25 ans, 9,8% entre 26 et 35 ans, 4,9% entre 36 et 45 ans
+— Statut : 70,5% étudiants, 13,1% employés, reste : entrepreneurs et professionnels
+— Domaines : principalement technologie, informatique et design, quelques-uns dans com-
+merce, santé, droit et génie civil
+— Ville de résidence : 54,1% Tétouan, 18% Tanger, 9,8% Rabat, autres villes : Casablanca,
+Martil, Nador, etc.
+4.2.5 Objectifs du questionnaire
+— Savoir ce que les participants connaissent sur la fabrication numérique et l’impression 3D.
+— Vérifier l’intérêt et le besoin pour un laboratoire comme Design Lab 3D.
+— Comprendre les difficultés des jeunes créateurs et innovateurs (manque de matériel, coût trop
+élevé, besoin d’aide).
+— Voir si les participants sont intéressés par les services proposés : modélisation 3D, formation,
+accompagnement de projets, accès à des outils partagés.
+— Connaître leurs attentes sur le prix, la fréquence d’utilisation et l’utilité du service.
+4.2.6 Analyse des réponses au questionnaire
+Figure 4.1– Connaissance de la fabrication
+numériqueNous remarquons, à partir du graphique, que 86,9
+%despersonnesontdéjàentenduparlerdelafabri-
+cation numérique ou de l’impression 3D, tandis que
+13,1 % ne la connaissent pas. Cela montre l’impor-
+tance de la persuasion et du marketing ciblé. Dans
+ce cas, il est possible de se concentrer sur les avan-
+tages concrets tels que le gain de temps, la per-
+sonnalisation, etc., pour les personnes ayant déjà
+une certaine connaissance du domaine, et d’adop-
+ter une approche éducative et démonstrative pour
+les débutants qui n’ont pas encore de notions sur
+le sujet. Ainsi, le fait que la majorité ait déjà une
+connaissance préalable facilitera la mission de De-
+signLab_3D dans la sensibilisation et la promotion
+de ses services.
+15
+
+--- Page 16 ---
+Figure 4.2– Sources d’information sur la fa-
+brication numériqueNous constatons, à partir du graphique, que 69,8
+% des répondants ont découvert la fabrication nu-
+mérique ou l’impression 3D à travers Internet et
+les réseaux sociaux, tandis que 22,6 % l’ont connue
+via l’université ou l’école. Les autres sources, telles
+que les événements technologiques, les amis ou
+collègues, et les films (MOVIE), représentent une
+proportion plus faible. L’adoption du marketing
+numérique comme option principale par Design-
+Lab_3D est essentielle. À partir de ces informa-
+tions, il est également nécessaire de collaborer avec
+les universités et les écoles, considérées comme la
+deuxième source la plus influente dans la diffusion
+des connaissances dans ce domaine.
+Figure 4.3– Utilisation des services d’im-
+pression 3DNous constatons, à partir du graphique, que 80,3
+% des répondants n’ont jamais utilisé un service
+d’impression 3D ou de conception numérique, tan-
+dis que seulement 19,7 % l’ont déjà fait. Ce résultat
+met en évidence que, bien que la fabrication nu-
+mérique soit connue par certains, son usage reste
+encore très limité auprès du public interrogé. Cela
+révèle une opportunité importante de sensibilisa-
+tion et de démocratisation de ces technologies.
+Figure 4.4– Perception du laboratoire Desi-
+gnLab_3DD’après le graphique, 55,7 % des personnes interro-
+gées considèrent qu’un laboratoire comme Design-
+Lab_3D sert principalement à créer des prototypes
+d’objets ou de produits, tandis que 16,4 % l’as-
+socient à la collaboration entre créateurs et 11,5
+% à l’apprentissage des outils technologiques. De
+plus, 9,8 % voient ce type de laboratoire comme
+un espace pour découvrir l’intelligence artificielle,
+et 6,6 % ne savent pas encore clairement son uti-
+lité. Ces résultats montrent que DesignLab_3D est
+perçu avant tout comme un espace d’innovation et
+de prototypage, tout en soulignant la nécessité de
+renforcer la sensibilisation auprès du public encore
+peu informé.
+16
+
+--- Page 17 ---
+Figure 4.5–Difficultésrencontréespourréa-
+liser les projetsD’après ce graphique, la majorité des personnes ont
+du mal à réaliser leurs idées ou projets : 61,7 %
+disent que ça leur arrive parfois et 31,7 % sou-
+vent. Seulement 6,6 % n’ont pas ce problème. Cela
+montre que beaucoup de gens ont des idées mais ne
+savent pas toujours comment les concrétiser, soit
+par manque de moyens, de compétences ou d’ac-
+compagnement. Un espace comme DesignLab_3D
+peut donc vraiment les aider en leur offrant du sou-
+tien, des outils et des conseils pour passer de l’idée
+à la réalité.
+Figure 4.6– Principaux obstacles rencontrésD’après ce graphique, le principal obstacle empê-
+chant la concrétisation des projets ou idées est le
+manque d’accompagnement : 43,4 % des personnes
+le citent. Viennent ensuite le manque d’équipe-
+ments technologiques (22,6 %), le manque de com-
+pétences (18,9 %) et le coût trop élevé (15,1 %). En
+fait, ce qui manque le plus, c’est un bon accompa-
+gnement. Beaucoup de gens ont des idées, mais ils
+ne savent pas comment s’y prendre ou par où com-
+mencer. C’est exactement pour ça qu’un endroit
+comme le DesignLab_3D est si important : on y
+trouve des experts pour vous guider, du matériel à
+disposition, et on apprend en faisant.
+Figure 4.7– Services préférés des partici-
+pantsD’après les résultats, la modélisation et design 3D
+est le service qui intéresse le plus les personnes in-
+terrogées (63,3 %), suivie de près par l’impression
+3D (58,3 %). Ce qui est frappant, c’est que plus de
+la moitié des gens souhaitent également un accom-
+pagnement pour leurs projets et des formations. En
+clair, les gens ne veulent pas juste avoir accès à des
+machines; ils veulent apprendre à s’en servir et être
+guidés dans leurs projets. C’est exactement ce que
+propose un espace comme DesignLab_3D : un en-
+droit où on trouve à la fois les outils, la formation
+et le soutien pour passer de l’idée à la réalisation.
+17
+
+--- Page 18 ---
+Figure 4.8– Objectifs prioritaires des parti-
+cipantsLa plupart des participants souhaitent surtout ga-
+gner du temps lorsqu’ils réalisent leurs projets (45
+%). Plusieurs veulent aussi réduire les coûts (20
+%) et apprendre de nouvelles technologies (15 %).
+D’autres recherchent de l’aide et la possibilité de
+travailler avec d’autres personnes.
+En conclusion, on peut dire que la majorité des
+participants veut avant tout gagner du temps et
+réduire les coûts pour mener à bien leurs projets.
+L’apprentissage et l’accompagnement restent im-
+portants pour certains, ce qui montre que notre
+projet doit se concentrer sur la rapidité, l’efficacité
+et un soutien simple et pratique pour ses utilisa-
+teurs.
+Figure 4.9– Fréquence d’utilisation envisa-
+géeLa majorité des personnes (40 %) aimeraient utili-
+ser Design Lab 3D plusieurs fois par mois. 26,7 %
+pensent l’utiliser une fois par mois, tandis que
+13,3 % l’utiliseraient régulièrement et 20 % seule-
+ment une fois par an.
+Bref, ces résultats montrent que la plupart des gens
+sont intéressés à utiliser souvent le service, ce qui
+prouve qu’il y a un vrai besoin et une bonne de-
+mande pour Design Lab 3D.
+Figure 4.10– Budget pour une impression
+3DLa plupart des participants (35,6 %) sont prêts à
+investir entre 100 et 300 MAD pour une impression
+3D. Ensuite, 33,9 % accepteraient de payer moins
+de 100 MAD, ce qui montre une recherche de prix
+abordable. Une partie plus réduite (16,9 %) serait
+prête à payer entre 300 et 600 MAD, tandis que
+seulement 13,6 % dépenserait plus de 600 MAD.
+On peut donc dire que la majorité préfère des ta-
+rifs accessibles, autour de 100 à 300 MAD, ce qui
+indique que le service doit rester abordable pour
+attirer plus de clients.
+18
+
+--- Page 19 ---
+Figure 4.11– Budget pour une formationLa plupart des personnes (41,7 %) veulent payer
+moins de 200 MAD pour une formation. Ensuite,
+40 % préfèrent un prix entre 200 et 500 MAD.
+Peu de gens (15 %) peuvent payer entre 500 et
+1000 MAD,et très peu (3,3 %) plus de 1000 MAD.
+Cela signifie que la majorité des répondants préfère
+des formations à prix modéré, ce qui montre que
+pour attirer plus de clients, les formations propo-
+sées parDesign Lab 3Ddoivent rester abordables
+et accessibles.
+Figure 4.12– Facteurs d’attractivité du la-
+boratoireLa majorité des participants pensent qu’un labora-
+toirecommeDesignLab3Dseraitattractifs’ilcom-
+bine innovation, technologie et accompagnement
+pratique. Plusieurs confirment que ce laboratoire
+serait très important au Maroc parce qu’il propose
+des équipements modernes, des formations et des
+services accessibles, et aussi un espace collaboratif
+où étudiants, artisans et entrepreneurs peuvent dé-
+velopper leurs idées.
+Plusieursréponsesinsistentaussisurlavaleurajou-
+tée de l’IA et de la modélisation 3D, ainsi que sur la
+possibilité de transformer rapidement les idées en
+projets concrets. Le concept est nouveau et il n’y a
+pas encore ce type de laboratoire au Maroc, ce qui
+est un point fort.
+Comme conclusion, pour que Design Lab 3D soit
+attractif, il doit miser sur la technologie, l’IA,
+la modélisation et l’accompagnement personnalisé,
+toutenrestantunlieuinnovantetcollaboratifpour
+tous les créateurs.
+Figure 4.13– Intérêt pour tester Design Lab
+3D au lancementLa majorité des participants (62,3%) sont intéres-
+sés à visiter ou tester Design Lab lors du lance-
+ment. Environ 27,9% pourraient être intéressés, et
+seulement 9,8% ne souhaitent pas participer. Cela
+montre qu’un bon nombre de personnes sont mo-
+tivées à découvrir et tester le laboratoire dès son
+ouverture.
+19
+
+--- Page 20 ---
+Figure 4.14– Souhait d’être informé de l’ou-
+vertureOn voit que presque tout le monde (88,1%) veut
+être informé quand Design Lab 3D va ouvrir, et
+seulement quelques-uns (11,9%) ne veulent pas. Ça
+montre que le projet intéresse beaucoup de gens et
+qu’ils veulent savoir comment il avance et quand il
+va commencer.
+4.2.7 Part de marché visée
+d’affaires Pour la première année, Nous prévoyons de capturer environ 10 % du marché potentiel,
+soit 1 000 clients intéressés par la modélisation 3D, l’impression 3D et l’accompagnement de projets
+numériques. Nous pensons pouvoir atteindre cet objectif grâce à notre accompagnement personnalisé,
+à nos deux plateformes complémentaires et à une communication adaptée à nos clients.
+4.2.8 Les concurrents
+FabLab Casablanca :est le premier FabLab – ou laboratoire de fabrication – de la région du
+Grand Casablanca. C’est à la fois un espace pour créer des objets physiques et un centre de partage
+de connaissances. Au FabLab Casablanca, la culture du Do It Yourself (DIY) est encouragée. Grâce
+à l’accès à des outils de fabrication numérique tels que les imprimantes 3D, les découpeuses laser, les
+équipements électroniques et un atelier traditionnel, toute personne, quel que soit son niveau ou son
+parcours, peut concevoir, prototyper et fabriquer.
+3D CAT :est une entreprise marocaine d’impression 3D. Fondée en 2015 et basée à Casablanca,
+3D CAT a pour objectif de démocratiser la technologie additive et d’encourager le public marocain,
+qu’il s’agisse d’individus ou d’entreprises, à l’adopter dans divers domaines, en offrant des solutions
+rapides, abordables et de qualité. Nos domaines d’expertise sont la fabrication, l’industrie, le dentaire
+et les applications socioculturelles.
+Thales Group – Centre de compétence impression 3D métal à Casablanca :Thales
+soutient l’ambition du Maroc de progresser dans le secteur aéronautique et inaugure son Centre de
+Compétence Industriel à Casablanca, spécialisé dans la fabrication additive métallique. Ce Centre de
+Compétence Industriel s’inscrit dans le cadre du Plan d’Accélération Industrielle 2014-2020, soutenu
+par le Royaume du Maroc, qui favorise le développement d’un écosystème innovant impliquant Thales
+et ses fournisseurs locaux, y compris la création d’un centre de compétence industrielle de haute
+technologie. Réparti sur une superficie de 1000 m2, dans la zone Midparc à Casablanca, ce centre
+emploiera à terme environ 20 ingénieurs et techniciens. Il est actuellement équipé de deux machines
+utilisant la technologie dite de fusion sélective par laser (Selective Laser Melting). Cette technique,
+qui consiste à fusionner des poudres d’alliage métallique à l’aide d’un laser haute intensité, permet de
+fabriquer des pièces métalliques d’une complexité inégalée, impossibles à produire avec les technologies
+actuelles. Elle se libère des contraintes de fiabilité élevée de la fabrication traditionnelle, tout en
+réduisant le nombre de pièces utilisées et en les allégeant. Les premières séries QSE seront produites
+en aluminium et titane, matériaux largement utilisés dans le secteur aéronautique. À moyen terme,
+Thales prévoit d’acquérir 10 machines supplémentaires.
+20
+
+--- Page 21 ---
+Nom du concurrent Forces Faiblesses
+FabLab Casablanca Premier FabLab de Casablanca,
+toute personne, quel que soit son
+niveau, peut concevoir, prototyper
+et fabriquer, culture du DIY (Do It
+Yourself)Ressources financières limitées
+3D CAT Offre complète : modélisation 3D,
+impression 3D, usinage CNC, dé-
+coupe laser, électroniqueTaille réduite : capacités de produc-
+tion, R&D et exportation limitées
+face à des acteurs internationaux
+Thales Group – Centre de
+compétence impression 3D
+métal à CasablancaActeur international majeur, tech-
+nologie avancéeAxée uniquement sur la fabrication
+métallique aéronautique
+Table 4.1– Analyse des principaux concurrents
+4.2.9 Limite géographique du marché
+Dans un premier temps, notre service ciblera Tétouan, Tanger, Rabat et Casablanca. Ces villes
+contiennent plusieurs entreprises innovantes, écoles d’ingénieurs et universités scientifiques; c’est un
+environnement favorable pour notre service. Nous prévoyons une expansion progressive vers d’autres
+villes du Maroc.
+4.2.10 L’emplacement de l’entreprise
+Le Design Lab 3D sera basé à Tétouan, parce que c’est une ville qui regroupe à la fois des étudiants,
+des entrepreneurs et des créateurs venant de différentes régions. Ce choix est stratégique, car il permet
+deresterprochedenotreprincipalecible:lesjeunesinnovateurs,lesuniversitésetlespetitesentreprises
+locales. Elle est aussi située à côté de la ville de Tanger, considérée comme le deuxième pôle industriel
+du Maroc.
+Malgré que notre activité dépende des plateformes numériques, notre atelier de fabrication sera
+prévu pour la gestion, les rencontres clients et la supervision des projets. Grâce à notre plateforme en
+ligne, nous pourrons aussi collaborer avec des clients venant d’autres villes du Maroc ou de l’étranger,
+sans être limités par la distance. Cette flexibilité renforce notre visibilité et nous permet d’élargir notre
+marché au-delà de Tétouan.
+4.2.11 Analyse SWOT(strengths, weaknesses, opportunities, Threats)
+1 Forces (Strengths)
+Chez Design Lab 3D, l’équipe a réussi à regrouper dans un même endroit la conception numérique,
+l’impression 3D et l’intelligence artificielle, ce qui est assez rare au Maroc. L’équipe est jeune et
+dynamique, toujours prête à tester de nouvelles idées, ce qui permet à l’entreprise de s’adapter vite
+quand le marché change ou quand de nouvelles opportunités apparaissent.
+En plus, le fait d’avoir accès à du matériel moderne, comme les imprimantes 3D et des logiciels
+de conception performants, permet de réaliser des projets précis et soignés. Cette combinaison entre
+créativité, savoir-faire technique et curiosité pour la recherche donne à Design Lab 3D un vrai avantage
+21
+
+--- Page 22 ---
+et la place comme un acteur innovant dans un secteur qui est encore en train de se développer dans
+le pays.
+2 Faiblesses (Weaknesses)
+MêmesiDesignLab3Dadebonnesbases,ilresteencoreunejeunestructurequidoitconsoliderson
+développement. Les ressources financières sont limitées, ce qui complique parfois l’achat de nouveau
+matériel, le renforcement de la communication ou la formation de l’équipe.
+En plus, le laboratoire n’est pas encore très connu, et beaucoup de gens ne comprennent pas bien
+l’intérêt de la fabrication numérique ou de l’impression 3D. Il faudra donc du temps et des efforts pour
+se faire un nom et sensibiliser le public aux services qu’on propose.
+3 Opportunités( opportunities)
+En ce moment, le Maroc est en plein mouvement vers la digitalisation et la modernisation de
+son industrie, ce qui est une bonne nouvelle pour Design Lab 3D. Beaucoup d’écoles, d’universités et
+d’entreprises s’intéressent de plus en plus à la modélisation 3D et au prototypage rapide. Cela permet
+de nouer des partenariats, d’expérimenter de nouvelles idées et de se faire connaître.
+4 Menaces (Threats)
+Bien sûr, il y a des défis à relever. La concurrence avec d’autres laboratoires déjà installés ou des
+prestataires indépendants peut rendre la visibilité et la notoriété plus difficiles à gagner. En plus, les
+prix des matériaux peuvent changer, et il n’est pas toujours facile d’importer certains équipements.
+4.3 Plan Marketing
+4.3.1 Produit
+Design Lab 3D fournit à ses clients une plateforme intégrant un assistant intelligent basé sur des
+datasets contenant des informations fournies par les meilleurs designers du monde de l’impression 3D.
+Nous incluons également des datasets et des bases de connaissances sur les types de matériaux utiles
+et adaptés à chaque type d’objet ou de produit à imprimer. Pour la phase d’accompagnement, nous
+avons aussi utilisé des LLM performants afin d’assurer une communication fluide entre le client et
+l’assistant IA.
+Notre modèle peut ainsi fournir des suggestions 3D de produits à imprimer en utilisant des impri-
+mantes 3D de haute précision, avec des matériaux de bonne qualité et à faible coût. Tout cela vise à
+assurer la confiance de nos clients en leur offrant un service de haute qualité, afin qu’ils soient satisfaits
+et reviennent travailler avec nous.
+4.3.2 Prix
+Pour la stratégie de prix adoptée dans notre laboratoire Design Lab 3D, nous avons cherché à
+concrétiser les idées des clients au coût le plus bas possible, afin que l’ensemble de nos clients cibles
+(étudiants, ingénieurs, architectes, designers, etc.) puissent accéder à nos services. Nous avons adopté
+deux stratégies principales :
+22
+
+--- Page 23 ---
+—Impressiond’unproduitdéjàprêt:leclientpossèdedéjàl’étudeetlaconceptiondesonidée.
+Il paie uniquement le coût d’impression, incluant les charges des matériaux, des imprimantes et
+du personnel. Nous proposons une remise de 10% pour les étudiants et de 5% pour les nouveaux
+clients.
+—AccompagnementparnotreassistantIAetnosdesigners:leclientauneidéemaispasde
+design initial, ou possède un produit nécessitant une amélioration. En plus du coût d’impression,
+nous ajoutons les frais d’accompagnement incluant la formation. Comme pour la première offre,
+nous proposons 10% de remise pour les étudiants, 5% pour les nouveaux clients, ainsi que des
+remises ponctuelles. Enfin, pour les clients réguliers imprimant de grandes quantités, une remise
+pouvant atteindre 25% est envisageable.
+4.3.3 Place
+Nous avons choisi d’implanter notre laboratoire dans la ville de Tétouan, au centre-ville, afin
+d’assurer une proximité avec l’université, notre principal bassin de clients cibles. Nous offrons deux
+modalités d’accès à nos services :
+—En ligne :plateforme disponible 24h/24 et 7j/7, permettant de suivre tout le processus.
+—Sur place :accès direct à notre atelier, ouvert du lundi au vendredi de 9h à 18h. Nous proposons
+également un service de livraison partout au Maroc.
+4.3.4 Promotion (stratégie de communication)
+Nous distinguons trois moyens principaux de communication avec nos clients et notre public cible :
+—Communication avec le public cible :stratégie de marketing moderne avec publicités ba-
+sées sur des moteurs intelligents diffusant les annonces au public pertinent (recommandations
+IA). Nous collaborons également avec des influenceurs entrepreneurs, designers et experts. Nos
+réseaux sociaux incluent LinkedIn, Instagram et Facebook.
+—Passation de commande :les commandes s’effectuent via notre plateformeDesignLab_3D
+(inscription requise), ou via nos contacts directs (email, téléphone). La visite physique de l’atelier
+est aussi possible.
+—Communication avec les clients ayant passé commande :une équipe composée d’experts
+en design, de conseillers et de formateurs accompagne les clients durant toutes les étapes de
+conception.
+4.3.5 People (personnes)
+Nous définissons ici les profils intervenant dans notre atelier DesignLab_3D :
+—Service clients :personnel compétent en communication, adaptabilité et persuasion. Ils as-
+surent également l’organisation de réunions de suivi.
+—Experts en design :professionnels accompagnant les clients dans la conception et l’amélio-
+ration de leurs produits, maîtrisant également les outils d’intelligence artificielle utilisés pour le
+design. Ils forment aussi les clients à l’utilisation autonome de ces outils.
+—Conseillers :experts en études de faisabilité et en choix des matières premières, guidant les
+clients vers les matériaux alliant qualité et coût optimal. L’IA soutient également l’analyse et la
+prise de décision.
+23
+
+--- Page 24 ---
+—Techniciens :responsables de l’impression 3D, maîtrisant l’utilisation des imprimantes, la pré-
+paration des modèles et la sélection des matériaux adaptés.
+4.3.6 Process (parcours client)
+Après inscription sur notre plateforme, prise de contact ou visite directe de l’atelier, trois cas de
+figure sont possibles :
+—Produit prêt à être imprimé :nous offrons un service d’impression 3D de haute précision,
+avec une grande variété de matériaux et de couleurs.
+—Produit nécessitant une amélioration :notre équipe et notre système d’IA améliorent le
+design et l’architecture du produit (forme, dimensions, couleurs, matières, etc.).
+—Idée nécessitant un développement complet :notre équipe collabore avec le client pour
+développer une architecture et un design optimal dès le début.
+Une fois le produit final validé, notre équipe technique procède à l’impression selon les modèles
+3D, les spécifications de couleurs, matériaux et précisions. Ensuite vient l’étape de packaging puis la
+livraison, soit sur place, soit via notre service de livraison.
+4.3.7 Physical Evidence (preuves physiques)
+Les preuves physiques représentent l’ensemble des éléments tangibles et visibles qui rassurent
+nos clients et renforcent la crédibilité de DesignLab·3D. Ces éléments jouent un rôle essentiel dans
+l’expérience client et démontrent notre professionnalisme.
+1. Notre plateforme numérique
+Notre plateforme web constitue la vitrine principale de DesignLab·3D. Elle a été conçue pour
+offrir une expérience utilisateur fluide et professionnelle :
+—Interface moderne et intuitive :Design épuré aux couleurs de notre identité (bleu et noir),
+navigation simple et claire
+—Visualisation 3D interactive :Vous pouvez visualiser et manipuler vos modèles 3D directe-
+ment depuis votre navigateur, pivoter l’objet, zoomer et examiner chaque détail
+—Suivi en temps réel :Tableau de bord personnel vous permettant de suivre l’avancement de
+votre projet étape par étape (conception, validation, impression, finition, livraison)
+—Chat intégré :Communication directe avec votre designer assigné pour poser vos questions et
+demander des modifications
+—Galerie de réalisations :Portfolio présentant nos projets terminés avec photos haute qualité,
+descriptions techniques et témoignages clients
+Cette plateforme est accessible 24h/24 et 7j/7, vous offrant une totale autonomie dans la gestion
+de vos projets.
+24
+
+--- Page 25 ---
+Figure 4.15– Interface et écrans de la plateforme
+La figure 4.15 présente notre page d’accueil avec un design moderne et professionnel. Vous y
+retrouvez facilement toutes les informations essentielles :
+1. Nos services: une section détaillant les prestations principales, incluant la conception 3D,
+l’impression, le prototypage et l’assistance personnalisée.
+2. Galerie de réalisations: un espace illustré regroupant des exemples de projets réalisés,
+permettant de mettre en avant la qualité du travail et l’expertise de l’équipe.
+3. Contacts: des informations accessibles immédiatement pour faciliter la prise de contact, qu’il
+s’agisse d’une demande d’information, d’un devis ou d’un accompagnement.
+Grâce à son organisation harmonieuse et son esthétique soignée, la page d’accueil offre une expé-
+rience utilisateur optimale, tout en renforçant la crédibilité et l’aspect professionnel de la plateforme.
+25
+
+--- Page 26 ---
+Figure 4.16– Tableau de bord client avec aperçu des projets
+Le tableau de bord client (figure 4.16) vous permet de gérer facilement tous vos projets en cours.
+Vous voyez immédiatement l’état d’avancement de chaque projet, les messages non lus et les actions
+à effectuer.
+26
+
+--- Page 27 ---
+Figure 4.17– Page de détails d’un projet avec visualiseur 3D
+La page de détails de projet (figure 4.17) constitue le cœur de notre plateforme. Vous y trouvez
+le visualiseur 3D interactif, les options de personnalisation, les suggestions de notre IA et l’historique
+complet des modifications.
+27
+
+--- Page 28 ---
+Figure 4.18– Interface de chat avec le designer
+L’interface de messagerie (figure 4.18) facilite la communication avec votre designer. Chaque
+échange est archivé, vous permettant de retrouver facilement toutes les décisions prises concernant
+votre projet.
+2. Interface administrateur
+Pour assurer une gestion optimale et transparente, notre équipe dispose d’un tableau de bord
+administrateur complet. Ce tableau de bord administrateur (figure 4.19) permet à notre équipe de
+superviser tous les projets en cours, de suivre les statistiques de performance et de gérer efficacement
+les ressources du laboratoire.
+28
+
+--- Page 29 ---
+Figure 4.19– Tableau de bord administrateur - Vue d’ensemble
+4.3.8 Nos livrables
+Chaque projet livré est accompagné d’éléments qui témoignent de notre professionnalisme :
+—Emballage soigné :Cartons recyclés de qualité, protection adaptée, étiquette personnalisée
+avec votre nom
+—Fiche technique :Document récapitulatif présentant les caractéristiques de votre objet (di-
+mensions, matériau, poids, instructions d’entretien)
+—Photos du processus :Album numérique documentant les différentes étapes de fabrication de
+votre projet
+—Fichiers numériques :Copie des modèles 3D en format STL pour vos archives personnelles
+—Garantie écrite :Document garantissant la qualité de fabrication pendant une période définie
+4.3.9 Notre présence digitale
+Pour rester connectés avec vous et démontrer notre expertise, nous maintenons une présence active
+en ligne :
+—Site web professionnel :Portfolio complet, blog avec tutoriels et actualités de l’impression
+3D
+29
+
+--- Page 30 ---
+—Réseaux sociaux actifs :Publications régulières sur Facebook, Instagram et LinkedIn mon-
+trant nos réalisations et coulisses
+—Chaîne YouTube :Vidéos tutorielles, time-lapse d’impressions, témoignages clients
+—Avis clients vérifiés :Témoignages authentiques visibles sur notre site et nos réseaux sociaux
+—Newsletter mensuelle :Informations sur nos nouveautés, promotions et conseils pratiques
+Figure 4.20– Galerie de créations sur notre site web
+Notre galerie en ligne (figure 4.20) présente nos meilleures réalisations avec des photos haute
+qualité, des descriptions détaillées et les matériaux utilisés. C’est une source d’inspiration pour vos
+futurs projets.
+30
+
+--- Page 31 ---
+Figure 4.21– Page de contact avec formulaire et informations
+La page de contact (figure 4.21) vous permet de nous joindre facilement via plusieurs canaux :
+formulaire en ligne, email, téléphone ou en visitant directement notre laboratoire. Nos horaires d’ou-
+verture et notre localisation sont clairement affichés.
+4.3.10 Notre image de marque cohérente
+Tous nos éléments visuels sont harmonisés pour créer une identité forte :
+—Logo professionnel :Présent sur tous nos supports (site, documents, emballages, vêtements
+du personnel)
+—Charte graphique respectée :Couleurs bleu et noir utilisées de manière cohérente partout
+—Slogan mémorable :« Donnez vie à vos idées » affiché clairement dans nos locaux et sur nos
+supports
+—Uniformes du personnel :T-shirts ou polos aux couleurs de l’entreprise pour une image
+professionnelle
+—Signalétique claire :Panneaux et affiches bien conçus pour guider les visiteurs dans nos locaux
+31
+
+--- Page 32 ---
+Figure 4.22– Carte de visite (front) Design-
+Lab·3D
+Figure 4.23– Carte de visite (back) Design-
+Lab·3D
+Tous ces éléments tangibles travaillent ensemble pour vous offrir une expérience rassurante et
+professionnelle. Ils témoignent de notre engagement à vous fournir un service de qualité, transparent
+et fiable. Chez DesignLab·3D, nous savons que votre satisfaction commence bien avant la livraison
+de votre projet : elle commence dès votre premier contact avec nous, que ce soit en ligne ou dans nos
+locaux.
+4.4 Conclusion
+L’étude de marché met en évidence une forte demande pour un laboratoire comme Design Lab
+3D, en raison des difficultés rencontrées par les utilisateurs pour concrétiser leurs projets, notamment
+le manque d’accompagnement, de compétences techniques et d’équipements avancés. Les services les
+plus recherchés — modélisation 3D, impression 3D, formations et accompagnement personnalisé —
+confirment que les utilisateurs ne souhaitent pas seulement accéder à des machines, mais bénéficier
+d’un véritable soutien pour transformer leurs idées en prototypes réels. De plus, les résultats montrent
+un grand intérêt pour une utilisation régulière du laboratoire et une préférence marquée pour des
+services accessibles financièrement, ce qui renforce la pertinence et la valeur ajoutée du projet.
+Sur le plan marketing, Design Lab 3D adopte une stratégie centrée sur l’accessibilité, l’innovation
+et l’accompagnement personnalisé, avec une implantation stratégique à Tétouan et une offre intégrée
+combinant intelligence artificielle, modélisation 3D et impression additive. Ce positionnement lui per-
+met de se différencier clairement de la concurrence et de viser l’acquisition d’environ 10% du marché
+dès la première année. En misant sur la proximité avec les utilisateurs, la créativité et la satisfaction
+client, Design Lab 3D se positionne comme un acteur clé de l’innovation locale, capable de soutenir
+étudiants, entrepreneurs et créateurs, et de contribuer activement au développement de l’écosystème
+numérique au Maroc.
+32
+
+--- Page 33 ---
+Chapitre 5
+Plan technique
+5.1 Introduction
+Le Plan Technique du projet DesignLab·3D repose sur trois axes essentiels : la performance des
+équipements, l’aménagement fonctionnel du local et la structuration de l’équipe. Ces éléments ont été
+choisis pour garantir une qualité de service élevée, une production fiable et une gestion efficace des
+coûts.
+Les équipements – imprimantes 3D, stations de travail, scanner et outils de post-traitement –
+constituent le cœur technologique du projet et assurent la précision et la rapidité des réalisations.
+L’aménagement du local est organisé de manière à optimiser les flux de travail, sécuriser les zones
+techniques et offrir un espace client agréable. Enfin, la structure de l’équipe permet une répartition
+claire des tâches entre conception, fabrication et gestion, afin de garantir un fonctionnement fluide et
+une expérience client professionnelle.
+Ce plan technique vise ainsi à poser les bases d’un atelier performant, organisé et capable d’ac-
+compagner efficacement le développement de DesignLab·3D.
+5.2 Matériel
+Au DesignLab·3D, nous privilégions l’utilisation de matériaux de haute performance et durables
+pour garantir une impression de qualité supérieure tout en respectant notre engagement écorespon-
+sable.
+5.2.1 Performances des équipements
+Technologies d’impressionEn ce qui concerne la technologieFDM(Fused Deposition Modeling),
+nous prévoyons d’utiliser des filaments recyclés tels que le PLA, le PETG et l’ABS biosourcé. Ces ma-
+tériaux présentent un équilibre optimal entre durabilité, précision et considérations environnementales.
+Dans le cadre des impressionsSLA(Stéréolithographie), nous utiliserons une résine standard pour
+les vérifications visuelles et une résine similaire à l’ABS pour les éléments fonctionnels soumis à des
+contraintes mécaniques. L’utilisation d’alcool isopropylique (IPA) et de films FEP/PFA assurera une
+qualité de finition stable et augmentera la longévité de nos équipements.
+33
+
+--- Page 34 ---
+5.2.2 Équipements à acquérir
+Catégorie Description
+Imprimantes 3D
+professionnelles2 imprimantes de haute précision pour divers
+matériaux (PLA, ABS, résine) permettant la
+fabrication de prototypes complexes
+Ordinateur puissant Station de travail HP Z2 G9 avec carte graphique
+performante pour la modélisation 3D et le
+traitement IA
+Ordinateurs standards 8 unités Lenovo ThinkStation P310 pour l’espace
+de modélisation et les postes de travail
+Scanner 3D Scanner professionnel pour numériser des objets
+physiques et créer des modèles 3D
+Mobilier d’atelier Tables de travail modulables, chaises ergonomiques,
+rayonnages et comptoir d’accueil
+Hébergement Cloud Infrastructure Cloud pour héberger la plateforme et
+les services IA (Plan Cloud-C : 4 vCore, 8 Go
+RAM, 160 Go SSD)
+Aménagement local Éclairage LED écoénergétique, décoration moderne,
+plantes et éléments naturels
+Équipements sécurité et
+réseauSystème de ventilation, isolation acoustique, réseau
+Wi-Fi haut débit, vidéosurveillance, alarme,
+extincteurs
+Table 5.1– Équipements et matériel durable – DesignLab·3D
+5.2.3 Matériaux pour impression 3D
+1. Filaments FDM
+Matériau Rôle principal Avantages clés
+PLA recyclé Prototypes, objets
+décoratifs, pièces non
+techniquesBiodégradable, écologique, facile
+à imprimer, finition propre et
+précise
+PETG recyclé Pièces techniques,
+boîtiers, éléments
+mécaniques légersRésistant à la chaleur, bonne
+adhérence, recyclable et durable
+ABS biosourcé Prototypes industriels,
+pièces fonctionnellesRésistant aux chocs et à la
+température, stable et durable,
+moins toxique que l’ABS
+classique
+Table 5.2– Filaments pour impression 3D (FDM)
+34
+
+--- Page 35 ---
+2. Résines SLA
+Matériau Rôle principal Avantages clés
+Résine standard Matériau de base pour
+toutes les impressions
+SLAIdéal pour maquettes et
+prototypes non fonctionnels,
+bonne qualité visuelle
+Résine ABS-like Créer des pièces solides et
+fonctionnellesPour pièces devant résister à des
+contraintes, usure ou
+manipulation
+Alcool
+isopropylique
+(IPA)Nettoyer les pièces
+imprimées après
+impressionGarantit une finition propre et
+lisse
+Film FEP/PFA Barrière entre la résine et
+l’écran LCDIndispensable au bon
+fonctionnement et à la précision
+d’impression
+Table 5.3– Résines pour impression 3D (SLA)
+3. Matériaux d’emballage écologiques
+Le conditionnement joue un rôle essentiel dans la préservation de la qualité des pièces imprimées
+et dans la réduction de l’impact environnemental. L’emballage du projet repose exclusivement sur des
+matériaux recyclables et biodégradables.
+Matériau Rôle principal Avantages clés
+Carton recyclé Emballage principal des
+produits finisRéutilisable, compostable,
+résistant et peu coûteux
+Papier kraft recyclé Protection interne et
+rembourrageRésistant, propre, écologique,
+alternative au plastique bulle
+Ruban adhésif
+écologiqueFermeture et sécurité des
+colisSans plastique, colle naturelle,
+recyclable avec le carton
+Table 5.4– Matériaux d’emballage écologiques
+5.2.4 Sélection des fournisseurs
+Pour assurer un approvisionnement de qualité, accessible et traçable, DesignLab·3D s’appuie sur
+des fournisseurs spécialisés et dignes de confiance, tant locaux qu’internationaux.
+35
+
+--- Page 36 ---
+1. Fournisseurs au Maroc
+Fournisseur Spécialité Localisation Atouts
+EcoPack Maroc Emballages
+écologiques et
+recyclablesCasablanca Engagement RSE,
+production locale,
+matériaux
+biodégradables
+3D Maroc Filaments,
+imprimantes et
+accessoiresCasablanca /
+TangerDistributeur officiel de
+marques internationales
+3D Smart
+FactoryFabrication additive
+et maintenanceCasablanca Support technique local,
+partenariats B2B
+Impression3D.ma E-commerce
+spécialiséCasablanca Livraison nationale,
+paiement à la
+commande
+RegenLab Maroc Matériaux
+biosourcés et
+recyclésRabat Recherche R&D,
+production éthique
+Table 5.5– Fournisseurs marocains – DesignLab·3D
+2. Fournisseurs internationaux
+Fournisseur Pays Spécialité Certifications
+Reflow Filament Pays-Bas Filaments recyclés ISO 14001, matériaux
+100% recyclés
+Prusament Rép. tchèque Filaments premium
+haute précisionRoHS, CE, traçabilité
+QR code
+Anycubic Chine Résines UV
+écologiquesCE, RoHS, support
+technique
+ColorFabb Pays-Bas Filaments
+composites et
+biosourcésISO 9001, ISO 14001
+Polymaker Chine /
+Pays-BasMatériaux
+techniquesISO 9001, RoHS,
+REACH
+NatureWorks États-Unis Polymères PLA
+biosourcésISO 14001, certification
+USDA
+3DJake Autriche Plateforme
+e-commerce 3DLivraison mondiale,
+support multimarques
+Table 5.6– Fournisseurs internationaux – DesignLab·3D
+5.3 Local
+Le choix et l’aménagement du local sont des éléments essentiels pour le succès du DesignLab·3D,
+car ils conditionnent la qualité de l’expérience utilisateur, la fluidité des opérations et le confort des
+équipes.
+36
+
+--- Page 37 ---
+1. Emplacement stratégique
+Le DesignLab·3D sera installé àTétouan, à proximité immédiate de l’École Nationale
+des Sciences Appliquées (ENSA), pour profiter d’un cadre propice à l’innovation et au travail
+collaboratif.
+Cet emplacement offre de nombreux avantages :
+—Accessibilité :positionné dans un secteur urbain bien équipé, favorisant l’accès aux clients,
+associés et personnel
+—Proximité du public visé :les étudiants, chercheurs, startups et entrepreneurs peuvent aisé-
+ment se rendre au laboratoire
+—Possibilités de collaboration :opportunité de travailler en partenariat avec des laboratoires
+de recherche, incubateurs et entreprises locales
+Cette position stratégique consolide l’intégration du DesignLab·3D dans le paysage académique
+et entrepreneurial de la région.
+2. Surface et configuration des espaces
+Le local disposera d’une surface totale d’environ100 à 150 m2, organisée de manière à répondre
+auxbesoinsspécifiquesduDesignLab·3Detdesesutilisateurs.Chaquezoneestpenséepouroptimiser
+l’efficacité, la sécurité et la collaboration.
+Zone Surface % Total Fonction principale
+Espace modélisation 35 m223% Conception IA, 8 postes de travail,
+zone collaborative
+Zone d’impression 3D 50 m233% Fabrication, post-traitement
+étendu, gestion des impressions
+Salle réunion / forma-
+tion25 m217% Réunions internes, sessions de for-
+mation séparées
+Zone de stockage 20 m213% Stockage optimisé, matériaux,
+consommables, archives
+Espaces communs 20 m213% Accueil, sanitaires, zone de circula-
+tion
+Total 150 m2100%
+5.3.1 Aménagement
+Mobilier et équipementsLe mobilier et les équipements techniques sont choisis pour optimiser
+le confort, la productivité et l’organisation du laboratoire :
+—Bureaux modulables :adaptés au travail individuel et collaboratif, flexibles selon les besoins
+des équipes et utilisateurs
+—Chaises ergonomiques :assurent confort et soutien lors des longues sessions de conception et
+de modélisation
+—Armoires et casiers de rangement :pour organiser les matériaux, prototypes, filaments,
+résines et consommables techniques
+37
+
+--- Page 38 ---
+Décoration et ambianceL’aménagement décoratif favorise un environnement moderne, profes-
+sionnel et stimulant :
+—Style design moderne et technologique :mélange de bleu et noir, reprenant les couleurs
+du logo et symbolisant la créativité, la stabilité et le professionnalisme
+—Éclairage LED écoénergétique :assure un confort visuel optimal et réduit la consommation
+énergétique
+—Plantes et éléments naturels :contribuent à une ambiance apaisante, améliorent la qualité
+de l’air et stimulent la créativité
+Équipements techniques et sécuritéPour garantir la sécurité et la performance opérationnelle,
+le laboratoire sera équipé de :
+—Système de ventilation et isolation acoustique :réduit le bruit et les odeurs dans la zone
+d’impression 3D
+—Réseau Internet haut débit et bornes Wi-Fi :assure la fluidité des travaux numériques et
+l’interaction avec l’intelligence artificielle
+—Dispositifs de sécurité :vidéosurveillance, alarme anti-intrusion, extincteurs et sorties de
+secours conformes aux normes en vigueur
+5.4 Personnel
+L’équipe fondatrice, composée de cinq membres clés, constitue le noyau stratégique de l’entreprise
+et assure la vision, la coordination et les principales décisions. Pour garantir un bon démarrage et
+faire face à la charge de travail, il est nécessaire de renforcer cette base avec des experts et des profils
+juniors. Ce mélange offre un équilibre optimal entre qualité, efficacité et budget.
+5.4.1 Personnel expérimenté (Experts)
+Poste Tâches principales Justification
+Ingénieur IA &
+Développement
+SystèmesDévelopper l’assistant
+intelligent,
+automatisations IA,
+modèles sémantiques.
+Assurer stabilité et
+optimisationLe responsable IA a la
+vision, mais un expert
+accélère le développement et
+évite les erreurs critiques
+Consultant 3D /
+Ingénieur Conception
+SeniorEncadrer le design,
+valider les modèles
+complexes, former les
+juniorsPermet d’obtenir une qualité
+professionnelle dès le
+lancement
+Développeur Web
+Senior (Freelance)Créer un site fiable et
+professionnel. Intégrer le
+chatbot IA et les modules
+backendUn site mal développé peut
+compromettre une startup.
+Un expert freelance sécurise
+le projet avec un coût
+maîtrisé
+Table 5.7– Personnel expérimenté – DesignLab·3D
+38
+
+--- Page 39 ---
+5.4.2 Personnel débutant / Junior
+Poste Tâches principales Justification
+Technicien Atelier 3D Préparation du matériel,
+lancement des
+impressions simples,
+support au responsable
+conceptionUn junior suffit pour
+l’opérationnel pendant que
+l’expert supervise
+Assistant
+Administratif JuniorSuivi factures et devis,
+support administratifPermet aux cadres de se
+concentrer sur les tâches
+importantes
+Community Manager
+JuniorPublications, gestion
+messages, création
+contenu basiqueSuffisant pour lancer la
+visibilité en ligne à faible
+coût
+Livreur / Logisticien
+(à la demande)Livrer prototypes ou
+produits 3DPas besoin de poste fixe :
+modèle flexible idéal pour
+une startup
+Table 5.8– Personnel junior – DesignLab·3D
+5.4.3 Structure de l’équipe
+L’équipe de DesignLab·3D se compose de :
+—5 fondateurs(étudiants ingénieurs ENSA) : vision stratégique, développement IA interne,
+gestion globale
+—3 experts: garantissent la qualité technique et accélèrent le développement
+—4 profils juniors: gèrent les opérations courantes à coût maîtrisé
+Cette structure hybride permet d’allierexpertise techniqueetefficacité budgétaire, tout en
+assurant une montée en compétences progressive de l’équipe junior.
+5.5 Conclusion
+Le Plan Technique de DesignLab·3D repose sur trois piliers solides : des équipements profession-
+nels garantissant une qualité supérieure, un local stratégiquement situé et optimisé pour la collabo-
+ration, et une équipe équilibrée alliant expertise et efficacité. Cette infrastructure complète permet à
+DesignLab·3D de transformer les idées en prototypes concrets, rapidement et durablement, tout en
+respectant son engagement écoresponsable.
+39
+
+--- Page 40 ---
+Chapitre 6
+Plan financier
+6.1 Introducion
+Le plan financier du projet DesignLab·3D constitue un élément essentiel pour évaluer la viabilité
+économique et la capacité de développement de l’entreprise. Il a pour objectif de présenter l’ensemble
+des ressources nécessaires au lancement du projet, d’estimer les charges et les revenus prévisionnels,
+et d’analyser la rentabilité globale sur les trois premières années d’activité.
+Ce plan financier regroupe toutes les composantes permettant d’apprécier la solidité du modèle
+économique, notamment :
+1. les investissements initiaux (immobilisations, matériel, aménagement et équipements),
+2. les ressources de financement (apports personnels, prêts, programmes d’aide et subventions),
+3. le compte de résultat prévisionnel,
+4. le plan de trésorerie,
+5. le besoin en fonds de roulement (BFR),
+6. ainsi que les indicateurs financiers clés tels que le seuil de rentabilité, la capacité de rembourse-
+ment et le résultat net.
+L’ensemble des prévisions repose sur des hypothèses réalistes, cohérentes avec le marché marocain
+de la fabrication numérique, de l’impression 3D et des services de conception assistée par IA. Ce
+plan financier permet ainsi de démontrer que DesignLab·3D est un projet économiquement rentable,
+capable de générer des revenus croissants et de couvrir progressivement l’ensemble de ses charges tout
+en assurant une structure financière solide dès la première année.
+Dans ce chapitre, nous présentons le plan de financement initial, le compte de résultat prévisionnel,
+le plan de trésorerie, le bilan prévisionnel et le seuil de rentabilité de Design Lab 3D.
+6.2 Le plan de financement initial
+Le plan de financement initial présente les besoins nécessaires pour démarrer le projet Design Lab
+3D et les ressources mobilisées pour les financer.
+40
+
+--- Page 41 ---
+BESOINS (EMPLOIS) Montant (MAD) RESSOURCES (FINAN-
+CEMENT)Montant (MAD)
+Immobilisations incorporelles
+Logiciels professionnels (dé-
+veloppés en interne)0Apports en capital des 5 fon-
+dateurs40000
+Hébergement Cloud et Infra-
+structure8600
+Sous-total 8600
+Immobilisations corporelles
+Imprimantes 3D (2 unités) 35600Prêt Intelaka 81000
+Ordinateur puissant / Sta-
+tions de travail19300Programme Digital Startups
+(MTNDE)112000
+Ordinateurs (8 unités) 48000
+Scanner 3D 7700
+Mobilier (bureaux, chaises) 17600
+Aménagement local (décora-
+tion, éclairage)9000
+Équipements sécurité et ré-
+seau12000
+Sous-total 149200
+Stock initial
+Filaments (PLA, PETG,
+ABS)6300
+Résines (standard, ABS-like) 4300
+Matériaux d’emballage 1000
+Sous-total 11600
+Besoin en Fonds de Rou-
+lement (BFR)39600
+Frais de lancement
+Enregistrement et frais juri-
+diques5000
+Marketing et communication
+initiale15000
+Formation initiale de l’équipe 4000
+Sous-total 24000
+TOTAL BESOINS 233000 TOTAL RESSOURCES 233000
+Table 6.1– Plan de Financement Initial – Projet DesignLab·3D
+41
+
+--- Page 42 ---
+6.3 Le compte de résultat prévisionnel
+ÉLÉMENTS Année 1 (2026) Année 2 (2027) Année 3 (2028)
+PRODUITS D’EXPLOITATION
+Chiffre d’affaires 1020000 1428000 1999200
+CHARGES D’EXPLOITATION
+Achats de matières premières 102000 142800 199920
+Achats d’emballages 10200 14280 19992
+Achats de consommables 5100 7140 9996
+Variation de stock +2000 +2500 +3000
+Services extérieurs 226600 295000 350000
+Impôts et taxes 10000 12000 15000
+Rémunération des salariés 595200 714000 999600
+Dotations aux amortissements 43755 43755 43755
+TOTAL CHARGES D’EXPLOITA-
+TION994855 1231475 1626278
+RÉSULTAT D’EXPLOITATION 25145 196525 372922
+RÉSULTAT FINANCIER
+Produits financiers 0 0 0
+Charges financières 1000 857 700
+Résultat financier -1000 -857 -700
+RÉSULTAT EXCEPTIONNEL
+Résultat exceptionnel 0 0 0
+RÉSULTAT NET 24145 195668 372222
+Table 6.2– Compte de Résultat Prévisionnel – Projet DesignLab·3D
+6.3.1 Calculs des Résultats par Année (MAD)
+Année Résultat exploitation Résultat financier Résultat net
+Année 1 (2026) 25145 -1000 24145
+Année 2 (2027) 196525 -1000 195525
+Année 3 (2028) 372922 -1000 371922
+Table 6.3– Résultats Prévisionnels – DesignLab·3D
+6.3.2 Analyse des Résultats – DesignLab_3D
+Année 1 (2026) – Résultat net : 24145 MAD
+1. Bénéfice positif mais faible, normal pour une année de lancement.
+2.Points forts :bonne maîtrise des charges, modèle économique viable, capacité à couvrir les
+coûts fixes.
+3.Limites :investissements récents, charges salariales et externes élevées, activité commerciale
+encore limitée.
+42
+
+--- Page 43 ---
+4. Démarrage prudent mais sain financièrement. Pas de déficit, bon signe pour une startup.
+Année 2 (2027) – Résultat net : 195525 MAD
+1. Forte progression (+710% par rapport à l’année 1).
+2.Facteurs :hausse du chiffre d’affaires (+40%), optimisation des charges, effet de montée en
+charge (plus de ventes sans coûts proportionnels).
+3. Charges financières très faibles, maximisant le bénéfice.
+4. Rentabilité solide, stabilisation opérationnelle et croissance commerciale régulière.
+Année 3 (2028) – Résultat net : 371922 MAD
+1. Excellente rentabilité (+90% vs année 2).
+2.Facteurs :scalabilité du modèle 3D + IA, fidélisation de la clientèle, augmentation des ventes
+sans hausse excessive des charges, maîtrise des coûts fixes.
+3. Mêmeavecunchiffre d’affaires supérieurà1,9million MAD,lesintérêts bancairesrestentfaibles,
+augmentant la marge nette.
+4. Performance financière très forte, capacité à réinvestir pour R&D, nouveaux équipements et
+expansion.
+6.4 Le plan de trésorerie prévisionnel
+Le plan de trésorerie prévisionnel présente mois par mois l’ensemble des encaissements (recettes)
+et décaissements (dépenses) prévus par l’entreprise. Il permet d’anticiper les besoins de financement
+et d’éviter les difficultés de liquidité.
+6.4.1 Hypothèses de base pour l’année 2026
+Encaissements prévisionnels :
+Le CA annuel prévu est de 1 020 000 MAD, réparti de manière progressive sur l’année :
+— T1 (Janvier-Mars) : 180 000 MAD (60 000 MAD/mois)
+— T2 (Avril-Juin) : 240 000 MAD (80 000 MAD/mois)
+— T3 (Juillet-Septembre) : 270 000 MAD (90 000 MAD/mois)
+— T4 (Octobre-Décembre) : 330 000 MAD (110 000 MAD/mois)
+Décaissements prévisionnels mensuels :
+— Achats matières premières et consommables : 9 775 MAD/mois
+— Salaires (personnel et fondateurs) : 49 600 MAD/mois
+— Services extérieurs : 18 883 MAD/mois
+— Autres charges diverses : 3 000 MAD/mois
+—Total décaissements mensuels : 81 258 MAD
+Solde initial au 1er janvier 2026 :39 600 MAD (BFR prévu)
+43
+
+--- Page 44 ---
+6.4.2 Tableau du plan de trésorerie prévisionnel 2026
+Éléments Janv.-Mars Avr.-Juin Juil.-Sept. Oct.-Déc. Total
+Encaissements mensuels 60 000 80 000 90 000 110 000 —
+Encaissements totaux 180 000 240 000 270 000 330 000 1 020 000
+Décaissements mensuels 81 258 81 258 81 258 81 258 —
+Décaissements totaux 243 774 243 774 243 774 243 774 975 096
+Solde net -63 774 -3 774 +26 226 +86 226 +44 904
+Solde cumulé -24 174 -27 948 -1 722 84 504 84 504
+Table 6.4– Plan de trésorerie prévisionnel – Année 2026
+6.4.3 Analyse du plan de trésorerie
+Trois premiers trimestres critiques :
+La trésorerie reste négative jusqu’à la fin du troisième trimestre (-1 722 MAD fin septembre). Cette
+situation nécessite :
+— Une ligne de découvert autorisé d’environ 30 000 MAD
+— La négociation de délais de paiement fournisseurs (45-60 jours)
+— Un suivi quotidien rigoureux de la trésorerie
+Amélioration au quatrième trimestre :
+À partir d’octobre, la trésorerie devient positive et atteint 84 504 MAD en fin d’année grâce à la
+montée en puissance de l’activité commerciale et à l’atteinte du seuil de rentabilité.
+Solde final positif mais modeste :
+Le solde final de 84 504 MAD offre une marge de sécurité raisonnable pour débuter l’année 2, mais
+reste insuffisant pour autofinancer seule les investissements importants. La prudence financière sera
+de mise durant toute la première année.
+6.5 Bilan prévisionnel au 31 décembre 2026
+Le bilan prévisionnel présente la situation patrimoniale future de l’entreprise à une date donnée.
+Il reprend l’Actif (ce que possède l’entreprise) et le Passif (ce que l’entreprise doit).
+6.5.1 Informations financières pour le bilan
+ACTIF :
+—Immobilisations :
+— Immobilisations incorporelles (logiciels, plateforme) : 8 600 MAD
+— Immobilisations corporelles (imprimantes, ordinateurs, mobilier, scanner) : 149 200 MAD
+— Amortissements cumulés (année 1) : -43 755 MAD
+—Total immobilisations nettes : 114 045 MAD
+44
+
+--- Page 45 ---
+—Actif circulant :
+— Stocks (matières premières et consommables) : 13 600 MAD
+— Créances clients (estimation 30 jours de CA) : 85 000 MAD
+—Total actif circulant : 98 600 MAD
+—Trésorerie active :84 504 MAD
+PASSIF :
+—Capitaux propres :
+— Apport en capital (5 fondateurs) : 40 000 MAD
+— Résultat net de l’année 1 : 24 145 MAD
+—Total capitaux propres : 64 145 MAD
+—Subventions d’investissement :162 000 MAD (Intelaka 50 000 + Digital Startups 112 000)
+—Dettes financières à long terme :
+— Prêt Intelaka (restant après 1 an) : 43 000 MAD
+— Start-TPE (restant) : 25 000 MAD
+— Prêt d’honneur Digital Startups : 40 000 MAD
+—Total dettes financières : 108 000 MAD
+—Dettes à court terme :63 004 MAD
+— Dettes fournisseurs : 35 000 MAD
+— Dettes fiscales et sociales : 28 004 MAD
+6.5.2 Tableau du bilan prévisionnel au 31/12/2026
+ACTIF Montant (MAD) PASSIF Montant (MAD)
+Immobilisations Capitaux propres
+Immobilisations incorporelles 8 600Apport en capital 40 000
+Immobilisations corporelles 149 200 Résultat net 2026 24 145
+Amortissements cumulés -43 755
+Sous-total immobilisa-
+tions114 045 Sous-total capitaux
+propres64 145
+Actif circulant Subventions
+Stocks 13 600 Subventions d’investissement 162 000
+Créances clients 85 000
+Sous-total actif circulant 98 600 Dettes financières LT
+Trésorerie Prêt Intelaka 43 000
+Trésorerie active 84 504 Start-TPE 25 000
+Prêt d’honneur 40 000
+Sous-total dettes finan-
+cières108 000
+Dettes court terme
+Dettes fournisseurs et fiscales 63 004
+TOTAL ACTIF 297 149 TOTAL PASSIF 297 149
+Table 6.5– Bilan prévisionnel au 31 décembre 2026
+45
+
+--- Page 46 ---
+6.5.3 Commentaire sur le bilan prévisionnel
+Le bilan montre une situation financièreéquilibrée mais prudente:
+— Lesimmobilisations nettes représentent 38% de l’actifaprès amortissement, ce qui est
+cohérent pour une startup technologique nécessitant des équipements spécialisés (imprimantes
+3D, ordinateurs performants, scanners).
+— Latrésorerie active de 84 504 MADoffre une marge de sécurité correcte pour faire face
+aux dépenses courantes, mais reste limitée pour des investissements importants.
+— Lescapitaux propres(64 145 MAD) sont positifs grâce au résultat bénéficiaire de la première
+année, ce qui renforce progressivement l’autonomie financière.
+— Leratio d’endettement(dettes financières / capitaux propres = 1,68) reste élevé mais gérable,
+d’autant que les subventions (162 000 MAD) réduisent significativement le besoin en financement
+externe.
+— Lessubventionsd’investissement(162000MAD)constituentunsoutiendécisifquicompense
+le faible niveau de capitaux propres de départ.
+— La structure financière permet d’envisager la croissance future, mais tout investissement im-
+portant en année 2 nécessitera soit un autofinancement via les bénéfices, soit un financement
+complémentaire.
+6.6 Le seuil de rentabilité
+Le seuil de rentabilité est le niveau minimum de chiffre d’affaires qu’une entreprise doit réaliser
+pour couvrir l’ensemble de ses charges (fixes et variables). C’est le moment où l’entreprise commence
+à générer un bénéfice.
+6.6.1 Données nécessaires (année 2026)
+Chiffre d’affaires annuel :1 020 000 MAD
+Charges fixes annuelles :
+— Rémunération des salariés : 595 200 MAD
+— Services extérieurs (loyer inclus) : 226 600 MAD
+— Impôts et taxes : 10 000 MAD
+— Dotations aux amortissements : 43 755 MAD
+—Total charges fixes = 875 555 MAD
+Charges variables :
+— Achats de matières premières : 102 000 MAD
+— Achats d’emballages : 10 200 MAD
+— Achats de consommables : 5 100 MAD
+— Variation de stock : +2 000 MAD
+—Total charges variables = 119 300 MAD
+46
+
+--- Page 47 ---
+6.6.2 Calculs du seuil de rentabilité
+Étape 1 : Calcul de la Marge sur Coût Variable (MCV)
+MCV=CA−Chargesvariables
+MCV= 1 020 000−119 300 = 900 700MAD
+Étape 2 : Calcul du Taux de Marge sur Coût Variable (TMCV)
+TMCV=MCV
+CA=900 700
+1 020 000= 0,883(soit88,3%)
+Étape 3 : Calcul du Seuil de Rentabilité (SR)
+SR=Chargesfixes
+TMCV=875 555
+0,883= 991 658MAD
+Étape 4 : Calcul du Point Mort (en temps)
+Pointmort=SR
+CAannuel×12mois
+Pointmort=991 658
+1 020 000×12 = 11,66mois
+Le point mort est atteint aumilieu du 12ème mois(mi-décembre 2026).
+6.6.3 Tableau récapitulatif du seuil de rentabilité
+Indicateur Valeur
+Chiffre d’affaires annuel 1 020 000 MAD
+Charges fixes annuelles 875 555 MAD
+Charges variables annuelles 119 300 MAD
+Marge sur coût variable (MCV) 900 700 MAD
+Taux de MCV (TMCV) 88,3%
+Seuil de rentabilité 991 658 MAD
+Point mort (en temps) 11,66 mois (mi-décembre)
+Table 6.6– Calcul du seuil de rentabilité – Année 2026
+6.6.4 Analyse et commentaire
+Points positifs :
+— Letauxdemargede88,3%estexcellent.Ilindiqueunetrèsbonnemaîtrisedescoûtsvariables
+et un modèle économique où l’essentiel du chiffre d’affaires contribue à couvrir les charges fixes
+puis à générer du bénéfice.
+— Le modèle économique basé sur l’impression 3D et l’accompagnement par IA permet une forte
+scalabilité : les coûts variables représentent seulement 11,7% du CA, ce qui est très favorable.
+— Une fois le seuil atteint (mi-décembre), chaque dirham de CA supplémentaire contribue à 88,3%
+au bénéfice, permettant une croissance rapide de la rentabilité en année 2.
+47
+
+--- Page 48 ---
+Points de vigilance :
+— Leseuilderentabilitén’estatteintqu’enfind’année(11,66mois),cequisignifiequel’entreprise
+fonctionne quasiment toute l’année en déficit ou à l’équilibre.
+— Lescharges fixes très élevées(875 555 MAD, soit 85,8% du CA) représentent le principal
+défi. Toute baisse significative du CA rendrait l’entreprise rapidement déficitaire.
+— La trésorerie sera tendue durant toute l’année, avec des soldes négatifs jusqu’en septembre. Une
+gestion très rigoureuse et un accès au crédit court terme sont indispensables.
+— Un écart de 10% sur le CA prévu repousserait le point mort de plus d’un mois, compromettant
+l’équilibre financier de la première année.
+Recommandations stratégiques :
+1.Optimisation des charges fixes :Rechercher toute opportunité de réduction des coûts fixes
+sans compromettre la qualité (télétravail partiel, négociation loyer, mutualisations).
+2.Sécurisation du financement :Négocier dès le départ une ligne de crédit de 50 000 MAD
+minimum pour couvrir les besoins de trésorerie des trois premiers trimestres.
+3.Stratégie commerciale agressive :Lancer des actions marketing intensives dès le premier
+mois pour accélérer la montée en charge et réduire le délai d’atteinte du seuil.
+4.Diversification des revenus :Proposer des services complémentaires à marge élevée (forma-
+tions intensives, consulting, licences logicielles) dès le T2.
+5.Suivi hebdomadaire :Mettre en place un tableau de bord avec suivi hebdomadaire du CA
+réalisé vs prévisionnel pour détecter immédiatement tout écart.
+6.Négociation fournisseurs :Obtenir des délais de paiement de 60 jours minimum pour amé-
+liorer la trésorerie opérationnelle.
+7.Formules d’abonnement :Développer des offres d’abonnement mensuel pour sécuriser des
+revenus récurrents prévisibles dès les premiers mois.
+6.7 Besoins en Fonds de Roulement (BFR)
+6.7.1 Formule de calcul du BFR
+BFR=Actifcirculantd′exploitation−Passifcirculantd′exploitation
+BFR= (Stocks+Créancesclients)−Dettesfournisseurs
+6.7.2 Calcul du BFR au 31/12/2026
+Actif circulant d’exploitation :
+— Stocks (filaments, résines, emballages) : 13600 MAD
+— Créances clients : 85000 MAD
+— Total Actif circulant : 98600 MAD
+Passif circulant d’exploitation :
+48
+
+--- Page 49 ---
+— Dettes fournisseurs et fiscales : 63004 MAD
+— Total Passif circulant : 63004 MAD
+Application de la formule :
+BFR= (13 600 + 85 000)−63 004 = 35 596MAD
+6.7.3 Interprétation du BFR
+Le BFR de35596 MADreprésente le besoin financier permanent lié au cycle d’exploitation.
+— BFR initial prévu : 39600 MAD
+— BFR réel fin 2026 : 35596 MAD
+— Économie réalisée : 4004 MAD
+Ce BFR est largement couvert par la trésorerie disponible (84504 MAD), ce qui garantit une
+bonne sécurité financière.
+6.8 Ratios Financiers Prévisionnels
+6.8.1 Ratios de rentabilité
+Marge nette
+Margenette=24 145
+1 020 000= 2,37%
+Interprétation :Rentabilité modeste mais positive, très encourageante pour une première année.
+Marge brute
+Achats totaux :
+102 000 + 10 200 + 5 100 = 117 300MAD
+Margebrute=1 020 000−117 300
+1 020 000= 88,50%
+Interprétation :Excellente marge brute, typique d’une activité de services à forte valeur ajoutée.
+Rentabilité économique (ROA)
+ROA=25 145
+297 149= 8,46%
+Interprétation :Rentabilité correcte, les investissements commencent à produire des résultats.
+Rentabilité financière (ROE)
+ROE=24 145
+64 145= 37,64%
+Interprétation :Très bonne rentabilité pour les fondateurs.
+49
+
+--- Page 50 ---
+6.8.2 Ratios de structure financière
+Autonomie financière
+Autonomie=64 145
+297 149= 21,59%
+Avec subventions incluses :
+64 145 + 162 000
+297 149= 76,12%
+Interprétation :Très bonne autonomie en intégrant les subventions non remboursables.
+Taux d’endettement
+Tauxd′endettement=108 000
+64 145= 1,68
+Interprétation :Ratio élevé mais acceptable pour une startup bénéficiant de subventions impor-
+tantes.
+Solvabilité générale
+Dettes totales :
+108 000 + 63 004 = 171 004MAD
+Solvabilité =297 149
+171 004= 1,74
+Interprétation :Excellente solvabilité (>1,5).
+6.8.3 Ratios de liquidité
+Liquidité générale
+Liquiditégénérale=98 600
+63 004= 1,56
+Interprétation :Bonne capacité de remboursement à court terme.
+Liquidité immédiate
+Liquiditéimmédiate=84 504
+63 004= 1,34
+Interprétation :Trésorerie suffisante pour couvrir les dettes court terme.
+Liquidité réduite
+Liquiditéréduite=85 000
+63 004= 1,35
+Interprétation :Situation saine même sans compter les stocks.
+50
+
+--- Page 51 ---
+6.8.4 Ratios de gestion
+Rotation des stocks
+Rotation=117 300
+11 600= 10,10fois/an
+Interprétation :Stock renouvelé environ tous les 36 jours.
+Délai moyen de paiement clients
+CA TTC :
+1 020 000×1,20 = 1 224 000
+Délaiclients=85 000
+1 224 000×360 = 25jours
+Interprétation :Excellent délai (< 30 jours).
+Délai moyen de paiement fournisseurs
+Achats TTC :
+117 300×1,20 = 140 760
+Délaifournisseurs=63 004
+140 760×360 = 161jours
+Interprétation :Délai long (favorable à la trésorerie).
+6.9 Conclusion
+Le modèle économique de DesignLab_3D présente une excellente marge sur coût variable (88,3%),
+mais souffre d’un niveau de charges fixes très élevé qui nécessite un CA substantiel pour atteindre
+l’équilibre.Lapremièreannéeserafinancièrementtendue,avecunseuilderentabilitéatteintseulement
+en toute fin d’exercice. La réussite du projet dépendra de la capacité à :
+— Atteindre le CA prévisionnel sans retard
+— Gérer rigoureusement la trésorerie
+— Sécuriser les financements court terme nécessaires
+Les années 2 et 3, avec des CA prévisionnels en forte hausse et des charges fixes mieux absorbées,
+devraient permettre d’atteindre une rentabilité significative et d’assurer la pérennité du laboratoire.
+51
+
+--- Page 52 ---
+Chapitre 7
+Plan Opérationnelle
+7.1 Introduction
+Pour que chaque projet soit réussi, il ne doit pas être lancé directement. Il faut avant tout prendre
+un moment pour réfléchir à une organisation bonne et claire afin de structurer le travail.
+Dans ce chapitre, nous allons planifier le projet sur 14 mois, en utilisant deux outils qui nous seront
+très utiles : la méthode PERT et le diagramme de Gantt.Le PERT nous aidera à comprendre quelles
+tâches doivent être faites en premier et quelles sont celles qui dépendent des autres. Le Gantt, quant
+à lui, donnera une vue claire et visuelle de l’avancement du projet et des activités qui se déroulent en
+parallèle.
+Nous évoquerons aussi les problèmes possibles qui pourraient survenir. Après tout, un projet ne se
+passe jamais exactement comme prévu. En les identifiant dès maintenant, nous pourrons mieux nous
+préparer à y faire face.
+L’idée est simple : avoir un plan solide pour bien démarrer, tout en restant souples et prêts à
+s’adapter au fur et à mesure que le projet avance.
+7.2 Planification du projet (Méthode PERT)
+Le projetDesign Lab 3Drepose sur une planification claire et bien structurée afin d’assurer la
+réussite de ses différentes étapes.
+Ce calendrier, réparti sur deux années, présente les principales phases de développement du projet,
+depuis l’idée initiale jusqu’au lancement officiel du laboratoire.
+Ilsertdefeuillederoutepourguiderl’équipedanslamiseenplacedulaboratoire,ledéveloppement
+desplateformesnumériquesetlapréparationdulancement,toutenassurantuneprogressionéquilibrée
+et efficace.
+52
+
+--- Page 53 ---
+7.2.1 Tableau PERT du projet
+CodeÉtapes O (j)M (j)P (j)E (mois) Période Dépendance
+AÉtudes prélimi-
+naires et élabora-
+tion du concept du
+laboratoire2030451.0601/01/2025 – 31/01/2025 –
+BÉtude de marché et
+rédaction du plan
+d’affaires4560802.0601/02/2025 – 31/03/2025 A
+CRecherche de parte-
+naires et definance-
+ments2530401.0601/04/2025 – 30/04/2025 B
+DEnregistrement de
+l’entreprise2030451.0601/05/2025 – 31/05/2025 C
+EMise en place des
+infrastructures et
+aménagement de
+l’espace6075100 2.6102/06/2025 – 15/08/2025 D
+FDéveloppement et
+test d’une plate-
+forme numérique4560802.0601/07/2025 – 30/08/2025 D (parallèle avec E)
+GRecrutement de
+l’équipe4560752.0001/09/2025 – 31/10/2025 E
+HAchat et installa-
+tion des équipe-
+ments 3D7590120 3.1301/11/2025 – 31/01/2026 E
+ICampagne de com-
+munication et stra-
+tégie marketing2530401.0602/02/2026 – 28/02/2026 F, G, H
+JPhase pilote : test
+du service4560802.0602/03/2026 – 30/04/2026 I
+KLancement officiel
+du Design Lab 3D1110.03 06/05/2026 J
+Table 7.1– Planification du projet selon la méthode PERT
+7.2.2 Formule PERT utilisée
+E=O+ 4M+P
+6
+Cetteformulepermetd’obteniruneestimationréalisteendonnantplusdepoidsàladuréemoyenne
+(M), considérée comme la plus probable.
+53
+
+--- Page 54 ---
+7.3 Diagramme PERT et chemin critique
+7.3.1 Diagramme PERT
+Le diagramme PERT représente graphiquement l’enchaînement des tâches et leurs dépendances.
+Il permet de visualiser clairement quelles activités doivent être terminées avant que d’autres puissent
+commencer.
+Figure 7.1– Représentation du réseau PERT
+Légende :
+→Enchaînement des tâches
+— Tâches en bleu : Sur le chemin critique (aucun retard autorisé)
+— Tâches en gris : Avec marge de manœuvre possible
+7.3.2 Chemin critique
+Le chemin critique est la séquence d’activités qui détermine la durée minimale du projet. C’est le
+chemin le plus long à travers le réseau PERT. Tout retard sur ce chemin retarde automatiquement la
+fin du projet.
+Chemin critique identifié :
+A→B→C→D→E→H→I→J→K
+Durée totale du projet : 14 mois
+Après la phaseE (Infrastructures), trois activités parallèles démarrent simultanément :
+TâcheDescription DuréeRemarques
+FDéveloppement et test d’une plate-
+forme numérique2 mois Non critique
+GRecrutement de l’équipe 2 mois Non critique
+HAchat et installation des équipements
+d’impression et de modélisation 3D3 mois La plus longue, cri-
+tique
+Table 7.2– Tâches critiques et non critiques identifiées dans le chemin PERT du projet
+La phase I (Communication) ne peut commencer que lorsque F, G et H sont terminées.
+54
+
+--- Page 55 ---
+Comme H est la plus longue, elle détermine le début de I.
+Ainsi, H fait partie du chemin critique.
+—Tâches critiques :A, B, C, D, E, H, I, J, K (Marge = 0 jour)
+—Tâches non critiques :F, G (Marge 1 mois chacune)
+7.4 Diagramme de Gantt
+Le diagramme de Gantt ci-dessous offre une représentation visuelle de la planification des tâches,
+permettantd’identifierlespériodesdechevauchementdesactivitésetdevisualiserclairementlechemin
+du projet.
+Figure 7.2– Représentation du diagramme de Gantt
+7.5 Les risques du projet
+Comme tous les projets, Design Lab 3D peut rencontrer certains problèmes au cours de sa réali-
+sation. L’objectif est donc de les reconnaître dès le début pour pouvoir agir rapidement si jamais ils
+apparaissent.
+Le tableau ci-dessous présente les principaux risques que nous pourrions rencontrer, ainsi que les
+solutions simples et réalistes que nous pensons mettre en place.
+Risque Mesures préventives Mesures correctives
+Problèmes techniques
+liés à la modélisation
+ou l’impression 3D— Tester régulièrement les
+logiciels et imprimantes 3D
+— Faire la maintenance du
+matériel
+— Utiliser des outils et logiciels
+fiables— Réparer ou remplacer les
+équipements défaillants
+— Mettre à jour les logiciels
+— Faire intervenir un
+technicien si nécessaire
+Manque de financement
+— Préparer un budget clair
+— Réduire les dépenses inutiles
+— Chercher des partenariats
+ou aides— Rechercher des financements
+supplémentaires
+— Négocier des facilités de
+paiement
+— Ajuster le budget
+55
+
+--- Page 56 ---
+Risque Mesures préventives Mesures correctives
+Retards dans les
+projets 3D— Planifier correctement les
+tâches
+— Prévoir une marge de temps
+— Organiser le travail entre les
+membres— Réorganiser le planning
+— Ajouter plus de temps ou de
+ressources
+— Prioriser les tâches urgentes
+Problèmes avec les
+fournisseurs de matériel
+3D— Choisir des fournisseurs
+fiables
+— Comparer les offres
+— Avoir plusieurs fournisseurs
+possibles— Trouver rapidement un
+fournisseur alternatif
+— Adapter les besoins pour
+éviter l’arrêt de travail
+— Renégocier les délais
+Risques liés à la
+sécurité des fichiers 3D
+(perte de données)— Faire des sauvegardes
+régulières
+— Utiliser un cloud sécurisé
+— Protéger l’accès aux fichiers— Restaurer les fichiers depuis
+les sauvegardes
+— Renforcer la sécurité
+— Informer l’équipe concernée
+Problèmes de
+communication interne— Organiser des réunions
+régulières
+— Utiliser un outil de gestion
+(Trello, Notion...)
+— Clarifier les rôles— Revoir l’organisation
+— Améliorer la communication
+— Redistribuer les tâches si
+besoin
+7.6 Conclusion
+Maintenant qu’on a fait ce plan opérationnel, on voit plus clair sur comment on va monter Design
+Lab 3D. On sait qu’il nous faut 14 mois pour tout mettre en place, et on connaît les étapes qu’il
+faut absolument respecter. Le chemin critique qu’on a trouvé nous montre les tâches où on ne peut
+pas se permettre de retard. Heureusement, il y a aussi quelques tâches en parallèle qui nous donnent
+un peu de marge de manœuvre, comme le recrutement et le développement de la plateforme. On a
+aussi pris le temps de lister les problèmes qu’on pourrait rencontrer. Ça ne veut pas dire qu’on est
+pessimiste, mais juste qu’on préfère être prêt si ça arrive. Au moins, on sait déjà comment réagir. Ce
+planning n’est pas gravé dans le marbre. On pourra l’ajuster si besoin, mais l’important c’est qu’on
+a maintenant une bonne base pour démarrer. Il ne reste plus qu’à se mettre au travail et transformer
+tout ça en réalité
+56
+
+--- Page 57 ---
+Chapitre 8
+Conclusion
+Le projetDesignLab_3Ddépasse la simple initiative entrepreneuriale : il répond à une demande
+croissante en fabrication numérique, prototypage rapide et accompagnement technologique au Maroc.
+Notre business plan repose sur des bases solides, tant stratégiques que financières et opérationnelles.
+L’étude de marché confirme un fort intérêt : 86,9% connaissent déjà l’impression 3D et expriment
+un besoin d’accompagnement, de formation et d’accès à des équipements professionnels. Les obstacles
+identifiés — manque d’encadrement (43,4%), absence de matériel (22,6%) et coûts élevés (15,1%) —
+correspondent directement à notre offre.
+Notre positionnement s’appuie sur :
+— une plateforme intelligente intégrant l’IA pour la modélisation 3D,
+— des équipements professionnels accessibles,
+— un accompagnement personnalisé.
+Cette approche, combinée à des tarifs adaptés et à une démarche écoresponsable, constitue un
+avantage concurrentiel fort.
+Le plan technique repose sur des équipements performants (imprimantes FDM/SLA, stations de
+travail, scanner 3D), un local de 80m2à Tétouan et une équipe mêlant expertise et jeunesse.
+Sur le plan financier, l’investissement initial de 233000MAD (apports personnels, Intelaka, Digital
+Startups) permet d’atteindre la rentabilité dès la première année, avec un résultat net passant de
+24145MAD à 371922MAD en trois ans. La marge sur coût variable de 88,3% confirme la scalabilité
+du modèle.
+La planification opérationnelle sur 14 mois assure un lancement maîtrisé en mai 2026.
+Les facteurs clés de succès reposent sur :
+— une offre innovante alliant technologie et accompagnement,
+— un positionnement accessible aux étudiants et jeunes entrepreneurs,
+— une démarche locale et écoresponsable,
+— une équipe complémentaire,
+— un écosystème favorable grâce aux programmes de soutien.
+À long terme,DesignLab_3Dambitionne de devenir un hub d’innovation national, d’étendre ses
+services à d’autres villes et de renforcer ses partenariats académiques et industriels.
+Notre slogan,“Donnez vie à vos idées”, reflète pleinement notre mission : transformer l’imagination
+en prototype, et l’idée en réussite.
+57
+
+--- Page 58 ---
+Annexe
+8.1 Explication détaillée des sections du plan de financement initial
+8.1.1 Apport des 5 fondateurs
+Nom complet Apport personnel (MAD)
+Ouadia Amekran 8000
+AHARRAN Noura 8000
+Akhrif Salma 8000
+Ben Ayad Douaae 8000
+Hafsa Taouil 8000
+Total 40000
+Table 8.1– Tableau des apports personnels des membres fondateurs
+8.1.2 Le programme Intelaka
+Type de Prêt Durée de rem-
+boursementLes Intérêts Total (MAD)
+Prêt Intelaka 7 ans 2% / an 50000
+Start-TPE 5 ans 0% 31000
+Total 81000
+Table 8.2– Détail du financement Intelaka et Start-TPE
+8.1.3 ProgrammeDigitalStartups–MinistèredelaTransitionNumérique(MTNDE)
+Formes de financement Durée Total
+Bourse d’incubation — 50000
+Bourse de vie 6 à 12 mois 3000 DH / mois
+Prêt d’honneur sans
+intérêtRemboursement en 5
+ans maximum50000
+Total 112000
+Table 8.3– Programme Digital Startups – Ministère de la Transition Numérique (MTNDE)
+58
+
+--- Page 59 ---
+8.1.4 Besoin en Fonds de Roulement (BFR)
+Les catégories Total Inclus
+Stock initial de matières
+premières13000 Filaments, Résines et
+Matériaux d’emballage,
+Internet et électricité
+Charges fixes mensuelles
+(pour 1 mois de
+fonctionnement)26600 Les salaires du personnelles
+et le loyer de local
+Total BFR
+prévisionnel39600
+Table 8.4– Besoin en Fonds de Roulement (BFR) – DesignLab·3D
+8.2 Liste des Tâches
+Tâche Responsables
+Présentation du projet Douaae BEN AYAD
+Salma AKHRIF
+Contexte du projet Hafssa TAOUIL
+Plan Commercial – Étude de marché Douaae BEN AYAD
+Wadia AMEKRAN
+Plan Commercial – Stratégie marke-
+tingSalma AKHRIF
+Noura AHARRAN
+Hafssa TAOUIL
+Plan Technique Noura AHARRAN
+Salma AKHRIF
+Wadia AMEKRAN
+Plan Financier Noura AHARRAN
+Hafssa TAOUIL
+Wadia AMEKRAN
+Plan Opérationnel Douaae BEN AYAD
+Table 8.5– Répartition des tâches entre les membres du groupe
+59
+
+--- Page 60 ---
+8.3 Curriculum Vitae de Hafsa TAOUIL
+TAUIL HAFSA
+Élève ingénieur en informatique à la recherche d’un PFE
+@hasfatauil12@gmail.com ♂phone0708502004♂¶ap-¶arkerFnideq, Maroc /linkedintauil-hafsa /githubTauilHafsa
+/gl⌢betauilhafsa.github.io /medium@hasfatauil12
+ÉDUCATION
+Cycle d’ingénierie – ENSA Tétouan
+Ὄ52023 – Présent
+Classes Préparatoires – CPGE Tétouan
+Ὄ52021 – 2023
+Baccalauréat Sc. Math B – Lycée Y. El Mansour
+Ὄ52020 – 2021
+PROJETS ACADÉMIQUES
+SkinSafe - Détection Mélanome
+Ὄ52025
+•Application web de détection précoce du mélanome via Vision
+Transformer
+•Technologies: Python, Flask, ViT, HTML/CSS/JS
+Plateforme Location Vélos
+Ὄ52025
+•Système complet avec réservation, paiement et analytics
+•Technologies: Laravel, TailwindCSS, MySQL
+TIPE : Détection de Somnolence
+Ὄ52022 – 2023
+•Détection de somnolence au volant chez le conducteur
+•Technologies: Python, PyTorch, CNN, OpenCV
+EXPÉRIENCE
+PFA : Classiﬁcation d’Images IA
+Ὄ52025
+•Système de détection d’images générées par IA
+•Développement d’une API REST Flask avec interface web
+•Technologies: PyTorch, EﬃcientNet-B3, ViT-base, Flask
+COMPÉTITIONS
+Ἴ6Kaggle
+LMSYS Chatbot Arena - Prédiction préférences d’utilisateur
+♂leafSolafune
+Field Area Segmentation - Segmentation d’instances
+ἳ1Zindi
+CGIAR Challenge - Prédiction dommages sécheressePROFIL
+“Élève ingénieur en 5 année passionné
+par l’IA et les technologies innovantes,
+à la recherche d’un PFE.”
+COMPÉTENCES TECHNIQUES
+Python – Flask PHP – Laravel Java
+JavaScript HTML/CSS TailwindCSS
+Bootstrap
+MySQL MongoDB
+PyTorch TensorFlow OpenCV
+Computer Vision NLP CNN ViT
+SAM
+Docker Git Linux Jira – Trello
+Merise UML
+CERTIFICATIONS
+/graduati⌢n-capSupervised Machine Learning
+Coursera - DeepLearning.AI
+♂robotGenerative AI for Everyone
+Coursera - DeepLearning.AI
+/brainAdvanced Learning Algorithms
+Coursera - DeepLearning.AI
+SOFT SKILLS
+Résolution de problèmes Storytelling
+Adaptabilité Travail d’équipe
+LANGUES
+Arabe ○ ○ ○ ○ ○
+Français ○ ○ ○ ○ ○
+Anglais ○ ○ ○ ○ ○
+60
+
+--- Page 61 ---
+8.4 Curriculum Vitae de Noura AHARRAN
+61
+
+--- Page 62 ---
+8.5 Curriculum Vitae de Douaae BEN AYAD
+DOUAAE BEN AYAD
+Future ingénieure en 5 année d’ingénierie Big Data et Intelligence Artificielle
+À la recherche d’un Stage de Fin d’Études (PFE)
+/envel⌢pebenayaddouaae4@gmail.com |♂phone+212 767702716 |/githubgithub.com/BENAYADDouaae |/linkedinlinkedin.com/douaae-ben-ayad
+PROFIL
+Étudiante ingénieure en Big Data et Intelligence Artificielle, passionnée par l’Intelligence Artificielle, la Data Science et l’analyse de données.
+Je recherche un stage de fin d’études (PFE) afin de participer à des projets innovants, exploiter les données pour générer des insights pertinents, et
+développer des solutions intelligentes basées sur les données.
+EXPÉRIENCES PROFESSIONNELLES
+Stage PFA — Système intelligent de gestion de la compatibilité des marchandises
+SMART AUTOMATION TECHNOLOGIE – TangerJuil 2025 – Oct 2025
+•Conception d’un système intelligent permettant de regrouper des marchandises dans un même véhicule selon la nature des produits, la
+fenêtre de livraison et le trajet
+•Développement d’un modèle de Machine Learning pour la prédiction des compatibilités produits
+•Création d’un graphe de connaissances avec Neo4j
+•Intégration d’un chatbot intelligent basé sur un LLM, RAG et LangChain pour assister les logisticiens en temps réel.
+•Technologies utilisées : Python, Flask, Neo4j, LangChain, RAG, LLM
+Stage — Automatisation des opérations logistiques et visualisation des données
+Nature Dispatch – Columbus,USJuin 2025 – Août 2025
+•Développement de scripts Python pour le web scraping et intégration via Google Sheets et n8n
+•Automatisation des processus répétitifs pour améliorer l’efficacité opérationnelle
+•Conception de tableaux de bord Power BI pour le suivi des dépenses en carburant et de la performance financière
+•Technologies utilisées : Python, n8n, Google Sheets, Power BI, Automatisation, Data Visualization
+PROJETS ACADÉMIQUES
+•Prédiction de maladies: Développement d’une plateforme webFlaskavec modèle de classification (Deep Learning).
+•Détection de la langue des signes: Implémentation en vision par ordinateur et Deep learning.
+•Analyse BI des ventes: Extraction et traitement de données avec MySQL et visualisation via Power BI.
+•Application d’urgence intelligente: Système pour ambulances priorisant automatiquement les patients (IA, Flask, Mapbox,
+MongoDB).
+•Développement d’un ChatBot personnalisé: (LLMs, Django, Python)
+•Analyse football européen: Extraction et traitement des données, visualisation sur dashboard en Flask, modèle prédictif des scores.
+FORMATION
+•Cycle d’ingénieur en Big Data et IA: École Nationale des Sciences Appliquées de Tétouan2023–Présent
+•Cycle préparatoire: École Nationale des Sciences Appliquées de Tétouan2021–2023
+•Baccalauréat en sciences physiques: Lycée qualifiant de Kaa Asras2020–2021
+COMPÉTENCES
+•Compétences digitales :Python, R, SQL, Excel, Word, PowerPoint, Power BI, Machine Learning / Deep Learning / NLP,
+Automatisation et Web Scraping (Python, n8n, Google Sheets), Data Visualization, Modélisation UML
+•Compétences interpersonnelles :Communication, Résolution de problèmes et pensée critique, Travail d’équipe et leadership,
+Gestion du temps et organisation, Attention aux détails, Adaptabilité et flexibilité
+CERTIFICATS
+•365 DataScience :Machine Learning in Python, Intro to LLMs, Advanced SQL for Data Engineering, Deep Learning with
+TensorFlow 2, Mathematics, Power BI
+•alx :AI Career Essentials
+LANGUES
+Arabe: langue maternelle•Français: professionnel•Anglais: professionnel
+ACTIVITÉS PARASCOLAIRES
+•APISF– Participation à des ateliers socioculturelsMars – Mai 2023
+•Lycée qualifiant de Kaa Asras– Coaching et orientation des élèvesMai 2023
+62
+
+--- Page 63 ---
+8.6 Curriculum Vitae de Salma AKHRIF
+SALMA AKHRIF
+Future Ingénieure en Big Data et Intelligence Artificielle
+À la recherche d’un Stage de Fin d’Études (PFE)
+♂¶ap-¶arkerTétouan, Maroc |/envel⌢pesalmaakhrif6@gmail.com |♂phone07 66 82 02 32 |/githubsalma-akhrif |/linkedinSalma Akhrif
+PROFIL
+Je suis ingénieure en 5 année à l’ENSA de Tétouan, spécialisée en Big Data et Intelligence Artificielle. Passionnée par l’IA, les systèmes intelligents, la
+Data Science et le Data Engineering, je recherche un stage de fin d’études afin de contribuer à des projets innovants dans ces domaines.
+EXPÉRIENCES PROFESSIONNELLES
+Stage PFA — Optimisation du chargement des véhicules
+SMART AUTOMATION TECHNOLOGIE – TangerJuil 2025 – Oct 2025
+•Développement d’un système intelligent d’optimisation du chargement des marchandises dans les véhicules
+•Conception d’un modèle hybride combinant un algorithme génétique et une recherche gloutonne (Greedy Search) pour améliorer
+l’efficacité du chargement.
+•Conception et intégration d’un chatbot RAG (Retrieval-Augmented Generation) implémenté avec LangChain et un LLM, assurant une
+interaction dynamique et explicative avec le système.
+PROJETS ACADÉMIQUES
+•Détection du cancer: à partir d’images radiologiques (Deep Learning)
+•Analyse des sentiments(DL, Python, LLMs)
+•BI – Analyse des ventesd’un magazine (MySQL, Power BI)
+•BI – Analyse des performancesde joueurs (Python, Flask, prédiction)
+•Application d’urgence intelligente: ambulance autonome (IA, Flask, Mapbox)
+•Développement d’un ChatBot personnalisé: (LLMs, Django, Python)
+FORMATION
+•Cycle d’ingénieur en Big Data et IA :: ENSA Tétouan2023–2026
+•Cycle préparatoire: ENSA Tétouan 2020–2023
+•Baccalauréat sciences maths: Kadi Ayad, Tétouan2019
+COMPÉTENCES
+Compétences digitales ::Python, R, SQL, Excel, Word, PowerPoint, Power BI, Machine Learning / Deep Learning / NLP, Automatisation et Web
+Scraping (Python, n8n, Google Sheets), Data Visualization, Modélisation UML, LangChain, TensorFlow, Hugging Face, LLMs, RAG, Pandas, Power
+BI, Machine Learning, Deep Learning,Computer Vision, OpenCV .
+Compétences interpersonnelles :Communication : Expérience dans la présentation et la simplification de concepts techniques, Travail en équipe ,
+Résolution de problèmes, Adaptabilité, Curiosité, Pensée analytique et critique, Gestion du temps et organisation.
+CERTIFICATS
+•Microsoft Azure Fundamentals (AZ-900) —datacamp
+•Python Data Fundamentals —datacamp
+•MLOps Concepts —datacamp
+•Deep Learning with TensorFlow 2 —365datascience
+•Machine Learning with Naïve Bayes —365datascience
+•LLMs Introduction —365datascience
+LANGUES
+Arabe: langue maternelle•Français: niveau professionnel•Anglais: niveau professionnel
+Disponible depuis le mois Janvier pour un stage PFE
+63
+
+--- Page 64 ---
+8.7 Curriculum Vitae de Ouadia AMEKRAN
+OUADIA AMEKRAN
+Future Ingénieure en Big Data, Data Science et Intelligence Artificielle
+À la recherche d’un Stage de Fin d’Études (PFE)
+♂¶ap-¶arkerTétouan, Maroc |/envel⌢pewadiaamekran@gmail.com |♂phone0711586835 |/githubgithub.com/ouadiaAmekran |/linkedinwww.linkedin.com/in/ouadia-amekran
+PROFIL
+Étudiante ingénieure en Big Data et Intelligence Artificielle, passionnée par l’ingénierie des données, la Data Science, le Machine Learning, le Deep
+Learning et les architectures Big Data. Je suis à la recherche d’un stage de fin d’études pour contribuer à des projets innovants en IA, Data Science et
+Data Engineering.
+FORMATION
+•Ingénieure d’État en Big Data, Data Science et Intelligence Artificielle: ENSA Tétouan2021–2026
+•Mathématiques, Informatique, Physique et Chimie – 1ère année: FST, Tanger2020 –2021
+•Baccalauréat sciences physiques: Candidat libre, Tétouan2020 –2021
+•Baccalauréat en Sciences Mathématiques: Lycée Abdelkhalek Torres – Tanger2019-2020
+EXPÉRIENCES PROFESSIONNELLES
+Stage — Développement d’une plateforme d’analyse documentaire
+Ministère de l’Économie et des Finances – RabatJuin 2025 – Sept 2025
+•Développement d’uneplateforme webpour l’analyse, la comparaison et la vérification de conformité de documents.
+•Intégration d’unchatbot interactif basé sur RAGpour l’assistance et la recherche contextuelle.
+•Technologies :LLM, Deep Learning, RAG, React, Django, MongoDB.
+Stage — Systèmes conversationnels intelligents
+SMART AUTOMATION TECHNOLOGIES – TangerJuin 2025 – Sept 2025
+•Conception d’unchatbot décisionnelcombinant modèles prédictifs etLLM.
+•Technologies :Deep Learning, LLM, RAG, React, Flask, MySQL.
+Stage — Développement d’un chatbot interne
+Tasmim Web Agency – CasablancaOct 2024 – Jan 2025
+•Développement d’unchatbot conversationnelpour l’assistance des opérations internes.
+Stage — Développement Web et Automatisation
+Webrandl – TétouanJuil 2024 – Sept 2024
+•Développement d’uneplateforme de gestion de certificats(Laravel, MySQL, HTML/CSS/JS).
+•Création d’uneapplication de génération automatique d’articles.
+•Application de web scraping : Création de scrapers pour différents sites e-commerce
+PROJETS ACADÉMIQUES
+2024 – 2025
+•Ambulance intelligente (AI Dispatch System)Outils :ETL ,Python, Flask,Mapbox, Deep Learning
+•Système de monitoring médical intelligent (IoT + IA)Outils :Deep Learning , Capteurs IoT, Python, cloud
+•Analyse automatique des avis clients (NLP)Outils :ETL ,Deep Learning, Transformers, BERT, Python, PyTorch
+•Plateforme web de prédiction de matchs de football et Dashboard interactifOutils :ETL ,Python, Flask, Machine Learning ,
+Web Scraping (BeautifulSoup / Selenium)
+•Étude de marché IoT dans l’agricultureOutils :Power BI , ETL
+2023 – 2024
+•Plateforme de prédiction médicale (cancer, diabète)Outils :Flask, Machine Learning(CNN, ANN), HTML/CSS/JS
+•Système de recommandation Big Data (Films)Outils :Apache Spark, PySpark, Hive, HDFS
+•Dashboards d’analyse de donnéesOutils :Power BI,Excel, Streamlit, Plotly, Matplotlib, Seaborn
+•Optimisation du Problème du Voyageur de Commerce (TSP)Outils :Python, Algorithmes heuristiques
+COMPÉTENCES
+Techniques :Python, R, SQL, NoSQL (MongoDB), MySQL, Apache Spark, Apache Hive, PySpark, FastAPI, Flask, Django, React, Laravel, HTML,
+CSS, JavaScript, Power BI, Excel, Streamlit, Plotly, Matplotlib, Seaborn, TensorFlow, Hugging Face, LangChain, LLMs, RAG, NLP/TALN, Machine
+Learning, Deep Learning, Q-Learning, Agents intelligents, Computer Vision, OpenCV , Mediapipe, Web Scraping (Scrapy), Big Data, Data
+Engineering, ETL, Dashboard interactif, Analyse de données, Modélisation prédictive
+Soft Skills :Analyse, Curiosité, Autonomie, Rigueur, Communication, Travail d’équipe, Leadership, Adaptabilité, Créativité, Gestion du temps
+64

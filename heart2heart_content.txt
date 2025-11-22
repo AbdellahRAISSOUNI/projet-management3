@@ -1,0 +1,1138 @@
+Number of pages: 62
+
+
+--- Page 1 ---
+ 
+Année Universitaire  : 2025/2026  
+ 
+ 
+ 
+ 
+ 
+ 
+PROJET :  Heart2Heart: Plateforme 
+intelligente de soutien psychologique au service 
+de la santé mentale au Maroc  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Module  : Management III  
+3éme année cycle d’ingénieur  
+ 
+Réalisé par  :                                                                                            Encadré par  : 
+                                                                                                                         
+Ahnin Chaimaa (BDIA)                                                                       Pr. Ait Lhassan Imad  
+Bnyiche Mouna (BDIA)  
+Eddaoudy Aya   (BDIA)  
+El Alami Nihad   (BDIA)  
+Marir Hamza     (BDIA)  
+ 
+
+--- Page 2 ---
+ 
+2 
+ Table de s Matière s 
+INTRODUCTION  ................................ ................................ ................................ ..........................  7 
+CHAPITRE 1 : Présentation du projet  ................................ ................................ ........................  8 
+1. Présentation de l’entreprise : Heart2Heart  ................................ ...............................  8 
+1.1. Mission et description de l’entreprise :  ................................ ................................ .. 8 
+1.2. Historique de l’entreprise et nature du projet :  ................................ .....................  9 
+1.3. L’équipe entrepreneuriale :  ................................ ................................ .....................  9 
+1.4. La forme juridique :  ................................ ................................ ................................ . 9 
+1.5. Expérience et formation :  ................................ ................................ ......................  10 
+1.6. Obligations de l’entreprise :  ................................ ................................ ..................  10 
+CHAPITRE 2 : Étude commerciale  ................................ ................................ ............................  10 
+1. Description du service :  ................................ ................................ .............................  10 
+2. Identification du marché cible :  ................................ ................................ ................  11 
+2.1. Introduction :  ................................ ................................ ................................ .........  11 
+2.2. Objectifs de l’étude : ................................ ................................ ..............................  12 
+2.3. Segmentation du marché :  ................................ ................................ ....................  12 
+2.4. Cœur de cible :  ................................ ................................ ................................ .......  13 
+3. Étude de marché  : ................................ ................................ ................................ ..... 13 
+3.1. Étude documentaire : La santé mentale au Maroc  ................................ ..............  13 
+3.2. Étude quantitative : Analyse du questionnaire Heart2Heart  ..............................  17 
+4. Étude de la concurrence : Marché marocain de la santé mentale en ligne ............  23 
+4.1. Objectif de l’analyse :  ................................ ................................ ............................  23 
+4.2. Contexte du marché marocain :  ................................ ................................ ............  23 
+4.3. Principaux concurrents au Maroc :  ................................ ................................ .......  23 
+4.4. Analyse comparative et positionnement de Heart2Heart:  ................................ .. 25 
+4.5. Avantage concurrentiel de Heart2Heart :  ................................ ............................  25 
+4.6. Analyse SWOT de Heart2Heart:  ................................ ................................ ............  26 
+5. Stratégie digitale de Heart2Heart  ................................ ................................ ............  26 
+5.1. Objectifs de la stratégie digitale :  ................................ ................................ .........  27 
+5.2. Axes principaux de la stratégie digitale :  ................................ .............................  27 
+5.3. Outils et indicateurs de performance (KPI)  ................................ ..........................  29 
+CHAPITRE 3 : Étude technique  ................................ ................................ ................................  30 
+
+--- Page 3 ---
+ 
+3 
+ 1. Faisabilité technique :  ................................ ................................ ...............................  30 
+1.1. Contraintes techniques : ................................ ................................ ........................  30 
+1.2. Infrastructure cloud :  ................................ ................................ .............................  30 
+2. Étude de l’emplacement et des infrastructures :  ................................ .....................  31 
+2.1. Local d’exploitation :  ................................ ................................ .............................  31 
+2.2. Exigences techniques du local :  ................................ ................................ .............  31 
+2.3. Localisation :  ................................ ................................ ................................ ..........  31 
+3. Étude des équipements et moyens matériels  ................................ ..........................  31 
+3.1. Équipements informatiques :  ................................ ................................ ................  31 
+3.2. Équipements logiciels (environnement Cloud -First) :  ................................ ..........  31 
+4. Ressources Humaines :  ................................ ................................ ..............................  32 
+4.1. Équipe Fondatrice (Noyau Central  :5 personnes)  ................................ .................  32 
+Responsabilités techniques / opérationnelles  ................................ ................................ ... 33 
+4.2. Renfort Technique  :2 personnes dédiées à l’IT  ................................ ....................  33 
+4.3. Équipe Clinique :  ................................ ................................ ................................ .... 33 
+4.4. Équipe Design & Expérience Utilisateur  ................................ ...............................  34 
+4.5. Organigramme de HEART2HEART  ................................ ................................ ........  34 
+4.6. Organisation interne  ................................ ................................ .............................  35 
+5. Processus techniques et opérationnels  ................................ ................................ .... 35 
+5.1. Workflow interne  ................................ ................................ ................................ .. 35 
+5.2. Indicateurs de performance  ................................ ................................ ..................  35 
+5.3. Logistique & Approvisionnement  ................................ ................................ .........  35 
+5.4. Conformité réglementaire & sécurité  ................................ ................................ ... 36 
+CHAPITRE 4 : Étude Financière  ................................ ................................ ................................  36 
+Introduction  ................................ ................................ ................................ .............................  36 
+1. Le Plan de financement initial  : ................................ ................................ ................  37 
+1.1. Besoins (emplois)  : ................................ ................................ ................................ . 37 
+● Frais de lancement  ................................ ................................ ................................ .... 37 
+1.2. Ressources (financement)  : ................................ ................................ ...................  38 
+2. Le compte de résultat prévisionnel  ................................ ................................ ..........  38 
+3. Le plan de trésorerie prévisionnel  : ................................ ................................ .................  40 
+3.1. Les encaissements  ................................ ................................ ................................ . 40 
+
+--- Page 4 ---
+ 
+4 
+ 3.2. Les décaissements  ................................ ................................ ................................ . 41 
+4. Bilan prévisionnel  : ................................ ................................ ................................ .... 41 
+5. Le seuil de rentabilité  : ................................ ................................ ..............................  43 
+5.1. Calcul du seuil de rentabilité  : ................................ ................................ ...............  43 
+6. L’analyse du Besoin en Fonds de Roulement (BFR) :  ................................ ...............  44 
+6.1. Calcul du Besoin en Fonds de Roulement (Année 1)  : ................................ ..........  44 
+7. Les ratios financiers prévisionnels : Année 1  ................................ ...........................  45 
+7.1. Analyse des ratios financiers : Année 1  ................................ ................................  45 
+CHAPITRE 5 : Étude Opérationnelle  ................................ ................................ ........................  47 
+Introduction :  ................................ ................................ ................................ ...........................  47 
+1. Méthode PERT :  ................................ ................................ ................................ .........  47 
+1.1. Identification des tâches :  ................................ ................................ .....................  47 
+1.2. Estimation des durées (PERT) :  ................................ ................................ .............  48 
+1.3. Tâches et durées selon la méthode PERT  ................................ .............................  48 
+1.4. Diagramme de PERT :  ................................ ................................ ............................  49 
+• Chemin 1 (via Études préalables) : 16,4 semaines  ................................ .......................  49 
+• Chemin 2 (via Local & Matériel) : 17,4 semaines  ................................ ........................  50 
+• Chemin 3 (via Recrutement + Développement + IA) : 27,2 semaines  .........................  50 
+Chemin critique:  ................................ ................................ ................................ ...............  50 
+2. Diagramme de Gantt :  ................................ ................................ ..............................  51 
+3. Présentation du Workflow opérationnel :  ................................ ...............................  51 
+4. Gestion des risques opérationnels – Heart2Heart :  ................................ .................  52 
+4.1. Les risques opérationnels  ................................ ................................ ......................  52 
+CONCLUSION  ................................ ................................ ................................ ............................  54 
+Références de l’étude documentaire sur la santé mentale au Maroc  ................................ ... 55 
+1. Sources officielles marocaines  ................................ ................................ ..................  55 
+2. Publications de l’OMS  ................................ ................................ ...............................  55 
+3. Médias marocains  ................................ ................................ ................................ ..... 55 
+4. Publications scientifiques et professionnelles  ................................ .........................  56 
+ANNEXES  ................................ ................................ ................................ ................................ .. 56 
+Annexe 1 : Le Formulaire  ................................ ................................ ................................ ..... 56 
+Annexe 2 : Les réponses du Formulaire  ................................ ................................ ..............  61 
+
+--- Page 5 ---
+ 
+5 
+ Annexe 3 : Liste des tâches  ................................ ................................ ................................ .. 62 
+ 
+Liste des tableaux  
+Table 1 :Fiche de l’entreprise  ................................ ................................ ................................ ...... 9 
+Table 2 :L’équipe entrepreneuriale  ................................ ................................ .............................  9 
+Table 3 : Segments identifiés  ................................ ................................ ................................ .... 12 
+Table 4 :Données statistiques  ................................ ................................ ................................ ... 14 
+Table 5 :Méthodologie  ................................ ................................ ................................ ..............  17 
+Table 6 :Structure du questionnaire  ................................ ................................ .........................  18 
+Table 7 :concurrents directs  ................................ ................................ ................................ ...... 24 
+Table 8 :concurrents indirects  ................................ ................................ ................................ ... 25 
+Table 9 :Analyse comparative et positionnement  ................................ ................................ .... 25 
+Table 10 :Analyse SWOT  ................................ ................................ ................................ ...........  26 
+Table 11 :Canaux prioritaires  ................................ ................................ ................................ .... 28 
+Table 12 :KPI ................................ ................................ ................................ ..............................  30 
+Table 13  :Équipements informatiques  ................................ ................................ .....................  31 
+Table 14 :Équipe Fondatrice  ................................ ................................ ................................ ...... 33 
+Table 15 :Renfort Technique  ................................ ................................ ................................ ..... 33 
+Table 16  :Équipe Clinique  ................................ ................................ ................................ .........  34 
+Table 17 :Équipe Design & Expérience Utilisateur  ................................ ................................ .... 34 
+Table 18 :Immobilisations corporelles  ................................ ................................ ......................  37 
+Table 19 :Le plan de financement initial  ................................ ................................ ...................  38 
+Table 20 :Le compte de résultat prévisionnel  ................................ ................................ ...........  39 
+Table 21 :Le compte de résultat prévisionnel  ................................ ................................ ...........  40 
+Table 22 :Le plan de trésorerie prévisionnel  ................................ ................................ .............  41 
+Table 23 :Bilan prévisionnel  ................................ ................................ ................................ ...... 43 
+Table 24 :Calcul du seuil de rentabilité  ................................ ................................ .....................  44 
+Table 25 :Calcul du Besoin en Fonds de Roulement  ................................ ................................ . 45 
+Table 26  :Analyse des ratios financiers  ................................ ................................ ....................  46 
+Table 27 :Tâches et durées selon la méthode PERT  ................................ ................................ . 49 
+Table 28 :Les risques opérationnels  ................................ ................................ ..........................  53 
+Table 29 :Liste des tâches  ................................ ................................ ................................ .........  62 
+ 
+ 
+ 
+ 
+
+--- Page 6 ---
+ 
+6 
+ Liste de s figures  
+ 
+Figure 1 : Organigramme  de HEART2HEART  ................................ ................................ ............  35 
+Figure 2 :  Diagramme de PERT  ................................ ................................ ................................ . 49 
+Figure 3 :Diagramme de Gantt  ................................ ................................ ................................ .. 51 
+Figure 4 :Workflow opérationnel  ................................ ................................ ..............................  52 
+Figure 5 :résultats de Formulaire  ................................ ................................ ..............................  61 
+Figure 6 :résultats de Formulaire  ................................ ................................ ..............................  61 
+Figure 7 :résultats de Formulaire  ................................ ................................ ..............................  62 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- Page 7 ---
+ 
+7 
+  
+INTRODUCTION  
+Au Maroc, la santé mentale s’impose aujourd’hui comme l’un des enjeux sociaux et sanitaires les plus 
+urgents. Les citoyens, en particulier les jeunes, sont confrontés à une accumulation de facteurs de 
+stress : précarité économique, pression académique et p rofessionnelle, tensions familiales, 
+harcèlement scolaire ou numérique, et usage intensif des technologies. Malgré une prise de 
+conscience progressive, la santé mentale demeure un sujet tabou, freinant l’accès à l’aide 
+psychologique par crainte du jugement  ou de la stigmatisation.  
+Les données disponibles illustrent l’ampleur du phénomène : près de 40 % des Marocains seraient 
+touchés par un trouble mental au cours de leur vie, dont 26,5 % par la dépression et 37 % par l’anxiété. 
+Les adolescents figurent parmi les populations les plus  vulnérables, avec un risque élevé de troubles 
+psychiques dès l’âge de 14 ans. La pandémie de COVID -19 a accentué ces fragilités, révélant une 
+prévalence notable de l’anxiété (41 %), du sentiment d’enfermement (30 %) et des troubles du 
+sommeil (24 %) dans les foyers marocains.  
+Parallèlement, l’offre de soins reste insuffisante et inégalement répartie. Le pays compte moins d’un 
+psychiatre pour 100 000 habitants, et les psychologues ainsi que les infrastructures spécialisées se 
+concentrent majoritairement dans les grandes villes. Cette pénurie, combinée aux barrières socio -
+culturelles, crée un écart préoccupant entre les besoins croissants de la population et les ressources 
+disponibles.  
+Dans ce contexte, la définition de la santé mentale formulée par l’Organisation mondiale de la santé 
+(OMS) prend tout son sens : « un état de bien -être permettant de se réaliser, de faire face au stress 
+quotidien, de travailler de manière productive et de contribuer à la communauté ». La santé mentale 
+dépasse ainsi la simple absence de maladie et constitue un déterminant essentiel du développement 
+humain, social et économique.  
+Les statistiques du Haut -Commissariat au Plan (HCP, 2024) montrent que les enfants (0 –14 ans) 
+représentent 24,9 % de la population marocaine et les adultes (15 –64 ans) 62,4 %. Ces groupes, 
+exposés à des facteurs de risque tels que la sédentarité, l’usage d e substances, les pressions sociales 
+et l’instabilité émotionnelle, font de la promotion du bien -être psychologique une priorité nationale.  
+Face à ces enjeux, le Maroc élabore actuellement un Plan stratégique national multisectoriel de santé 
+mentale à l’horizon 2030. Celui -ci prévoit notamment la généralisation des services de santé mentale, 
+la création d’unités de consultation externes, le dé ploiement d’équipes mobiles de prise en charge des 
+crises psychosociales et le renforcement des programmes de réhabilitation.  
+C’est dans ce contexte national, marqué à la fois par une forte demande et par des défis structurels 
+persistants, que s’inscrit le présent rapport. Il analyse d’abord l’état des lieux de la santé mentale au 
+Maroc, ses besoins, ses limites et ses opportunit és, avant de présenter la valeur ajoutée du projet 
+Heart2Heart , son modèle économique, son architecture technologique et sa stratégie de mise en 
+
+--- Page 8 ---
+ 
+8 
+ œuvre. L’objectif est de proposer une solution numérique innovante, éthique et accessible, capable 
+d’améliorer le bien -être psychologique des Marocains, aussi bien au Maroc qu’à l’étranger.  
+CHAPITRE 1 : Présentation du projet  
+Heart2Heart est une plateforme numérique innovante dédiée au bien -être mental des Marocains. Elle 
+combine l’intelligence artificielle, accompagnement psychologique personnalisé et services de 
+téléconsultation pour offrir un soutien accessible, confidentiel  et disponible 24/7. Conçue pour 
+répondre au manque de professionnels, à la stigmatisation et aux barrières géographiques, 
+Heart2Heart propose un chatbot émotionnel intelligent, des outils d’auto -évaluation, des programmes 
+de bien -être, ainsi qu’un réseau sécurisé de psychologues partenaires. Le projet s’inscrit pleinement 
+dans la stratégie nationale de santé mentale 2030 et vise à démocratiser l’accès à l’aide psychologique, 
+soutenir les jeunes et renforcer le bien -être au sein de la société marocaine.  
+1. Présentation de l’entreprise :  Heart2Heart  
+1.1. Mission et description de l’entreprise :  
+a. Mission de l’entreprise :  
+Heart2Heart a pour mission de démocratiser l’accès aux services de santé mentale au Maroc grâce à 
+une plateforme intelligente alliant Intelligence Artificielle et expertise humaine. L’entreprise œuvre à 
+promouvoir le bien -être psychologique en offrant un s outien accessible, anonyme et culturellement 
+adapté, aussi bien pour les citoyens résidant au Maroc que pour les Marocains à l’étranger. Elle 
+s’engage également à renforcer la sensibilisation autour de la santé mentale et à fournir un contenu 
+éducatif fiab le, afin de contribuer à réduire la stigmatisation, encourager la prévention et améliorer la 
+compréhension des enjeux psychologiques au sein de la société.  
+b. Description de l’entreprise :  
+Heart2Heart est une entreprise technologique à impact social spécialisée dans le développement de 
+solutions numériques dédiées à la santé mentale. Sa plateforme innovante combine l’intelligence 
+artificielle et l’accompagnement humain pour offrir un soutien  à la fois préventif et curatif aux 
+personnes en détresse émotionnelle.  
+Heart2Heart ambitionne de rendre le soutien psychologique inclusif, abordable et technologiquement 
+avancé, en cohérence avec la stratégie nationale marocaine de santé mentale 2024 –2030, tout en 
+répondant aux besoins des citoyens au Maroc comme à l’étranger . 
+c. Fiche de l’entreprise :  
+Nom de l’entreprise  HEART2HEART  
+Date de création  20/11/2025  
+Statut juridique  SARL  
+Adresse  Avenue Mohammed VI, Immeuble Bahia Center, 
+3ᵉ étage, Bureau 12  
+90000 – Tanger, Maroc  
+Secteur d’activité  Technologique  
+Effectif  10 
+Numéro de téléphone  0538952300  
+
+--- Page 9 ---
+ 
+9 
+ Adresse Email  heart2@heart.ma  
+Table 1:Fiche de l’entreprise  
+1.2. Historique de l’entreprise et nature du projet :  
+Heart2Heart est née de l’initiative de cinq jeunes entrepreneurs marocains engagés dans la création 
+d’une solution numérique capable de répondre aux besoins grandissants en soutien psychologique. 
+Constatant les limites du système actuel :  pénurie de profe ssionnels, inégalités d’accès et persistance 
+des tabous. L’équipe  fondatrice a souhaité développer un outil moderne facilitant l’accompagnement 
+psychologique et la prévention.  
+Le projet s’appuie sur l’évolution du paysage national, marqué par le lancement de la stratégie 
+marocaine de santé mentale 2024 –2030, qui encourage l’innovation digitale et la diversification des 
+services de proximité. C’est dans cet élan que Heart2Heart s ’est structuré en tant que startup 
+technologique à impact social, dédiée à la conception de solutions fiables, accessibles et adaptées au 
+contexte culturel marocain.  
+Aujourd’hui, Heart2Heart se positionne comme un projet à forte valeur ajoutée, porté par une mission 
+claire : contribuer à l’amélioration du bien -être mental en intégrant de nouvelles approches 
+numériques, tout en plaçant l’humain, l’éthique et l’inclusion  au centre de son développement.  
+1.3. L’équipe entrepreneuriale :  
+Le projet Heart2Heart  est porté par une équipe pluridisciplinaire composée de cinq jeunes 
+entrepreneurs alliant compétences techniques, analytiques et managériales :  
+Nom  Numéro de téléphone  Rôle dans l’entreprise  
+EDDAOUDY Aya  (+212) 6 84424528  Cheffe de projet –Responsable produit  
+BNYICHE Mouna  (+212) 7 62485095  Responsable Communication et Stratégie Marketing  
+EL ALAMI Nihad  (+212) 6 91504638  Data Scientist & Responsable IA  
+AHNIN Chaimaa  (+212) 6 37803040  Responsable Partenariats et Gestion des Relations avec 
+les Psychologues  
+MARIR Hamza  (+212) 6 28980987  Responsable Finance, Études de Marché et Plan 
+d’Affaires  
+Table 2:L’équipe entrepreneuriale  
+Chaque membre apporte une expertise complémentaire permettant une gestion efficace du projet 
+dans ses dimensions techniques, humaines et économiques.  
+1.4. La forme juridique :  
+La forme juridique retenue pour Heart2Heart est la Société à Responsabilité Limitée (SARL).  
+ Ce choix se justifie par plusieurs avantages adaptés à une jeune entreprise technologique :  
+
+--- Page 10 ---
+ 
+10 
+ ● Responsabilité limitée des associés au montant de leurs apports, offrant une protection 
+financière personnelle.  
+● Souplesse de gestion, permettant une organisation simple et efficace de l’activité.  
+● Structure adaptée aux startups, favorisant l’entrée de nouveaux associés et les 
+investissements futurs.  
+● Fiscalité claire et stable, facilitant la planification financière et le développement du projet.  
+La SARL constitue ainsi une forme juridique cohérente avec la vision entrepreneuriale, la nature 
+technologique du projet et les ambitions de croissance de Heart2Heart.  
+1.5. Expérience et formation :  
+L’équipe fondatrice de Heart2Heart réunit des profils complémentaires issus des domaines de la Data 
+Science, de l’Intelligence Artificielle et du développement logiciel. Cette diversité de compétences 
+permet de maîtriser la conception technologique, le dév eloppement d’algorithmes d’analyse 
+émotionnelle, la création de contenus psychoéducatifs, ainsi que la gestion stratégique et 
+opérationnelle d’un projet entrepreneurial innovant.  
+En complément des compétences techniques de l’équipe, Heart2Heart s’appuie sur la collaboration 
+d’experts en psychologie et en psychothérapie. Leur expertise est essentielle pour garantir la qualité 
+scientifique du projet, superviser la dimension clinique,  contribuer à la sensibilisation du public, et 
+participer à l’élaboration de contenus éducatifs fiables et adaptés au contexte socioculturel marocain.  
+1.6. Obligations de l’entreprise :  
+Heart2Heart devra assurer une conformité stricte avec la réglementation marocaine relative à la 
+protection des données personnelles ( loi 09 -08), notamment en matière de sécurité, de confidentialité 
+et de gestion des informations sensibles des utilisateurs.  
+L’entreprise devra également :  
+● Obtenir les autorisations nécessaires pour la téléconsultation psychologique, en partenariat 
+avec des praticiens certifiés ;  
+● Respecter les normes de cybersécurité, les standards de certification numérique et les bonnes 
+pratiques en matière de stockage et traitement des données ;  
+● Effectuer les démarches administratives réglementaires : inscription au registre du commerce, 
+obtention des autorisations requises pour les services numériques et respect des obligations 
+fiscales et légales en vigueur.  
+CHAPITRE 2 : Étude commerciale  
+1. Description du service :  
+Heart2Heart est une plateforme numérique intelligente dédiée au bien -être psychologique.  
+Elle associe les avancées de l’IA à l’expertise humaine pour offrir un accompagnement personnalisé, 
+confidentiel et adapté à la culture marocaine.  
+
+--- Page 11 ---
+ 
+11 
+ L’application propose plusieurs fonctionnalités clés :  
+● Chatbot empathique assurant un premier niveau d’écoute, d’orientation et de réconfort, 
+disponible 24h/24 ;  
+● Téléconsultation sécurisée avec des psychologues certifiés marocains via un système de 
+visioconférence fiable ;  
+● Contenus éducatifs, préventifs et culturellement adaptés, visant à sensibiliser, déstigmatiser 
+et promouvoir la santé mentale.  
+● Tableau de bord personnel : suivi du bien -être émotionnel et recommandations 
+personnalisées.  
+Accessible sur mobile et web, la plateforme adopte un modèle freemium :  
+● Accès gratuit aux fonctionnalités de base (auto -évaluations, chatbot, ressources éducatives) ;  
+● Services premium payants (consultations, programmes spécialisés, accompagnement 
+personnalisé).  
+➢ Utilité et valeur ajoutée  
+Heart2Heart répond à plusieurs problèmes majeurs observés au Maroc :  
+● Le manque de psychologues et psychiatres disponibles dans le secteur public et privé ;  
+● La stigmatisation sociale qui freine la demande d’aide psychologique ;  
+● Le coût élevé des consultations et la concentration géographique des services dans les grandes 
+villes.  
+L’application apporte une valeur ajoutée significative en permettant de :  
+● Offrir un accès rapide, anonyme et confidentiel à un soutien psychologique ;  
+● Démocratiser les soins mentaux grâce à des outils digitaux accessibles sur smartphone ;  
+● Renforcer la prévention et la sensibilisation, en encourageant les utilisateurs à surveiller leur 
+santé émotionnelle avant l’apparition de troubles graves ;  
+● Faciliter l’accès aux Marocains résidant à l’étranger, qui peuvent consulter des psychologues 
+marocains partageant la même langue, la même culture et une compréhension fine des 
+réalités socioculturelles du pays.  
+Ainsi, Heart2Heart contribue à rendre le soutien psychologique plus inclusif, plus proche des besoins 
+réels et mieux adapté aux différentes communautés marocaines, qu’elles soient au Maroc ou ailleurs 
+dans le monde.  
+2. Identification du marché cible :  
+2.1. Introduction :  
+Cette étude de marché a pour objectif d’analyser le contexte de la santé mentale au Maroc, d’identifier 
+les besoins réels des utilisateurs potentiels et d’évaluer la place que la plateforme Heart2Heart 
+pourrait occuper sur ce marché en pleine expansion.  
+
+--- Page 12 ---
+ 
+12 
+ Dans un environnement où la demande de soutien psychologique augmente rapidement et où les 
+services de santé se digitalisent, Heart2Heart ambitionne de démocratiser l’accès aux soins 
+psychologiques à travers une solution numérique innovante, anonyme et adaptée au contexte culturel 
+marocain.  
+2.2. Objectifs de l’étude :  
+L’étude commerciale poursuit les objectifs suivants :  
+• Identifier les segments de marché les plus pertinents pour la plateforme Heart2Heart.  
+• Comprendre les attentes, freins et motivations des utilisateurs potentiels.  
+• Évaluer les concurrents directs et indirects existants sur le marché.  
+• Déterminer le positionnement stratégique optimal de Heart2Heart.  
+• Préparer la phase de validation quantitative (questionnaires et entretiens exploratoires).         
+2.3. Segmentation du marché :  
+a. Critères de segmentation :  
+Le marché potentiel de Heart2Heart peut être segmenté selon quatre axes principaux :  
+• Démographiques  : âge, sexe, statut professionnel et niveau d’éducation.  
+• Géographiques :  grandes zones urbaines marocaines (Casablanca, Rabat, Marrakech, Fès, 
+Tanger) ainsi que la diaspora marocaine.  
+• Psychographiques :  ouverture à la technologie, sensibilité à la santé mentale, préférence pour 
+l’anonymat et la discrétion.  
+• Comportementaux :  fréquence du stress, usage d’applications de bien -être, propension à 
+consulter en ligne.  
+b. Segments identifiés :  
+Segment  Description  Besoins principaux  Potentiel  
+Étudiants et jeunes 
+actifs  (18–30 ans)  Soumis à la pression 
+académique, au stress 
+professionnel et au 
+manque d’écoute  Accès rapide, 
+anonyme et abordable 
+à un soutien 
+émotionnel  Très fort  
+Marocains résidant à 
+l’étranger  (MRE)  Souhaitent consulter 
+des psychologues 
+marocains partageant 
+leur langue et leur 
+culture  Téléconsultation à 
+distance, 
+accompagnement 
+culturellement proche  Fort 
+Adultes actifs  
+(30–45 ans)  Exposés à la charge 
+mentale, au burn -out 
+et aux responsabilités 
+familiales  Accompagnement 
+discret et flexible 
+compatible avec leur 
+rythme de vie  Moyen à fort  
+Femmes au foyer  Souffrent d’isolement 
+et de stress familial, 
+manque de 
+reconnaissance  Soutien émotionnel et 
+écoute bienveillante, 
+accessible depuis le 
+domicile  Moyen  
+Table 3: Segments identifiés  
+
+--- Page 13 ---
+ 
+13 
+ 2.4. Cœur de cible :  
+Le cœur de cible de Heart2Heart se compose de deux groupes principaux :  
+1. Les jeunes urbains marocains âgés de 18 à 35 ans , utilisateurs réguliers de smartphones et 
+sensibles à la santé mentale. Ils recherchent un accompagnement rapide, confidentiel et 
+abordable, loin du regard social.  
+2. Les Marocains résidant à l’étranger (MRE) , désireux d’échanger avec des psychologues 
+marocains capables de comprendre leurs réalités culturelles, linguistiques et émotionnelles.  
+Ces deux segments représentent une opportunité stratégique majeure, combinant familiarité 
+numérique, pouvoir d’achat suffisant et ouverture à l’innovation.  
+L’analyse préliminaire révèle un besoin croissant et non satisfait en matière de santé mentale au 
+Maroc.  
+Le marché est prometteur, notamment auprès des jeunes et des MRE, segments les plus sensibles aux 
+approches digitales et les plus concernés par le bien -être psychologique.  
+Heart2Heart se positionne donc comme une réponse pertinente, innovante et socialement 
+responsable, capable de combler le fossé entre la demande croissante et l’offre limitée de soins 
+psychologiques.  
+3. Étude de marché  : 
+3.1. Étude documentaire : La santé mentale au Maroc  
+La santé mentale est aujourd’hui au cœur des préoccupations sanitaires mondiales et nationales. Elle 
+constitue un pilier fondamental du bien -être individuel et collectif, mais demeure souvent négligée, en 
+particulier dans les pays à revenu intermédiaire co mme le Maroc.  
+Selon le ministère de la Santé et de la Protection sociale (rapport cité par Le Matin , 2024), plus de 17 
+% de la population marocaine souffre de troubles mentaux. Ces pathologies, souvent invisibles et 
+stigmatisées, représentent la première c ause d’incapacité (22,3 %) et la deuxième cause de morbidité 
+(10,52 %) après les maladies cardiovasculaires.  
+Face à ce constat, l’État marocain a entrepris plusieurs initiatives, dont la préparation du Plan 
+stratégique multisectoriel de la santé mentale 2030, visant à améliorer l’accès aux soins, la 
+sensibilisation et l’inclusion sociale des personnes atteintes d e troubles psychiques.  
+Cette étude documentaire s’appuie sur des sources officielles et journalistiques ( Le Matin , SNRT News , 
+OMS , Ministère de la Santé ) pour dresser un état des lieux précis, analyser les chiffres clés et 
+comprendre les défis structurels et sociaux du secteur.  
+a. Données statistiques et état des lieux:  
+Les données disponibles révèlent une situation alarmante. Le Maroc compte près de 37 millions 
+d’habitants, parmi lesquels plus de 6 millions seraient concernés par un trouble psychique. Ces chiffres 
+traduisent une réalité silencieuse, aggravée par la stigm atisation et le manque de ressources.  
+
+--- Page 14 ---
+ 
+14 
+ Selon les dernières données communiquées par le ministre de la Santé, près de 49 % des Marocains 
+souffrent, à un moment de leur vie, d’un trouble psychologique.  
+ Les pathologies les plus fréquentes sont :  
+● La dépression (26 %) ;  
+● Les troubles anxieux (9 %) ;  
+● Les troubles psychotiques (5,6 %) ;  
+● La schizophrénie (1 %).  
+Indicateur  Valeur / Situation (2024)  Source  
+Taux de prévalence des troubles 
+mentaux  17 % de la population  Ministère de la Santé 
+(Le Matin ) 
+Charge d’incapacité liée à la 
+santé mentale  22,3 %  Ministère de la Santé  
+Rang dans les causes de 
+morbidité nationale  2ème (après les maladies 
+cardiovasculaires)  Ministère de la Santé  
+Nombre de psychiatres  362 (public + privé)  Ministère de la Santé  
+Nombre d’infirmiers 
+psychiatriques  1 301  Ministère de la Santé  
+Hôpitaux psychiatriques  11 Ministère de la Santé  
+Services intégrés en hôpitaux 
+généraux  34 Ministère de la Santé  
+Lits psychiatriques  2 260  Ministère de la Santé  
+Prises en charge en 2023  250 624 patients  Ministère de la Santé  
+Budget santé mentale / budget 
+total santé  < 2 %  SNRT News  
+Taux d’abandon de traitement  40 %  SNRT News  
+Table 4:Données statistiques  
+
+--- Page 15 ---
+ 
+15 
+ Ces statistiques montrent clairement un écart important entre les besoins réels et les moyens 
+disponibles. Ce manque de ressources s’explique par plusieurs facteurs : la centralisation des services 
+dans les grandes villes, la faible formation du personnel,  et un financement encore marginal.  
+b. Une situation marquée par la stigmatisation et le manque de sensibilisation :  
+Les troubles mentaux demeurent un sujet tabou dans la société marocaine. Comme le souligne le 
+professeur Mohamed Hachem Tyal, psychiatre et psychanalyste ( Le Matin , 2024), la santé mentale est 
+encore perçue « comme une honte ou une tare », poussant de nombreux malades à souffrir en silence.  
+Cette stigmatisation sociale a des conséquences graves :  
+● Environ 70 à 75 % des personnes affectées ne consultent jamais de spécialiste ;  
+● Les patients retardent le diagnostic, ce qui aggrave les pathologies et rend les soins plus 
+complexes et coûteux ;  
+● La peur du jugement empêche la réinsertion sociale des personnes atteintes.  
+Ce constat met en évidence la nécessité d’une éducation collective à la santé mentale, notamment 
+dans les écoles, les médias et les entreprises, afin de normaliser la demande d’aide psychologique.  
+c. Infrastructures et ressources humaines limitées :  
+Sur le plan structurel, le Maroc présente un système de soins en santé mentale encore très restreint 
+au regard des besoins de sa population.  
+Le pays dispose actuellement de 11 hôpitaux psychiatriques et de 34 services spécialisés intégrés dans 
+les hôpitaux généraux, pour un total d’environ 2 260 lits psychiatriques à l’échelle nationale. S’y 
+ajoutent 4 centres de réhabilitation psychosociale, d estinés à l’accompagnement post -thérapeutique 
+des patients.  
+En ce qui concerne les ressources humaines, le Maroc compte environ 3 230 professionnels de la santé 
+mentale (2025), répartis comme suit :  
+● 319 psychiatres exerçant dans le secteur public ;  
+● 274 psychiatres dans le secteur privé ;  
+● 62 pédopsychiatres dans le public et 14 dans le privé ;  
+● Environ 1 700 infirmiers spécialisés en santé mentale.  
+Cependant, ces effectifs restent largement insuffisants. Le pays ne compte en moyenne qu’un 
+psychiatre pour 100 000 habitants, alors que l’OMS recommande 1,7 psychiatre pour 100 000 
+habitants.  
+De plus, plus de 60 % des spécialistes sont concentrés dans les grandes villes, laissant les zones rurales 
+gravement sous -desservies.  
+À cela s’ajoute le manque de reconnaissance du statut des psychologues dans le secteur public et 
+l’absence de métiers complémentaires (ergothérapeutes, assistants sociaux).  
+Ce déséquilibre territorial et institutionnel met en évidence l’urgence d’une politique de 
+
+--- Page 16 ---
+ 
+16 
+ décentralisation, d’un renforcement de la formation spécialisée et d’une revalorisation des professions 
+de la santé mentale.  
+d. Réformes institutionnelles et Plan stratégique multisectoriel de la santé mentale 
+2030 :  
+Face à ces limites, le gouvernement marocain a engagé une réforme globale visant à repenser la prise 
+en charge psychologique à l’échelle nationale.  
+Sous l’impulsion du ministère de la Santé et de la Protection sociale, dirigé par le ministre Amine El 
+Tahraoui, une stratégie nationale de santé mentale et de bien -être est en cours d’élaboration. Elle 
+repose sur une approche participative impliquant expe rts, médecins, associations et acteurs publics.  
+Le cœur de cette réforme est le Plan stratégique multisectoriel de la santé mentale 2030, fruit de deux 
+années de concertation entre professionnels du domaine, représentants de la société civile et acteurs 
+institutionnels.  
+Selon le Pr. Hachem Tyal, psychiatre et psychanalyste ayant participé à son élaboration, ce plan 
+reconnaît que la santé mentale est un enjeu transversal lié à l’éducation, à l’emploi, au logement et 
+aux politiques publiques.  
+➢ Objectifs globaux à l’horizon 2030 :  
+Le plan 2030 vise à :  
+● Réduire la stigmatisation,  
+● Améliorer l’accès équitable aux soins,  
+● Intégrer la santé mentale dans la politique nationale de santé publique.  
+Il prévoit une coordination multisectorielle entre les ministères de la Santé, de l’Éducation, du Travail, 
+du Logement et des Affaires sociales, pour une approche intégrée du bien -être psychologique.  
+Cependant, Le Matin (2024)  rappelle que la réussite de ce plan dépendra d’un suivi rigoureux, d’un 
+financement durable et d’une coordination efficace entre les acteurs.  
+e. Défis persistants :  
+Malgré les réformes engagées, plusieurs défis demeurent :  
+● Pénurie de professionnels qualifiés et déséquilibre géographique ;  
+● Manque de sensibilisation du grand public et persistance de la stigmatisation ;  
+● Insuffisance de structures spécialisées pour enfants et adolescents ;  
+● Absence de suivi communautaire et de services de proximité après hospitalisation.  
+Ces difficultés montrent la nécessité de renforcer les partenariats public -privé, de promouvoir la 
+télémédecine et d’encourager les initiatives innovantes dans le domaine de la e -santé mentale.  
+
+--- Page 17 ---
+ 
+17 
+ 3.2. Étude quantitative : Analyse du questionnaire Heart2Heart  
+a. Objectif de l’étude  
+Cette étude quantitative a été réalisée dans le cadre du projet entrepreneurial Heart2Heart, dans le 
+but de mesurer les besoins réels, les perceptions et les attentes des Marocains vis -à-vis d’une 
+plateforme numérique dédiée à la santé mentale.  
+Elle permet de valider plusieurs constats issus  de l’étude documentaire, notamment :  
+● Les difficultés d’accès au soutien psychologique,  
+● La présence d’un tabou persistant autour de la santé mentale,  
+● L’intérêt  des utilisateurs pour une solution numérique locale,  
+● Et leur disposition à payer pour des services premium.  
+➢ Méthodologie  
+Élément  Description  
+Type d’enquête  Questionnaire en ligne (Google Forms)  
+Période de collecte  Du 30 octobre au 14 novembre 2025  
+Population cible  Marocains âgés de 16 à 50 ans (Maroc et MRE)  
+Taille de l’échantillon  56 répondants  
+Méthode d’échantillonnage  Diffusion via réseaux sociaux et groupes étudiants  
+Outil d’analyse  Google Sheets / Excel – statistiques descriptives  
+Table 5:Méthodologie  
+Le questionnaire était structuré en cinq parties comprenant questions fermées + questions ouvertes.  
+c. Structure du questionnaire  : 
+Partie  Thématique  Objectif  
+1 Profil sociodémographique  Identifier les segments de marché potentiels  
+
+--- Page 18 ---
+ 
+18 
+ 2 Rapport à la santé mentale  Comprendre les besoins, les freins et les 
+comportements  
+3 Intérêt pour Heart2Heart  Mesurer l’attractivité de la solution  
+4 Modèle économique  Étudier la disposition à payer  
+5 Avis et suggestions  Recueillir des avis des recommandations 
+d’amélioration  
+Table 6:Structure du questionnaire  
+d. Résultats clés :  
+1. Profil des répondants :  
+Âge 
+● 18–24 ans : 69,6 % → cœur de cible jeune.  
+● 25–34 ans : 10,7 %  
+● 35–44 ans : 7,1 %  
+● 45+ : 7,1 %  
+● <18 ans : 5,4 %  
+Genre  
+● Femme : 62,5 %  
+● Homme : 33,9 %  
+● Préfère ne pas répondre : 3,6 %  
+→ Public majoritairement féminin.  
+Situation actuelle  
+● Étudiant(e) : 67,9 %  
+● Employé(e) : 23,2 %  
+● En recherche d’emploi : 5,4 %  
+● Enseignement / Fonctionnaire : 3,5 %  
+→ Population jeune, connectée, en milieu éducatif ou professionnel.  
+Situation familiale  
+● Célibataire : 87,5 %  
+● Marié(e) : 8,9 %  
+● Divorcé(e) : 1.8 %  
+● Veuf(ve) : 1.8 %  
+
+--- Page 19 ---
+ 
+19 
+ Lieu de résidence  
+● Maroc : 92,9 %  
+● MRE : 7,1 %  
+2. Rapport à la santé mentale  
+Facilité d’accès au soutien psychologique  
+● Très difficile : 48,2 %  
+● Difficile : 30,4 %  
+→ 78,6 % trouvent l’accès compliqué.  
+Besoin de consulter  
+● Ont déjà ressenti le besoin : 60,7 %  
+● Mais n’ont jamais consulté : 84,6 % (parmi les concernés)  
+Freins principaux  
+● Coût : 41,1 %  
+● Manque de temps : 23,2 %  
+● Stigmatisation : 23,2 %  
+● Difficulté à trouver un professionnel fiable : 26,8 %  
+→ Le coût + manque d’information + tabou dominent.  
+Importance d’un psychologue marocain  
+● Très important / Assez important : 83,9 %  
+→ Importance  forte de la culture et langue locale.  
+Intérêt pour la consultation en ligne  
+● Si MRE : Oui / Peut -être : 91 %  
+● Au Maroc : Oui / Peut -être : 87 %  
+→ Très  forte ouverture à la téléconsultation.  
+Avantages perçus de la consultation en ligne  
+● Gain de temps : 62,5 %  
+● Plus de confort : 44,6 %  
+● Moins cher : 39,3 %  
+● Anonymat : 30,4 %  
+
+--- Page 20 ---
+ 
+20 
+ 3. Intérêt pour la plateforme Heart2Heart  
+Usage actuel d’applications bien -être 
+● Jamais utilisé : 83,9 %  
+→ Gros potentiel d’acquisition de nouveaux utilisateurs . 
+Fonctionnalités prioritaires  
+● Chatbot 24/7 : 46,4 %  
+● Accès psychologues : 41,1 %  
+● Auto -évaluation émotionnelle : 33,9 %  
+● Conseils personnalisés : 39,3 %  
+● Groupes de parole : 10,7 %  
+→ Priorité au chatbot  + consultations + auto -évaluation.  
+Fréquence d’utilisation estimée  
+● Plusieurs fois/semaine : 33,9 %  
+● Tous les jours : 14,3 %  
+→ 48 % utilisateurs réguliers potentiels.  
+Support préféré  
+● Application mobile : 50 %  
+● Les deux : 37,5 %  
+→ Il faut prioriser l’app mobile.  
+Langues souhaitées  
+● Darija : 60,7 %  
+● Français : 42,9 %  
+● Anglais : 44,6 %  
+● Arabe classique : 50 %  
+→ La plateforme doit être multilingue, avec priorité Darija / Fr / Ar.  
+4. Modèle économique et prix  
+Fonctionnalités gratuites souhaitées  
+● Chatbot anonyme : 44,6 %  
+● Auto -évaluation : 42,9 %  
+● Articles/vidéos : 26,8 %  
+
+--- Page 32 ---
+ 
+32 
+ ● Backend : FastAPI / Node.js  
+Frameworks backend exécutés sur des serveurs cloud via des microservices sécurisés.  
+● Mobile : React Native  
+Développement d’une application mobile connectée aux API et services IA hébergés dans le cloud.  
+● Web : React.js  
+Application web hébergée sur un CDN/cloud et communiquant avec les APIs cloud . 
+● Intelligence Artificielle : TensorFlow, PyTorch, Transformers  
+Exécution et déploiement des modèles IA sur des machines GPU/TPU dans le cloud.  
+● Observabilité : Grafana, Prometheus  
+Outils cloud pour le monitoring en temps réel des performances, ressources et erreurs des services . 
+● Sécurité : WAF, IAM, MFA  
+Services de sécurité fournis par le cloud (protection applicative, gestion des accès, authentification 
+renforcée).  
+● CRM : HubSpot / Zoho  
+Solutions CRM 100 % cloud pour la gestion des utilisateurs, marketing et automatisations.  
+● Plateforme emailing : Mailchimp, Brevo  
+Services cloud pour l’envoi des notifications, newsletters et campagnes marketing.  
+4. Ressources Humaines :  
+L’organisation des ressources humaines de Heart2Heart repose sur une structure optimisée 
+où le noyau central du projet est assuré par les cinq cofondateurs, qui couvrent la gestion, 
+l’administration, le développement technique, la communication et les part enariats.  
+ Pour renforcer la partie technologique et accompagner le développement continu de la 
+plateforme, deux personnes supplémentaires sont intégrées au pôle IT afin de soutenir la 
+charge de production logicielle, l’intégration cloud et l’évolution des  modèles d’IA.  Seuls les 
+postes réglementaires et les fonctions strictement nécessaires au lancement sont ajoutés.  
+4.1. Équipe Fondatrice (Noyau Central  :5 personnes)  
+Les cofondateurs prennent en charge les fonctions stratégiques, techniques, administratives, 
+marketing et cliniques essentielles. Ils assurent ainsi la majorité des responsabilités clés, ce 
+
+--- Page 33 ---
+ 
+33 
+ qui garantit une meilleure maîtrise du projet, une cohérence globale des décisions et une 
+réduction significative des coûts opérationnels.  
+Nom  Rôle officiel  
+Responsabilités techniques / 
+opérationnelles  
+EDDAOUDY Aya  Cheffe de projet & 
+Responsable Service  Gestion de projet, Product 
+Owner, planification 
+fonctionnelle  
+MOUNA BNYICHE  Responsable Communication & 
+Marketing  Stratégie marketing digital, 
+communication, réseaux 
+sociaux  
+EL ALAMI Nihad  Responsable IT  Architecture cloud, Backend, 
+IA/NLP, sécurité, 
+développement technique  
+AHNIN Chaimaa  Responsable Partenariats  Coordination clinique, gestion 
+psychologues, administration 
+interne  
+MARIR Hamza  Responsable Finance & Études 
+de marché  Études de marché, finance, 
+business model, reporting  
+Table 14:Équipe Fondatrice  
+4.2. Renfort Technique  :2 personnes dédiées à l’IT  
+Ces postes ont été créés pour soutenir Nihad  dans le développement, l’IA et l’intégration 
+cloud. Ces deux profils renforcent le développement continu de la plateforme, améliorent sa 
+scalabilité et accélèrent l’évolution technique de Heart2Heart.  
+Poste  Nombre  Mission  
+Développeur Full -Stack 
+Junior  1 Assistance backend & 
+frontend, intégration API, 
+support cloud  
+Ingénieur IA / Data Junior  1 Préparation des données, 
+entraînement et optimisation 
+des modèles IA/NLP, support 
+multimodal  
+Table 15:Renfort Technique  
+  
+4.3. Équipe Clinique :  
+Deux psychologues partenaires sont mobilisés pour assurer les téléconsultations, la 
+supervision clinique et la validation thérapeutique, garantissant ainsi la conformité et la 
+rigueur des interventions.  
+ 
+ 
+ 
+
+--- Page 34 ---
+ 
+34 
+  
+ 
+Poste  Nombre  Mission  
+Psychologues partenaires  2 Téléconsultations, 
+supervision clinique, 
+validation thérapeutique  
+Table 16 :Équipe Clinique  
+4.4.  Équipe Design & Expérience Utilisateur  
+Le Content Creator Bien -être est chargé de créer des contenus psychologiques validés par 
+l’équipe clinique, garantissant la qualité et la fiabilité des informations diffusées. Le Designer 
+UX/UI conçoit les interfaces, optimise l’ergonomie, développe l’iden tité visuelle et améliore 
+l’expérience utilisateur, assurant une application intuitive, professionnelle et agréable à 
+utiliser. Ces deux postes sont indispensables pour offrir une expérience cohérente et de 
+qualité aux utilisateurs de la plateforme.  
+Poste  Nombre  Mission  
+Content Creator Bien -être 1 Création de contenus 
+psychologiques validés par 
+l’équipe clinique  
+Designer UX/UI  1 Interfaces, ergonomie, 
+identité visuelle, 
+amélioration de l’expérience 
+utilisateur  
+Table 17:Équipe Design & Expérience Utilisateur  
+4.5. Organigramme de  HEART2HEART  
+Heart2Heart adopte une organisation humaine renforcée, où l’équipe fondatrice assure la 
+majorité des fonctions clés, complétée par deux renforts techniques dédiés à l’IA et au 
+développement. Les postes cliniques et de design garantissent la conformité et l a qualité du 
+service. Cette structure de 10 personnes offre un équilibre optimal entre maîtrise interne, 
+efficacité opérationnelle et respect des exigences du projet.  
+
+--- Page 35 ---
+ 
+35 
+  
+Figure 1: Organigramme  de HEART2HEART  
+4.6. Organisation interne  
+● Méthode : Scrum (sprints de 2 semaines)  
+● Outils : Jira / Trello, Slack  
+● Réunion quotidienne : 10 min (daily stand -up) 
+● Roadmap trimestrielle  
+● Procédures internes strictes (sécurité & confidentialité)  
+5. Processus techniques et opérationnels  
+5.1. Workflow interne  
+● Backend → API Gateway → IA Services → BD chiffrée → Frontend  
+● Monitoring en temps réel  
+● Backups automatiques cloud  
+● Mises à jour continues (rolling updates)  
+5.2.  Indicateurs de performance  
+● Disponibilité : ≥ 99.5%  
+● Temps de réponse IA : ≤ 1 seconde  
+● Temps d’attente téléconsultation : ≤ 10 minutes  
+● Taux de satisfaction : ≥ 85%  
+● Respect SLA psychologues : 100%  
+5.3. Logistique & Approvisionnement  
+a. Fournisseurs essentiels  
+● Cloud : AWS / Azure / GCP  
+● API : OpenAI, Google Speech/Video Intelligence  
+● Paiement : Stripe, PayPal  
+● Téléconsultation : Twilio / Vonage sécurisés  
+
+
+--- Page 36 ---
+ 
+36 
+ ● Cybersécurité : Cloudflare / Fortinet  
+ 
+b. Gestion des flux  
+● Flux 100% numérique  
+● Aucune logistique physique  
+● CDN pour accélération mondiale  
+● Backup quotidien cloud  
+5.4. Conformité réglementaire & sécurité  
+a. Conformité obligatoire  
+● Loi marocaine 09 -08 (CNDP)  
+● Agrément médical pour téléconsultation  
+● Hébergement certifié ISO 27001  
+● Protocoles de confidentialité stricts  
+● Chiffrement AES -256 + TLS 1.3  
+ 
+b. Sécurité opérationnelle  
+● Authentification à deux facteurs (MFA)  
+● Séparation des rôles (IAM)  
+● Journalisation complète  
+● Tests d’intrusion réguliers  
+● Plan de continuité (PCA / PRA)  
+CHAPITRE 4 : Étude Financière  
+Introduction  
+L’étude financière constitue une étape essentielle dans l’élaboration du Business Plan de Heart2Heart.  
+Elle permet de traduire en termes monétaires tous les éléments issus de l’étude commerciale, 
+technique et organisationnelle afin d’évaluer :  
+● Les investissements nécessaires au lancement du projet ;  
+● Les besoins financiers pour assurer le fonctionnement durant les premiers mois ;  
+● Les sources de financement mobilisables ;  
+● La rentabilité prévisionnelle du projet ;  
+● La viabilité à court, moyen et long terme.  
+Cette étude s’articule autour de sept volets financiers fondamentaux :  
+1. Le plan de financement initial  
+2. Le compte de résultat prévisionnel  
+3. Le plan de trésorerie prévisionnel  
+4. Le bilan prévisionnel  
+
+--- Page 37 ---
+ 
+37 
+ 5. Le seuil de rentabilité  
+6. L’analyse du besoin en fonds de roulement (BFR)  
+7. Les ratios financiers prévisionnels  
+L’objectif final est de vérifier que Notre projet Heart 2Heart est un projet financièrement solide, 
+rentable et pérenne, capable d’attirer des partenaires, investisseurs et institutions.  
+1. Le Plan de financement initial  : 
+1.1. Besoins (emplois)  : 
+a. Immobilisations incorporelles (115 000 MAD)  : 
+Les immobilisations incorporelles rassemblent l’ensemble des investissements immatériels 
+nécessaires à la conception, au déploiement et au fonctionnement de la plateforme numérique 
+Heart2Heart.  
+Bien qu’ils ne soient pas matériels, ces éléments constituent le cœur technologique, fonctionnel et 
+stratégique du projet. Ils sont essentiels à la création de valeur, à la qualité de l’expérience utilisateur 
+et à la durabilité de la solution.  
+● Développement de l’application mobile  
+● Développement de la plateforme web  
+● Développement du backend & API  
+● Intégration intelligence artificielle  
+● Conception UX/UI  
+● Création de la marque Heart2Heart (logo, identité visuelle)  
+● Sécurisation juridique : politique de confidentialité, conformité loi 09 -08 
+● Frais de lancement  
+b. Immobilisations corporelles  (145 000 MAD)  : 
+ 
+Matériel  Montant  
+6 ordinateurs haute performance  60 000  
+NAS professionnel  16 000  
+Routeur + pare -feu 5 000  
+6 Casques  3 000  
+Mobilier & réseau local &  loyer du local  50 000  
+Écrans supplémentaires  6 000  
+Divers matériel  5 000  
+Table 18:Immobilisations corporelles  
+
+--- Page 38 ---
+ 
+38 
+ c. Fonds de roulement initial (90 000 MAD)  
+Couvre 3 –4 mois de :  
+● Cloud (AWS/GCP)  
+● API IA  
+● Marketing  
+● Petites dépenses internes  
+1.2. Ressources (financement)  : 
+• Apport personnel – 120 000 MAD  
+• Subvention (Intelaka / InnovInvest) – 80 000 MAD  
+• Prêt bancaire – 100 000 MAD  
+• Apport en compte courant des associés – 50 000 MAD  
+ 
+Besoins (Emplois)  Montant (MAD)  Ressources 
+(Financement)  Montant (MAD)  
+Immobilisations 
+incorporelles  115 000  Apport personnel  120 000  
+Immobilisations 
+corporelles  145 000  Subventions  80 000  
+Fonds de roulement 
+initial  90 000  Prêt bancaire  100 000  
+  Apports en compte 
+courant  50 000  
+TOTAL BESOINS  350 000  TOTAL RESSOURCES  350 000  
+Table 19:Le plan de financement initial  
+2. Le compte de résultat prévisionnel  
+Le compte de résultat prévisionnel permet d’estimer la performance économique future du projet 
+Heart2Heart sur les trois premières années d’activité. Il présente l’évolution attendue du chiffre 
+d’affaires, des charges d’exploitation, ainsi que la formation  du résultat final.  
+Pour établir ce tableau, nous appliquons les relations comptables fondamentales suivantes :  
+• Total des charges d’exploitation = somme des charges d’exploitation  
+• Résultat d’exploitation = Chiffre d’affaires - Total des charges d’exploitation  
+• Résultat financier =  Produits financiers - Charges financières  
+• Résultat net =  Résultat d’exploitation + Résultat financier + Résultat exceptionnel  
+
+--- Page 39 ---
+ 
+39 
+ Libellé  Année 1 
+(2026 ) Année 2 
+(2027 ) Année 3 
+(2028 ) 
+Chiffre d’affaires  450 000  850 000  1 400 000  
+Achats de marchandises (API, stockage utilisateurs)  40 000  60 000  90 000  
+Variation de stock  0 0 0 
+Achats de consommables  8 000  10 000  12 000  
+Services extérieurs (cloud, IA, marketing)  120 000  160 000  200 000  
+Impôts et taxes  8 000  10 000  12 000  
+Rémunération des salariés  120 000  180 000  260 000  
+Autres charges externes  20 000  25 000  35 000  
+Total des charges d’exploitation  316 000  445 000  609 000  
+Résultat d’exploitation  134 000  405 000  791 000  
+Produits financiers  2 000  2 000  2 000  
+Charges financières (intérêts du prêt)  7 000  6 000  5 000  
+Résultat financier  –5 000  –4 000  –3 000  
+Résultat exceptionnel  0 0 0 
+RÉSULTAT NET  129 000  401 000  788 000  
+Table 20:Le compte de résultat prévisionnel  
+ 
+
+--- Page 40 ---
+ 
+40 
+ Année  Résultat 
+d’exploitation  Résultat financier  Résultat net  
+2026  134 000  –5 000  129 000  
+2027  405 000  –4 000  401 000  
+2028  791 000  –3 000  788 000  
+Table 21:Le compte de résultat prévisionnel  
+3. Le plan de trésorerie prévisionnel  : 
+Le plan de trésorerie prévisionnel permet d’anticiper mois par mois les flux de trésorerie du projet, 
+afin de vérifier sa capacité à couvrir ses dépenses et à maintenir un solde positif tout au long de l’année.  
+Pour établir ce tableau, nous appliquons les règles suivantes :  
+● Encaissements =  toutes les entrées de trésorerie prévues (ventes, apports, subventions, etc.)   
+● Décaissements =  toutes les sorties de trésorerie prévues (achats, charges, salaires, impôts, 
+etc.)   
+● Solde mensuel =  Encaissements – Décaissements   
+● Solde final =  Solde initial + Solde mensuel  
+ Solde initial = 90 000 DH  (Fonds de Roulement)  
+3.1. Les encaissements  
+• Abonnements :  40 000 DH / mois  
+• Consultations  (Commission 30 %) : 12 000 DH / mois  
+• Prix d’une consultation  : 400 DH  
+• Commission Heart2Heart  : 30 %  
+• Calcul pour 100 consultations / mois  
+Montant reçu par Heart2Heart =  
+ 400 DH × 30 % = 120 DH / consultation  
+Encaissement mensuel =  
+ 120 DH × 100 = 12 000 DH / mois  
+• Partenariats : 5 000 DH / mois  
+• Apport en compte courant des associés : 50 000 DH ( Encaissements exceptionnels : Injecté 
+généralement en Janvier)  
+• Subvention Intelaka / InnovInvest : 80 000 DH  (Encaissements exceptionnels : Injecté 
+généralement en Mars)  
+Donc :  
+
+--- Page 41 ---
+ 
+41 
+ ● Encaissements mensuels récurrents = 57 000 DH / mois  
+● Encaissements mensuels en Janvier = 57 000 + 50 000 = 107 000 DH  
+● Encaissements mensuels en Mars = 57 000 + 80 000 = 137 000 DH  
+3.2. Les décaissements  
+• Cloud + IA + API : 10 000 DH / mois  
+• Marketing digital : 12 000 DH / mois  
+• Salaires : 20 000 DH / mois  
+• Charges courantes : 4 000 DH / mois  
+• Maintenance & Divers : 4 000 DH / mois  
+Donc le décaissement mensuel  = 50 000 DH / mois  
+Libellé  Janv.  Févr.  Ma
+rs Avril  Mai Juin Juil. Août  Sept.  Oct. Nov.  Déc.  
+ Solde Initial  90 000  147 
+000 154 
+000 241 
+000 248 
+000 255 
+000 262 
+000 269 
+000 276 
+000 283 
+000 290 
+000 297  
+000 
+Encaissements  107 000  57 
+000 137 
+000 57 
+000 57 
+000 57 
+000 57 
+000 57 
+000 57 000  57 000  57 000  57 000  
+Décaissements  50 000  50 
+000 50 
+000 50 
+000 50 
+000 50 
+000 50 
+000 50 
+000 50 000  50 000  50 000  50 000  
+Solde mensuel  +57 000  +7 
+000 +87 
+000 +7 
+000 +7 
+000 +7 
+000 +7 
+000 +7 
+000 +7 000  +7 000  +7 000  +7 000  
+Solde final  147 000  154 
+000 241 
+000 248 
+000 255 
+000 262 
+000 269 
+000 276 
+000 283 
+000 290 
+000 297 
+000 304 
+000 
+Table 22:Le plan de trésorerie prévisionnel  
+4. Bilan prévisionnel  : 
+Ce bilan représente la situation financière de Heart2Heart au moment du démarrage, avant 
+le début de toute activité commerciale. Il présente l’ensemble des ressources mobilisées et 
+des investissements engagés pour lancer le projet.  

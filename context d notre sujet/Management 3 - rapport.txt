@@ -1,0 +1,3425 @@
+﻿Université de Sfax  
+________________
+Centre Universitaire d’Insertion et d’Essaimage de Sfax
+  
+
+
+
+
+
+Projet Culture Entrepreneuriale et Création d’Entreprise à l’Université de Sfax CE & CE
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+A l’usage des formateurs et des étudiants de l’Enseignement Supérieur (Toutes disciplines confondues)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Année universitaire : 2007-2008
+Table des matières
+
+
+Pages
+RÉSUMÉ DU PROJET        1
+1. PRÉSENTATION DE L’ENTREPRISE        2
+   1. La mission et la description de l’entreprise        2
+   2. L’historique de l’entreprise et la nature du projet        2
+   3. L’équipe entrepreneuriale        2
+   4. Personnes-ressources        3
+   5. La forme juridique        3
+   6. Objectifs personnels et motivations        3
+   7. Expérience et formation        3
+   8. Habiletés et aptitudes        4
+   9. Obligations de l’entreprise        4
+2. ANALYSE DE MARCHÉ        5
+   1. Description des produits et/ou services        5
+   2. Évaluation du marché total        5
+   3. Part de marché visée et prévisions du chiffres d’affaires        6
+   4. Les concurrents directs et indirects        6
+   5. L’emplacement de l’entreprise        7
+3. MARKETING        8
+   1. Publicité        8
+   2. Stratégie de prix        8
+   3. Stratégie de distribution        9
+   4. Service après-vente et garanties        9
+4. OPÉRATIONS        10
+   1. Matières premières        10
+   2. Fournisseurs        10
+   3. Description du processus de fabrication et de la technologie utilisée        10
+   4. Équipements        11
+   5. Capacité de production        11
+5. RESSOURCES HUMAINES        12
+   1. Identification des besoins en main-d’œuvre        12
+   2. Organigramme de l’entreprise        12
+6. LES RISQUES DU PROJET        13
+7. CALENDRIER DE RÉALISATION        14
+8. RESSOURCES FINANCIÈRES        15
+   1. Coût et financement du projet        16
+   2. Répartition de la propriété et mise de fonds        17
+   3. Analyse des ventes        17
+   4. États des résultats        18
+   5. Budget de caisse        19
+   6. BILAN        20
+   7. Seuil de rentabilité        21
+ANNEXE 1 EXEMPLE D'UN CURRICULUM VITAE        22
+ANNEXE 2 EXEMPLE D'UN BILAN PERSONNEL        26
+ANNEXE 3 LES FORMES JURIDIQUES        28
+ANNEXE 4 CE QUI PEUT VOUS AIDER À CONSTRUIRE VOTRE PLAN D'AFFAIRES        31
+Résumé du projet
+
+
+
+
+
+
+//N.B. Faites cette étape à la toute fin du plan d’affaires.
+
+
+
+
+
+
+
+
+
+
+1. Présentation de l’entreprise
+
+
+   1. La mission et la description de l’entreprise
+1.1.1 Mission et raison d'être
+CloudMaroc Solutions ambitionne de devenir un acteur majeur dans le domaine de l'infrastructure cloud au Maroc, en proposant une alternative locale aux géants internationaux du secteur. Notre mission s'articule autour de trois axes fondamentaux : démocratiser l'accès aux infrastructures de calcul haute performance, garantir la souveraineté numérique des données sensibles, et accompagner la transformation digitale des entreprises marocaines, particulièrement dans les secteurs régulés comme la finance, l'assurance et l'industrie.
+Cette vision s'inscrit pleinement dans la stratégie nationale Maroc Digital 2030, lancée par le gouvernement en septembre 2024, qui vise à positionner le Royaume comme un hub numérique régional compétitif. Face à la dépendance croissante aux infrastructures étrangères et aux enjeux de souveraineté des données, notre entreprise répond à un besoin stratégique identifié tant par les pouvoirs publics que par les acteurs économiques du pays.
+
+
+1.1.2 Description de l'activité
+CloudMaroc Solutions se spécialise dans la fourniture d'infrastructures informatiques virtualisées de type IaaS (Infrastructure as a Service). Contrairement aux offres généralistes existantes, notre positionnement se distingue par une spécialisation technique précise : la mise à disposition de machines virtuelles équipées de processeurs graphiques (GPU) haute performance, dédiées aux applications d'intelligence artificielle et d'apprentissage automatique.
+L'offre repose sur l'exploitation d'un datacenter situé à Casablanca, dont l'infrastructure physique sera entièrement virtualisée pour permettre une allocation dynamique des ressources. Les clients, principalement des entreprises marocaines soumises aux réglementations nationales sur la protection des données, pourront ainsi louer des ressources de calcul intensif selon leurs besoins réels, sans avoir à supporter les investissements lourds qu'implique la construction et la maintenance d'infrastructures privées.
+1.1.3 Le contexte réglementaire et la problématique adressée
+Au Maroc, les secteurs bancaire, assurantiel et les industries traitant des données sensibles font face à un dilemme structurel. D'une part, la réglementation nationale, notamment la loi 09-08 relative à la protection des données personnelles supervisée par la CNDP (Commission Nationale de Contrôle de la Protection des Données à Caractère Personnel), impose des contraintes strictes sur l'hébergement des données. Bank Al-Maghrib va même plus loin en exigeant que les données bancaires demeurent sur le territoire national. D'autre part, ces mêmes organisations ont des besoins croissants en puissance de calcul pour leurs projets d'intelligence artificielle, de modélisation des risques ou d'analyse prédictive.
+La seule solution actuellement disponible pour ces entreprises consiste à investir dans leurs propres infrastructures "on-premise". Cette approche génère plusieurs inefficiences majeures. Premièrement, les coûts d'investissement initial sont prohibitifs : l'acquisition de serveurs équipés de GPU professionnels peut représenter plusieurs millions de dirhams, même pour des besoins ponctuels. Deuxièmement, le taux d'utilisation de ces équipements reste souvent inférieur à 20%, ce qui constitue un gaspillage considérable de ressources financières et énergétiques. Troisièmement, les délais de provisionnement s'étendent sur plusieurs mois, entre les procédures budgétaires, les appels d'offres et l'installation, ce qui freine considérablement l'innovation. Enfin, la gestion quotidienne d'un datacenter constitue une distraction coûteuse pour des organisations dont le cœur de métier n'est pas l'informatique.
+CloudMaroc Solutions propose de résoudre cette équation en offrant la flexibilité et l'élasticité du cloud public, tout en garantissant la conformité avec les exigences réglementaires marocaines. Notre infrastructure locale permettra aux entreprises de bénéficier d'un modèle économique à l'usage (pay-as-you-go), tout en conservant leurs données sur le territoire national.
+
+
+   2. L’équipe entrepreneuriale
+CloudMaroc Solutions est fondée par six co-fondateurs, tous étudiants ingénieurs en dernière année, aux compétences complémentaires couvrant les domaines technique, financier et commercial. La gouvernance repose sur une structure collégiale pour les décisions stratégiques, avec un gérant désigné pour la gestion courante.
+
+
+Promoteurs
+	No de tél.
+	Rôle dans l’entreprise
+	[Votre Nom]        
+	
+
+	Gérant / Direction générale et stratégie
+	Boutaina        
+	
+
+	Directrice Technique (CTO) - Infrastructure datacenter
+	Abdellah
+	
+
+	Directeur Financier (CFO) - Étude financière, levée de fonds
+
+
+	Chaymae
+	
+
+	Contrôleuse de Gestion - Analyse financière
+	[Membre 5]        
+	
+
+	Responsable Commercial et Marketing (CMO)
+	[Membre 6]        
+	
+
+	Responsable Opérations et Juridique (COO)
+	Répartition du capital : Parts égales de 16,67% chacun (300 000 DH capital social initial).
+N.B. : Le curriculum vitae et bilan personnel du gérant principal, ainsi que les CV des autres promoteurs, sont fournis en annexe du présent rapport.
+   3. Personnes-ressources
+Conscients des limites de notre expérience, nous avons structuré un réseau de personnes-ressources qualifiées qui nous accompagneront tout au long du développement. Notre intégration dans l'écosystème entrepreneurial marocain passera par une collaboration étroite avec le Technopark de Casablanca et le Maroc Numeric Cluster, qui offrent des programmes d'accompagnement spécialisés pour les startups technologiques. Sur le plan technique, nous prévoyons de recruter dès la première année un directeur de datacenter expérimenté, qui apportera son expertise sur les aspects opérationnels critiques et constituera un élément clé de notre crédibilité auprès des clients.
+La complexité du cadre réglementaire nécessite l'intervention de conseillers juridiques spécialisés dans les télécommunications et l'informatique. Leur mission couvrira notamment la rédaction des contrats clients, la conformité avec les exigences de la CNDP, et les aspects liés au droit du travail. Sur le volet financier, nous collaborerons avec un cabinet d'expertise comptable agréé qui nous assistera dans l'établissement des états financiers prévisionnels et l'optimisation fiscale. Le succès opérationnel reposera également sur nos partenariats avec les fournisseurs d'équipements : constructeurs de serveurs (Dell, HPE), NVIDIA pour les GPU professionnels, et opérateurs télécoms (Maroc Telecom, INWI) pour garantir une redondance complète de nos liens internet.
+
+
+
+
+
+
+
+
+
+
+   4. La forme juridique
+Après une analyse comparative approfondie des différentes formes juridiques disponibles, notre choix s'est porté sur la Société à Responsabilité Limitée (SARL). Cette décision repose sur plusieurs considérations pragmatiques adaptées à notre situation de jeune entreprise. La SARL présente l'avantage d'une flexibilité organisationnelle appréciable pour une équipe de six personnes, permettant d'accueillir jusqu'à cinquante associés sans nécessiter de transformation juridique. Le capital social minimum de 10 000 dirhams correspond à notre capacité d'investissement initiale, bien que nous prévoyions de constituer la société avec un capital de 300 000 dirhams pour assurer une crédibilité suffisante.
+La SARL protège le patrimoine personnel des associés, qui ne sont engagés qu'à hauteur de leurs apports respectifs, ce qui constitue une sécurité non négligeable compte tenu des risques inhérents au projet. La gestion quotidienne sera confiée à un gérant unique désigné par l'assemblée générale, permettant de maintenir une structure décisionnelle agile tout en préservant les droits de l'ensemble des co-fondateurs. Le capital social initial de 300 000 dirhams sera réparti également entre les six associés fondateurs (50 000 dirhams chacun). Ce capital couvrira les premiers frais de constitution et de fonctionnement, mais nécessitera un plan de financement complémentaire de 5 à 8 millions de dirhams pour la construction du datacenter, combinant emprunt bancaire, investisseurs externes et éventuelles subventions publiques.
+Le régime fiscal applicable sera celui de l'Impôt sur les Sociétés (IS), avec un taux de 31% pour les bénéfices supérieurs à 1 million de dirhams, et une assujettissement à la TVA au taux normal de 20%. Sur le plan social, nous respecterons l'ensemble des obligations du Code du Travail marocain, incluant l'affiliation CNSS, la couverture médicale AMO, et les dispositions relatives aux contrats de travail.
+
+
+   5. Objectifs personnels et motivations
+La décision de créer CloudMaroc Solutions procède de motivations multiples qui dépassent les seules considérations financières. Pour l'ensemble de l'équipe, ce projet représente avant tout une opportunité de contribuer concrètement au développement de l'écosystème numérique marocain. La question de la souveraineté des données, longtemps perçue comme théorique, devient une préoccupation opérationnelle majeure pour de nombreuses organisations nationales. En proposant une solution technique crédible, nous souhaitons participer à l'émergence d'une industrie technologique nationale capable de rivaliser avec les acteurs internationaux.
+L'aspect d'apprentissage accéléré constitue également une motivation significative. La création d'une entreprise dans un domaine technique exigeant nous exposera à des défis multidimensionnels qui enrichiront considérablement notre formation initiale d'ingénieurs. Les compétences que nous développerons, de la négociation commerciale à la gestion financière, constituent un complément irremplaçable à notre cursus académique. Sur un plan personnel, l'entrepreneuriat représente une voie vers l'autonomie professionnelle, nous permettant de construire notre propre structure plutôt que de rejoindre des organisations établies où nos contributions seraient diluées.
+Sur un horizon de trois ans, nos objectifs visent l'acquisition d'une quinzaine de clients corporate générant un chiffre d'affaires récurrent substantiel, l'atteinte d'un niveau de fiabilité opérationnelle de 99,95%, et le point mort financier au cours de la troisième année après une levée de fonds de 8 à 10 millions de dirhams. À plus long terme, nous envisageons une évolution progressive vers des services à plus forte valeur ajoutée dans le domaine du Platform as a Service (PaaS), une expansion géographique vers d'autres marchés d'Afrique francophone, et un positionnement comme acteur incontournable du cloud souverain en Afrique.
+
+
+   6. Expérience et formation
+L'ensemble des membres de l'équipe partage un socle de formation commun en ingénierie, acquis au sein d'établissements marocains reconnus. Nous sommes actuellement en cinquième année de cycle d'ingénieur, avec des spécialisations variées couvrant le génie informatique, les réseaux et télécommunications, ainsi que des modules complémentaires en management et entrepreneuriat. Le cursus nous a permis d'acquérir des compétences techniques solides dans plusieurs domaines pertinents : architectures distribuées, systèmes d'exploitation (Linux, Windows Server), protocoles réseaux, programmation (Python, Java, C++), virtualisation et bases de données distribuées. Le module Management 3, consacré à l'entrepreneuriat, constitue le cadre formel dans lequel s'inscrit l'élaboration de notre business plan.
+Bien que notre expérience professionnelle demeure limitée, plusieurs membres ont effectué des stages ou réalisé des projets académiques apportant des éclairages utiles. Boutaina a approfondi ses compétences en virtualisation à travers un projet de déploiement d'un cluster Kubernetes, tandis qu'Abdellah s'est familiarisé avec l'analyse financière lors d'un stage en cabinet comptable. Au-delà des expériences individuelles, nous avons développé des compétences de travail collaboratif à travers divers projets de groupe, nous habitant à la coordination d'équipe et à la communication efficace.
+L'auto-évaluation de nos compétences révèle des forces significatives (maîtrise technique des fondamentaux, capacité d'apprentissage rapide) mais aussi des lacunes à combler. La gestion opérationnelle d'un datacenter physique, la conformité réglementaire et les compétences managériales avancées nécessiteront un investissement en formation continue. Nous prévoyons donc de suivre des formations certifiantes (NVIDIA GPU Operator, ISO 27001, datacenter management) durant la première année, tout en participant à des programmes d'accompagnement dédiés aux entrepreneurs technologiques.
+   7. Habiletés et aptitudes
+L'équipe dispose d'un socle de compétences techniques qui nous permet d'aborder sereinement les aspects fondamentaux du projet. Notre compréhension des architectures cloud, acquise notamment à travers des modules sur AWS et Azure, nous permet d'appréhender les concepts d'élasticité et de haute disponibilité. La maîtrise des systèmes Linux, des réseaux informatiques et des concepts de virtualisation constitue une base solide. Nos compétences en programmation Python nous permettront de développer des scripts d'automatisation et des outils de gestion personnalisés. Néanmoins, certains domaines spécialisés nécessiteront un investissement supplémentaire, notamment la virtualisation GPU (technologies vGPU NVIDIA) et les architectures de stockage haute performance.
+Au-delà des compétences techniques, nos aptitudes relationnelles et managériales constituent un atout. Le travail d'équipe expérimenté à travers de nombreux projets académiques, notre capacité d'adaptation face aux difficultés, et notre aisance en communication représentent des qualités essentielles. Cependant, nous sommes conscients que le leadership, la négociation commerciale B2B et la gestion des relations investisseurs nécessiteront un développement progressif par l'expérience professionnelle.
+Notre stratégie de montée en compétences s'étalera sur les deux premières années, combinant certifications techniques (NVIDIA, Uptime Institute, ISO 27001), programmes d'accompagnement entrepreneurial, et formations en négociation commerciale et leadership. Certains membres envisagent également des modules de formation continue en parallèle de l'activité pour acquérir des compétences complémentaires en stratégie et finance.
+
+
+   8. Obligations de l’entreprise
+L'exploitation d'un datacenter hébergeant des données sensibles s'inscrit dans un cadre réglementaire strict dont le respect conditionne la légalité de notre activité et notre crédibilité commerciale. La CNDP constitue notre interlocuteur principal en matière de conformité, nécessitant une déclaration préalable de toute activité de traitement de données personnelles. L'ANRT exerce également une tutelle sur les activités d'hébergement, l'obtention d'une licence d'exploitation constituant un prérequis indispensable. Au-delà de ces obligations spécifiques, nous serons naturellement assujettis à l'ensemble du cadre juridique applicable aux sociétés commerciales : conformité fiscale (DGI), obligations sociales (CNSS), et respect du Code du Travail.
+Notre relation avec les clients se matérialisera par des contrats de service détaillés (SLA) définissant nos engagements en termes de disponibilité (99,95% annuel), de performance et de support, avec des compensations financières en cas de non-respect. Les délais de provisionnement (moins de 5 minutes), les temps de réponse du support technique (moins de 30 minutes pour incidents critiques) et la confidentialité absolue des données constitueront des engagements contractuels majeurs. Nous nous engagerons également sur l'obtention de certifications de sécurité reconnues, notamment ISO 27001.
+L'exploitation d'un datacenter implique une responsabilité environnementale que nous assumons pleinement. Nous visons un PUE inférieur à 1,5 grâce à une conception optimisée du refroidissement privilégiant le free cooling. À moyen terme, nous intégrerons des énergies renouvelables avec un objectif de 15 à 20% d'électricité solaire à trois ans. La gestion du cycle de vie des équipements sera assurée via des partenariats avec des entreprises spécialisées dans le recyclage des déchets électroniques, constituant également un argument commercial auprès de clients sensibles aux critères ESG.
+En tant qu'employeur, nous assumons des responsabilités sociales étendues au-delà du strict respect du Code du Travail. Notre politique visera des salaires compétitifs, des avantages sociaux attractifs et un investissement dans la formation continue (minimum 3% de la masse salariale). Nous nous fixons pour objectif d'atteindre 30% de représentation féminine dans nos équipes techniques, de contribuer à l'écosystème en accueillant des stagiaires chaque année, et de participer activement à la communauté technologique nationale à travers le sponsoring d'événements et la contribution à des projets open source.
+
+
+//optionnelle Conclusion
+L'exploitation d'un datacenter hébergeant des données sensibles s'inscrit dans un cadre réglementaire strict dont le respect conditionne la légalité de notre activité et notre crédibilité commerciale. La CNDP constitue notre interlocuteur principal en matière de conformité, nécessitant une déclaration préalable de toute activité de traitement de données personnelles. L'ANRT exerce également une tutelle sur les activités d'hébergement, l'obtention d'une licence d'exploitation constituant un prérequis indispensable. Au-delà de ces obligations spécifiques, nous serons naturellement assujettis à l'ensemble du cadre juridique applicable aux sociétés commerciales : conformité fiscale (DGI), obligations sociales (CNSS), et respect du Code du Travail.
+Notre relation avec les clients se matérialisera par des contrats de service détaillés (SLA) définissant nos engagements en termes de disponibilité (99,95% annuel), de performance et de support, avec des compensations financières en cas de non-respect. Les délais de provisionnement (moins de 5 minutes), les temps de réponse du support technique (moins de 30 minutes pour incidents critiques) et la confidentialité absolue des données constitueront des engagements contractuels majeurs. Nous nous engagerons également sur l'obtention de certifications de sécurité reconnues, notamment ISO 27001.
+L'exploitation d'un datacenter implique une responsabilité environnementale que nous assumons pleinement. Nous visons un PUE inférieur à 1,5 grâce à une conception optimisée du refroidissement privilégiant le free cooling. À moyen terme, nous intégrerons des énergies renouvelables avec un objectif de 15 à 20% d'électricité solaire à trois ans. La gestion du cycle de vie des équipements sera assurée via des partenariats avec des entreprises spécialisées dans le recyclage des déchets électroniques, constituant également un argument commercial auprès de clients sensibles aux critères ESG.
+En tant qu'employeur, nous assumons des responsabilités sociales étendues au-delà du strict respect du Code du Travail. Notre politique visera des salaires compétitifs, des avantages sociaux attractifs et un investissement dans la formation continue (minimum 3% de la masse salariale). Nous nous fixons pour objectif d'atteindre 30% de représentation féminine dans nos équipes techniques, de contribuer à l'écosystème en accueillant des stagiaires chaque année, et de participer activement à la communauté technologique nationale à travers le sponsoring d'événements et la contribution à des projets open source.
+
+
+SOURCES ET RÉFÉRENCES
+* Statista (2025). Morocco Public Cloud Market - Forecast and Size.
+* CNDP. Loi n°09-08 relative à la protection des données personnelles.
+* Bank Al-Maghrib. Circulaires relatives à la sécurité des systèmes d'information, 2022-2023.
+* Ministère de la Transition Numérique. Stratégie Maroc Digital 2030, septembre 2024.
+* Dahir n° 1-96-83 portant promulgation de la loi n° 5-96 sur la SARL.
+* Code Général des Impôts marocain, édition 2024.
+* Uptime Institute. Data Center Tier Classification System, 2023.
+* NVIDIA Corporation. Virtual GPU Software Documentation, 2024.
+* ANRT. Réglementations applicables aux datacenters au Maroc.
+* Technopark Casablanca. Guide pratique de création d'entrep8rise, 2024.
+2. Analyse de marché
+Dans quel marché allez-vous évoluer?
+
+
+
+
+   9. Description des produits et/ou services
+Décrivez en détails votre produit ou service et son utilisation. Nommez les avantages qui le distinguent de ses concurrents. Prouvez que votre entreprise répond véritablement à un besoin. S’il s’agit d’un agrandissement ou d’une expansion, prouvez que c’est nécessaire au développement de votre entreprise.
+  
+  
+  
+  
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   10. Évaluation du marché total
+Quelle est l’évolution de la demande pour votre produit ou service, en hausse, baisse ou stable? Quel est la limite géographique du marché que vous voulez couvrir? Déterminez le nombre de consommateurs total, pour ce genre de produit ou service sur le territoire que vous couvrez. Qui sont ces consommateurs (âge, sexe, revenu, profession, scolarité, style de vie, etc.). Déterminez la fréquence d’achat ou d’utilisation pour une période d’un an.
+  
+  
+  
+  
+  
+
+
+
+
+
+
+
+
+
+   11. Part de marché visée et prévisions du chiffres d’affaires
+Trouvez le % de la clientèle potentielle qui est susceptible d’acheter vos produits ou services et avec ce pourcentage, estimez votre futur chiffre d’affaires. Expliquez pourquoi vous pensez atteindre cette part de marché. À l’aide de la part de marché, estimez vos ventes annuelles.
+
+
+Produits ou services
+	Quantité (ventes annuelles)
+	Prix estimatif
+	Total (Quantité X Prix)
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+
+
+   12. Les concurrents directs et indirects
+Quelles sont les forces et les faiblesses de vos concurrents en terme de : réputation, qualité, prix, expérience, localisation, service, etc.
+
+
+N.B. Vos concurrents sont ceux qui répondent aux mêmes besoins que vous. Exemple : si vous démarrez un restaurant, vos concurrents directs seront les autres restaurants. Tandis que les épiceries offrant des plats cuisinés seront vos concurrents indirects.
+
+
+Nom du concurrent
+	Forces
+	Faiblesses
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+   13. L’emplacement de l’entreprise
+À quel endroit doit être situé votre projet? Quel est l’achalandage à l’endroit choisi? Doit-on construire ou rénover une bâtisse? Si on loue, comment doit être le local et quelles sont les améliorations à apporter? Déterminez le coût du loyer et de ces améliorations ou de la construction du local. Donnez les raisons de ces choix. Quels seront les coûts reliés à l’emplacement et la localisation?
+  
+  
+  
+  
+  
+
+
+
+
+
+
+
+
+
+3. Marketing
+Ce n’est pas tout d’avoir le bon produit ou service, au bon endroit et au prix qui convient au marché visé. Encore faut-il que le consommateur connaisse son existence! Dans cette section, nous allons traiter de ces différents points.
+
+
+
+
+   14. Publicité
+Sur quel aspect de votre produit ou service votre publicité portera-t-elle? Le prix, la localisation, le service? Quels médias prévoyez-vous utiliser? (Télévision, radio, journaux, etc.) Déterminez qui et combien de gens vous allez rejoindre. Quel en sera le coût et quel est votre budget annuel?
+N.B. Pour déterminer le média, demandez-vous lequel rejoint votre clientèle visée.
+  
+  
+  
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+   15. Stratégie de prix
+Comment avez-vous fixé vos prix? Par rapport aux concurrents, à vos coûts de production, etc. Justifier les écarts avec ceux des compétiteurs. Offrez-vous des escomptes de quantité ou une politique de crédit?
+  
+  
+  
+  
+  
+
+
+
+
+
+
+
+
+
+   16. Stratégie de distribution
+Comment faire pour que votre produit soit accessible? Où allez-vous le distribuer? Dans les dépanneurs, épiceries, etc.?
+
+
+N.B. Cet aspect est souvent absent pour les services.
+  
+  
+  
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+   17. Service après-vente et garanties
+S’il y a lieu, décrire la politique du service après-vente de votre entreprise ainsi que les différentes garanties applicables.
+  
+  
+  
+
+
+
+
+
+4. Opérations
+De quelle façon allez-vous procéder dans votre entreprise en ce qui concerne la production?
+
+
+
+
+   18. Matières premières
+Dressez la liste des matières premières requises, leur disponibilité, leur qualité/ quantité, leur coût et l’inventaire de départ nécessaire.
+  
+  
+  
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+   19. Fournisseurs
+Dressez la liste des fournisseurs, leurs conditions d’achat, le délai et le coût de la livraison et leur localisation.
+  
+  
+  
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+   20. Description du processus de fabrication et de la technologie utilisée
+Décrivez la technologie et le processus de fabrication utilisés dans le cas d’une entreprise de fabrication.
+  
+  
+  
+  
+  
+
+
+
+
+
+
+
+
+
+   21. Équipements
+Décrivez les équipements, indiquez s’ils sont neufs ou usagés, leurs fournisseurs, le délai de livraison, le coût et leur durée de vie. Quels seront les coûts d’acquisition de l’équipement? Et ceux de l’entretien?
+  
+  
+  
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+   22. Capacité de production
+Déterminez combien d’items vos équipements peuvent produire ou combien de clients vous pouvez rencontrer par semaine.
+  
+  
+  
+  
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+5. Ressources humaines
+Les ressources humaines sont importantes dans une entreprise. Il faut avoir les bons employés aux postes clés.
+
+
+
+
+   23. Identification des besoins en main-d’œuvre
+Décrivez la nature des postes à combler, les tâches à accomplir, les qualifications requises, la formation à donner si nécessaire, le nombre d’employés, les salaires payés (incluant les avantages sociaux) et les heures de travail. Allez-vous, pour certaines tâches particulières engager des employés ou donner les tâches à des entreprises spécialisées?
+  
+  
+  
+  
+  
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   24. Organigramme de l’entreprise
+Organigramme Boutique XYZ
+  
+
+6. Les risques du projet
+Dans chaque projet, il a toujours des risques, il s’agit de les identifier et de se préparer en conséquence. Comme dit le diction « Vaut mieux prévenir que guérir ».
+
+
+Énumérer les risques ayant trait à la réalisation de votre projet. Également, décrivez les mesures que vous allez prendre à l’avance pour les éviter et aussi les mesures que vous prendriez pour les corriger s’ils survenaient.
+
+
+Risques
+	Mesures préventives
+	Mesures correctives
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+7. Calendrier de réalisation
+La planification est très importante dans une entreprise. Faites-vous un échéancier avec vos étapes clés pour savoir quand certaines étapes devront être terminées.
+
+
+Étapes
+	Date
+	- Rédiger le plan d’affaires
+	
+
+	- Choisir l’emplacement de l’entreprise
+	
+
+	- Trouver le financement du projet
+	
+
+	- Enregistrer ou incorporer l’entreprise
+	
+
+	- Obtenir les permis d’exploitation et autres
+	
+
+	- Construire et/ou aménager le local
+	
+
+	- Acheter les équipements et la machinerie
+	
+
+	- S’approvisionner en matières premières et fournitures
+	
+
+	- Engager la main-d’œuvre
+	
+
+	- Effectuer la publicité
+	
+
+	- Procéder à l’ouverture de l’entreprise
+	
+
+	
+
+8. Ressources financières
+Le côté financier, c’est le nerf de la guerre en affaires. Il est important que vous ayez le plus de données possible. Quand vous arrivez devant un bailleur de fonds (prêteur), arrivez avec le plus de données possible et des chiffres réalistes. Surtout, il ne faut jamais dire à un prêteur qui vous demande des détails sur des chiffres ceci : « Pour cette section, consultez mon comptable (ou la personne qui fait votre comptabilité), moi, je ne m’y connais pas en comptabilité ». Cela donne une très mauvaise impression, donc avant d’aller rencontrer un prêteur, apprenez tous les détails en ce qui concerne le côté monétaire de votre entreprise.
+   25. Coût et financement du projet
+
+
+Coût Fonds de roulement
+Frais de démarrage                
+Encaisse                
+Inventaire                
+________________
+Financement Emprunts à court terme
+Institutions financières                 Autres                 
+
+
+Actifs à acquérir
+
+
+Matériel roulant                
+Mobilier                
+Améliorations locatives                  Équipements                
+Terrain                
+Autres                
+________________
+Emprunts à long terme
+
+
+Institutions financières                 Autres                 
+
+
+
+
+Garanties de prêt
+*                           
+*                           
+
+
+Actifs possédés par le propriétaire et utilisés dans l’entreprise
+
+
+*                           
+*                           
+*                           
+________________
+Subventions
+*                           
+*                           
+
+
+Mise de fonds
+En argent                
+En actifs                
+Autres                
+
+
+
+
+Total          Coût du projet = Financement accessible
+________________
+Total         
+   26. Répartition de la propriété et mise de fonds
+
+
+Promoteur(s)
+	Mise de fonds ($)
+	Mise de fonds (biens)
+	%
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+
+
+   27. Analyse des ventes
+Est-ce que vous avez des mois où vous pensez vendre plus (Noël, à la rentrée scolaire, l’été, l’hiver, etc.)? Remplissez ce tableau pour chacun de vos produits et services.
+
+
+Mois
+	Ventes année 1
+	Ventes année 2
+	Ventes année 3
+	Janvier
+	
+
+	
+
+	
+
+	Février
+	
+
+	
+
+	
+
+	Mars
+	
+
+	
+
+	
+
+	Avril
+	
+
+	
+
+	
+
+	Mai
+	
+
+	
+
+	
+
+	Juin
+	
+
+	
+
+	
+
+	Juillet
+	
+
+	
+
+	
+
+	Août
+	
+
+	
+
+	
+
+	Septembre
+	
+
+	
+
+	
+
+	Octobre
+	
+
+	
+
+	
+
+	Novembre
+	
+
+	
+
+	
+
+	Décembre
+	
+
+	
+
+	
+
+	Total
+	
+
+	
+
+	
+
+	
+
+   28. États des résultats
+
+
+État des résultats prévisionnels
+	
+
+	An 1
+	
+
+	An 2
+	
+
+	An 3
+	
+
+	Ventes
+	
+
+	$
+	
+
+	$
+	
+
+	$
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Coût des marchandises vendues
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Bénéfice brut
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Frais d’exploitation
+	
+
+	Salaires et avantages sociaux
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Entretien et rép. des bâtiments
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Entretien et rép. des équipements
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Électricité et chauffage
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Loyer
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Assurances
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Taxes, licences et permis
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Entretien et rép. du matériel roulant
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Fournitures d’atelier et petits outillages
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Papeterie et dépenses de bureau
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Téléphone
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Honoraires professionnels
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Amortissement
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Frais de déplacement
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Autres
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Total
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Frais financiers
+	
+
+	Frais bancaires et intérêts
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Intérêts de la dette à long terme
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Autres
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Total
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Bénéfice (perte) avant impôts
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Impôt sur le revenu
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Bénéfice (perte) net
+	
+
+	$
+	
+
+	$
+	
+
+	$
+	
+
+   29. Budget de caisse
+Voici un modèle de budget de caisse. Un budget de caisse est utile pour planifier ses entrées et sorties de fonds pour les différents mois de l’année. Ainsi, il est plus facile de contrôler ses dépenses.
+BUDGET DE CAISSE AN 1
+
+
+
+
+Encaisse de début
+RECETTES
+Ventes (produits, services) Mise de fonds
+Subventions
+Emprunt à court terme Emprunt à long terme Autres
+________________
+Total        Mois 1        Mois 2        Mois 3        Mois 4        Mois 5        Mois 6        Mois 7        Mois 8        Mois9        Mois 10 Mois 11 Mois 12
+  
+ 
+
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+
+
+
+
+
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	 
+
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+  
+
+
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Total
+
+
+
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	DÉBOURSÉS
+Achat de marchandises
+Salaires et avantages sociaux Ent. et rép. des bâtiments Ent. et rép. des équipements Électricité et chauffage
+Loyer Assurances
+Taxes, licences et permis Ent. et rép. du mat. roulant
+Fourn. d’atelier et petits outils Pap. et dépenses de bureau Téléphone
+Honoraires professionnels Frais de déplacement Frais bancaires
+Intérêts (C.T.)
+Rembour. des dettes à L.T. Autres
+  
+
+
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Total
+  
+
+
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Encaisse de fin
+
+
+19
+   30. Bilan
+
+
+Bilan prévisionnel
+	
+
+	Ouverture
+	
+
+	An 1
+	
+
+	An 2
+	
+
+	An 3
+	
+
+	ACTIF
+	Actif à court terme
+	Encaisse
+	
+
+	$
+	
+
+	$
+	
+
+	$
+	
+
+	$
+	Compte à recevoir
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Inventaire
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Autres
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Total de l’actif à court terme
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Actif à long terme
+	Terrain
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Bâtiment
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Amortissement cumulé
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Bâtiments nets
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Équipements
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Amortissement cumulé
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Équipements nets
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Matériel roulant
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Amortissement cumulé
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Matériel roulant net
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Autres immobilisations nets
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Placements
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Total de l’actif à long terme
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Total de l’actif
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	PASSIF ET AVOIR
+	Passif à court terme
+	Marge de crédit
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Comptes fournisseurs
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Impôts à payer
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Versement sur la dette à long terme
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Total du passif à court terme
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Passif à long terme
+	Prêt #1
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Prêt #2
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Total du passif à long terme
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Total du passif
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Avoir des actionnaires
+	Mise de fonds
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Apports
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Prélèvements
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Bénéfices non-répartis (Déficit)
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Total de l’avoir des actionnaires
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Total du passif et de l’avoir
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+   31. Seuil de rentabilité
+Seuil de rentabilité = Frais fixes/[(1-Frais variables)/Ventes]
+
+
+Seuil de rentabilité
+	1re année
+	2e année
+	3e année
+	
+
+	
+
+	
+
+	
+
+	Frais fixes
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Salaires administration et avantages sociaux
+	
+
+	
+
+	
+
+	Loyer
+	
+
+	
+
+	
+
+	Électricité
+	
+
+	
+
+	
+
+	Permis et taxes
+	
+
+	
+
+	
+
+	Assurances
+	
+
+	
+
+	
+
+	Fournitures de bureau
+	
+
+	
+
+	
+
+	Honoraires professionnels
+	
+
+	
+
+	
+
+	Intérêts sur l’emprunt à long terme
+	
+
+	
+
+	
+
+	Amortissement
+	
+
+	
+
+	
+
+	Autres
+	
+
+	
+
+	
+
+	Total frais fixes
+	
+
+	
+
+	
+
+	Frais variables
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Achats matières premières et fournitures
+	
+
+	
+
+	
+
+	Salaires de la production et avantages sociaux
+	
+
+	
+
+	
+
+	Électricité
+	
+
+	
+
+	
+
+	Chauffage
+	
+
+	
+
+	
+
+	Frais de déplacement
+	
+
+	
+
+	
+
+	Dépenses de matériels roulants
+	
+
+	
+
+	
+
+	Télécommunications (téléphone, télécopieur, etc.)
+	
+
+	
+
+	
+
+	Publicité
+	
+
+	
+
+	
+
+	Entretien et réparations
+	
+
+	
+
+	
+
+	Autres
+	
+
+	
+
+	
+
+	
+
+Total frais variables
+	
+
+	
+
+	
+
+	
+
+Calcul du seuil de rentabilité An 1 :
+An 2 :
+
+
+An 3 :
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Annexe 1
+
+
+Exemple d’un curriculum vitae
+Nom Adresse
+Municipalité (Québec) (819) 111-1111
+
+
+
+
+
+
+
+
+FORMATION ACADÉMIQUE
+
+
+2000        Nom du programme
+
+
+Type de programme (bacc., diplôme d’études collégiales, diplôme d’études secondaires, etc.) Établissement
+
+
+1997        Nom du programme
+Type de programme (bacc., diplôme d’études collégiales, diplôme d’études secondaires, etc.) Établissement
+
+
+
+
+
+
+
+
+DISTINCTIONS
+
+
+Mai 1998        La distinction
+Avril 1996        La distinction
+CONNAISSANCES PARTICULIÈRES
+* Votre connaissance particulière
+* Votre connaissance particulière
+
+
+EXPÉRIENCE DE TRAVAIL
+
+
+Date        Fonction
+L’entreprise
+
+
+   * Tâche effectuée
+   * Tâche effectuée
+   * Tâche effectuée
+Date        Fonction
+L’entreprise
+
+
+   * Tâche effectuée
+   * Tâche effectuée
+   * Tâche effectuée
+
+
+
+
+ACTIVITÉS SOCIALES
+Date        Activité
+
+
+Date        Activité
+
+
+Date        Activité
+LOISIRS
+Loisirs, loisirs, loisirs
+
+
+
+
+
+
+RÉFÉRENCES
+
+
+Elles vous seront fournies sur demande.
+
+
+N.B. Vous pouvez mettre autant d’activités que vous le voulez dans chacune des sections, mais il est important que votre curriculum vitae ne dépasse pas trois pages. Au-delà de ce nombre, les personnes risquent de ne pas le lire. Un curriculum vitae doit bien vous décrire, mais il doit le faire brièvement.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Annexe 2
+
+
+Exemple d’un bilan personnel
+Bilan personnel
+
+
+Actif
+	Passif
+	Liquidités
+	
+
+	Dette à court terme
+	
+
+	Comptes d’épargne
+	         
+	Carte de crédit
+	         
+	
+
+	
+
+	Compte à payer
+	         
+	
+
+	
+
+	Autres
+	         
+	Placements
+	
+
+	Dettes à moyen terme
+	
+
+	Actions
+	         
+	Prêt pour auto
+	         
+	Obligations
+	         
+	Prêt pour placement
+	         
+	Autres
+	         
+	Contrat de location
+	         
+	
+
+	
+
+	Autres
+	         
+	Régimes différés
+	
+
+	Dette long terme
+	
+
+	REER
+	         
+	Prêt hypothécaire
+	         
+	Autres
+	         
+	Autres
+	         
+	
+
+	
+
+	Total du passif
+	         
+	Bien privés Ameublement Auto
+Autres
+	
+
+         
+         
+         
+	Avoir net Total de l’actif (moins)
+Total du passif
+	
+
+         
+
+
+         
+	
+
+	
+
+	Total de l’avoir net
+	         
+	Total de l’actif
+	         
+	Total passif et avoir
+	         
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Annexe 3
+
+
+Les formes juridiques
+Entreprise individuelle ou à propriétaire unique :
+C’est une entreprise qui n’a qu’un seul propriétaire. Ce dernier a le contrôle complet de la compagnie. Le but principal de ce type d’entreprise est de vivre de cette dernière. Son entreprise conserve un cachet personnel, car elle n’a pas besoin de montrer ses états financiers. Les revenus nets de l’entreprise sont additionnés à ceux du propriétaire. Également, comme dans le cas d’un particulier, l’entreprise individuel peut recourir au tribunal des petites créances. Par contre, en cas de difficulté, la responsabilité du propriétaire est totale. Le taux d’imposition de ce type d’entreprise est également très élevé car c’est le même qu’un particulier, donc plus ou moins
+50 %. Par contre pour dissoudre la compagnie, c’est très facile, juste à prendre le solde de l’entreprise.
+Compagnie ou société par actions :
+
+
+La compagnie est une personne morale. Il peut avoir au minimum un propriétaire et il n’a pas de maximum d’actionnaires (mais à partir de 50 actionnaires, la compagnie devient publique et elle pourra ainsi entrer en bourse si les propriétaires le désirent). Le contrôle de la compagnie est au prorata des actions détenues par les propriétaires. Le gros avantage de cette forme juridique c’est qu’en cas de difficulté financière, la responsabilité des propriétaires est limités à leur mise de fonds. De plus, comme la compagnie est une personne morale, elle paie ses propres impôts et le taux d’imposition est plus avantageux qu’une entreprise individuelle pour les petites entreprises (aux alentours de 20 %). Les revenus de l’entreprise peuvent être versés aux propriétaires sous forme de dividendes. En cas de dissolution, le solde de l’entreprise est réparti au prorata des actions.
+
+
+Société de personnes :
+
+
+C’est une entreprise qui compte deux propriétaires et plus. Cette forme juridique est surtout utilisée par les bureaux professionnels. Le contrôle de la compagnie se fait au prorata. Les revenus de l’entreprise sont distribués aux associés selon leurs parts. L’imposition se fait aussi dans les mains de l’associé (ce n’est pas la société qui est imposée), ce qui fait un taux d’imposition assez élevé (aux alentours de 50 %). En cas de difficulté, la responsabilité des associés est totale. Ils sont personnellement et solidairement responsables des difficultés de la société. En cas de dissolution, on répartit le solde au prorata des associés.
+Société en commandites :
+C’est une forme d’entreprise où il y a deux types de sociétaires. Tout d’abord les commanditaires, ceux qui apportent l’argent et finalement les commandités, ceux qui administrent l’entreprise. Pour le commanditaire, le risque se limite à sa mise de fonds. Les revenus ou pertes de la société s’ajoutent à son revenu. Pour le commandité, en cas de difficulté, il peut être tenu personnellement responsable des difficultés. En cas de dissolution on répartit le solde au prorata. Le revenu d’imposition se situe aux alentours de 50 %.
+
+
+Coopérative :
+Le but d’une coopérative est de rendre service à ses membres. Il peut avoir plusieurs membres dans une coopérative. Contrairement à une compagnie, où une personne peut avoir plusieurs actions dont plusieurs votes, dans une coopérative, le contrôle se déroule de cette façon : une personne, un vote. La répartition des revenus de la coopérative sont distribués aux membres sous forme de ristournes. La coopérative a le même taux d’imposition qu’une société par actions. Il n’y a pas de responsabilité des membres en cas de difficulté financière. En cas de dissolution de la coopérative, cette dernière doit d’abord rembourser les parts de ses membres et par la suite verser le solde à une autre coopérative semblable à cette dernière.
+
+
+Organisme sans but lucratif :
+Si le but principal de la compagnie n’est pas de faire du profit, mais juste de rendre un service, l’organisme sans but lucratif (OSBL) peut être une forme juridique envisageable. Il peut avoir plus d’un propriétaire, mais tout comme dans une coopérative, c’est une personne, un vote. Les revenus de l’OSBL sont accumulés, il n’y a aucun dividende ni ristourne. À souligner qu’un OSBL n’est pas imposé. En cas de difficultés financières, il n’a aucune responsabilité des membres. En cas de dissolution de l’OSBL, on remet le solde à un autre organisme sans but lucratif semblable.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Annexe 4
+
+
+Ce qui peut vous aider à construire votre plan d’affaires
+Les livres
+Belley, André, Louis Dussault et Sylvie Laferté. Comment rédiger son plan d’affaires. Les Éditions Transcontinentales inc. et Fondation de l’Entrepreneurship, Montréal et Charlesbourg, 1996, 269 pages.
+
+
+Conseil de la coopération du Québec. Démarrer et gérer une entreprise coopérative. Les Éditions Transcontinentales inc. et les Éditions de la Fondation de l’Entrepreneurship, Montréal et Charlesbourg, 1999, 194 pages.
+
+
+Dell’Aniello, Paul. Un plan d’affaires gagnant. 3e édition, Les Éditions Transcontinentales inc., Montréal, 1994, 188 pages.
+Dorion, Charles. Réalisez votre plan d’affaires. Les Éditions Québécor, Outremont, 1998, 193 pages.
+
+
+Fillion, Louis Jacques et al. Réaliser son projet d’entreprise. Les Éditions Transcontinentales inc. et Fondation de l’Entrepreneurship, Montréal et Charlesbourg, 1997, 268 pages.
+Fortin, Paul-Arthur. Devenez entrepreneur. Pour un Québec plus entrepreneurial. Les Éditions Transcontinentales inc. et Les Presses de l’Université Laval, Montréal et Ste-Foy, 1992, 360 pages.
+
+
+Laferté, Sylvie. Comment trouver son idée d’entreprise. 3e édition, Les Éditions Transcontinentales inc. et Fondation de l’Entrepreneurship, Montréal et Charlebourg, 1998, 232 pages.
+
+
+Laferté, Sylvie et Gilles Saint-Pierre. Profession : travailleur autonome. Les Éditions Transcontinentales inc. et Fondation de l’Entrepreneurship, Montréal et Charlesbourg, 1997, 272 pages.
+Samson, Alain. J’ouvre mon commerce de détail. 24 activités destinées à mettre toutes les chances de votre côté. Les Éditions Transcontinentales inc. et Fondation de l’Entrepreneurship, Montréal et Charlesbourg, 1996, 268 pages.
+
+
+Samson, Alain en collaboration avec Paul Dell’Aniello. Famille en affaires : Pour en finir avec les chicanes. Les Éditions Transcontinentales inc. et Fondation de l’Entrepreneurship, Montréal et Charlesbourg, 1994, 186 pages.
+Tiffany, Paul et Steven D. Peterson. Business plans pour les nuls. SYBEX, Paris 1999, 385 pages.
+Van Coillie-Tremblay, Brigitte et Marie-Jeanne Fragu. Relancer son entreprise : Changer sans tout casser. Les Éditions Transcontinentales inc. et Fondation de l’Entrepreneurship, Montréal et Charlesbourg, 1991, 161 pages.
+
+
+Sur Internet
+
+
+Voici un plan d’affaires interactif http://www.rcsec.org/pai
+Site intéressant pour les entrepreneurs
+
+
+Le site de la Fondation de l’Entrepreneurship http://www.entrepreneurship.qc.ca http://strategis.ic.gc.ca/sc_mangb/contact/frndoc/homepage.html
+Êtes-vous entrepreneur? Petit test pour le découvrir http://www.entrepreneurship.qc.ca/fondation/potentiel/questionnaire.html
+
+
+Sites pouvant vous aider à démarrer votre entreprise et autres modèles de plan d’affaires
+
+
+http://www.micst.gouv.qc.ca/entrep/demarrage.html http://www.entrepreneurship.com/busplan_fr.htm http://www.credeq.qc.ca/formulaire.html http://www.rcsec.org/alpe/workshop.html
